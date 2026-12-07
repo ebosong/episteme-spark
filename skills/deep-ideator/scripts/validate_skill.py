@@ -29,7 +29,7 @@ REQUIRED = ("LICENSE", "README.md", "README_EN.md", "docs/methodology.md") + tup
     for item in ("SKILL.md", *SUPPORT, "scripts/validate_skill.py")
 )
 SECTIONS = (
-    "Core Philosophy", "Hard Guardrails", "Three First-Class Inputs & Modes",
+    "Core Philosophy", "Hard Guardrails", "Universal Input Handling",
     "5-Stage Cognitive Workflow", "Output Contract", "Reference Map",
 )
 
@@ -45,6 +45,7 @@ RULES = {
     "unfinished": r"\b(?:TODO|FIXME|TBD)\b|待填写|在此填写|<placeholder>|<[A-Z][A-Z_ ]{1,40}>",
     "windows": r"[A-Za-z]:\\|\\\\[A-Za-z0-9_.-]+\\|(?:references|resources|scripts|examples|docs)\\|(?:[\w.-]+\\)+[\w.-]+\.(?:md|py|txt|json)\b",
     "owner_fields": "Copyright (c) <YEAR> <COPYRIGHT HOLDER>",
+    "retired_interaction": r"\b(?:Auto|Upgrade)\b|\bCheckpoint\s*1\b|Three First-Class Inputs & Modes|普通模式",
 }
 
 
@@ -213,8 +214,8 @@ def validate(root):
 
     problems = []
     total = len(main.splitlines())
-    if total < 280 or total >= 500:
-        problems.append("SKILL.md must have 280-499 lines")
+    if not 280 <= total <= 400:
+        problems.append("SKILL.md must have 280-400 lines")
     if len(body_lines) < 280:
         problems.append("instruction body must have at least 280 lines")
     paper_lines = len(text_files.get("docs/methodology.md", "").splitlines())
@@ -258,7 +259,7 @@ def validate(root):
             problems.append(f"helper not linked by main: {item}")
     add("LINKS", problems, "seven direct helper links; project Markdown links resolve")
 
-    clean, unfinished, paths = [], [], []
+    clean, unfinished, paths, retired = [], [], [], []
     scanned = 0
     validator_name = (SKILL_DIR / "scripts/validate_skill.py").as_posix()
     for file in sorted(root.rglob("*")):
@@ -280,11 +281,43 @@ def validate(root):
                     unfinished.append(f"unfinished marker at {location}")
                 if file.suffix == ".md" and re.search(RULES["windows"], row):
                     paths.append(f"Windows path at {location}")
+                if file.suffix == ".md" and re.search(RULES["retired_interaction"], row, re.I):
+                    retired.append(f"obsolete user-facing interaction at {location}")
         except (OSError, UnicodeError, ValueError, SyntaxError) as error:
             clean.append(f"scan failed for {relative}: {error}")
     add("CLEAN_ROOM", clean, f"{scanned} Markdown/Python files scanned; only own rule constant excluded")
     add("COMPLETENESS", unfinished, "no unfinished authoring markers")
     add("PATH_STYLE", paths, "Markdown paths use forward slashes")
+    add("NO_MODE_SWITCHES", retired, "Markdown has no retired mode switches or intermediate selection gate")
+
+    problems = []
+    def stage_body(number):
+        fragment = main.partition(f"### Stage {number}｜")[2]
+        return fragment.split("\n### Stage ", 1)[0].split("\n## ", 1)[0]
+    route = stage_body(1).partition("**1D｜自主跨学科判断与路由**")[2]
+    for label in ("高价值跨界", "局部可跨界", "更适合单学科深潜"):
+        if label not in route:
+            problems.append(f"missing Stage 1D routing decision: {label}")
+    if "(references/cross-domain-atlas.md)" not in route:
+        problems.append("Stage 1D must directly route suitable cases to the atlas")
+    if not re.search(r"7[–-]10\s*个", stage_body(2)):
+        problems.append("Stage 2 must specify 7-10 prototypes")
+    third = stage_body(3)
+    for expression in (r"精选\s*5\s*个", r"至少覆盖\s*3\s*种", r"纯理论.*?至少\s*2\s*种"):
+        if not re.search(expression, third):
+            problems.append("Stage 3 needs five directions and explicit general/theory style coverage")
+    fourth = stage_body(4)
+    if "补位" not in fourth or "不足五项" not in fourth:
+        problems.append("Stage 4 must support checked replacements and honest shortfalls")
+    contract = main.partition("## Output Contract")[2].partition("\n## ")[0]
+    if "[Assumed]" not in main or "不进行中途问答" not in contract:
+        problems.append("universal input contract must state assumptions and no intermediate questions")
+    template = text_files.get((SKILL_DIR / "resources/idea-blueprint-template.md").as_posix(), "")
+    for phrase in ("Idea 1", "Idea 5", "全景解剖摘要", "编号/标题", "主风格与通路",
+                   "是否跨域及源学科", "核心突破赌注", "首周验证成本", "建议优先顺序"):
+        if phrase not in template:
+            problems.append(f"missing compact output field: {phrase}")
+    add("UNIVERSAL_DELIVERY", problems, "autonomous routing, 7-10 prototypes, five blueprints and comparison contract present")
 
     problems = []
     def get(name):

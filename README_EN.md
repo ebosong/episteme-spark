@@ -1,181 +1,170 @@
+<div align="center">
+
 # Episteme-Spark
 
-**A research ideation skill built around deep first principles and optional cross-domain reasoning.**
+**Any Input · Zero Modes · Zero Mid-Run Pauses · Autonomous First Principles & Cross-Domain Judgment · Five Novel Ideas in One Shot**
 
-[中文](README.md) · [Methodology](docs/methodology.md) · [Instructions](skills/deep-ideator/SKILL.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Skill: deep-ideator](https://img.shields.io/badge/Skill-deep--ideator-8A2BE2.svg)](skills/deep-ideator/SKILL.md)
+[![Disciplines: All Fields](https://img.shields.io/badge/Disciplines-All%20Fields-00A86B.svg)](skills/deep-ideator/references/cross-domain-atlas.md)
+[![Validator: Zero Dependencies](https://img.shields.io/badge/Validator-Python%20Stdlib-orange.svg)](skills/deep-ideator/scripts/validate_skill.py)
 
-`deep-ideator` accepts a research area, concept keywords, or papers. It produces research blueprints that identify a substantive claim, retain real-world conditions, compare alternative explanations, and specify a falsification plan.
+[中文](README.md) · [Methodology](docs/methodology.md) · [Skill Entry](skills/deep-ideator/SKILL.md) · [Showcases](skills/deep-ideator/examples/showcase-cases.md)
 
-| Common failure | Required response |
-| --- | --- |
-| Incremental modules presented as conceptual progress | Name conventional solutions before changing the underlying question |
-| A frontier problem reduced to a solved idealization | Preserve one or two frontier anchors and test their removal |
-| Keywords combined by naming a new module | Extract each relation independently and test the proposed bridge |
-| Similar prior work followed only by a disclaimer | Revise one supported assumption in a bounded collision-to-pivot round |
-| An experiment plan without a discriminating prediction | Specify both executable operations and a signature prediction |
+</div>
 
-## Start here
+---
 
-```bash
-git clone https://github.com/ebosong/episteme-spark.git
-cd episteme-spark
-python skills/deep-ideator/scripts/validate_skill.py
-```
+> **Epistēmē** (Greek: principled scientific knowledge) + **Spark** (breakthrough ignition)
+>
+> Drop in **a research area, keywords, a rough idea, or 1–3 papers/abstracts**. `deep-ideator` silently adapts without asking setup questions, dives into five-level First Principles, autonomously decides **whether and how** to bridge disciplines, and delivers **five distinct, falsifiable research blueprints + a one-page comparison table** in a single response.
 
-Validation requires Python 3.9+ and no third-party packages. It does not generate ideas; the host agent reads the skill and performs the workflow.
+---
 
-To try it without installation, ask an agent working in this repository:
+## Why Episteme-Spark?
 
-```text
-Read skills/deep-ideator/SKILL.md and the relevant linked references.
-Use Auto mode to explore algorithmic governance and public trust.
-Label missing context as assumptions. Search actual prior work when tools are
-available; otherwise keep novelty explicitly unverified.
-```
+Brainstorming research or technical ideas with general-purpose AI routinely falls into two traps:
 
-## Three first-class inputs
+1. **Incremental Engineering Patches**: AI defaults to high-probability tropes—adding a weight, swapping a backbone, or pasting two buzzwords together—with zero conceptual progress.
+2. **Re-inventing Textbook Wheels**: When pushed for "first principles," AI often strips away modern real-world conditions and re-derives solved classical idealizations as if they were original breakthroughs.
 
-### Domain or open problem
+`deep-ideator` turns philosophy of science (Lakatos, Einstein, Peirce) and human creative cognition into a frictionless, five-stage ideation engine:
 
-```text
-Use deep-ideator to explore degradation at solid-state battery interfaces.
-Offer possible scopes before committing to one material or method.
-I have six months, public data, existing measurement records, and modeling skills.
-Prepare the two-column register, operational definitions, and frontier anchors.
-Pause at Checkpoint 1 so I can select the most useful impasse.
-```
+| Common AI Ideation Failure | How `deep-ideator` Fixes It |
+| :--- | :--- |
+| Incremental tweaks disguised as breakthroughs | **Two-Column Suppression**: explicitly names conventional patches (Column A) and known classical bedrock (Column B) as baselines, forbidding rebranding |
+| Shallow cost-breakdown "first principles" | **L1–L5 Layered Anatomy**: probes hard core vs. protective belt, operational definitions, class-wide principle limits, and anomaly-driven abduction |
+| Over-abstraction into solved toy problems | **Contemporary Frontier Anchors + Deletion Test**: retains 1–2 irreducible real-world conditions; removing them must not collapse back into Column B |
+| Multi-keyword inputs reduced to `A + B` pasting | **Relational Extraction & Failure Boundaries**: extracts each side's relational structure independently and tests whether a bridge yields new predictions |
+| Forced cross-disciplinary gimmicks | **Stage 1D Autonomous Cross-Domain Judgment**: explicitly decides whether and how to bridge disciplines; disciplinary deepening stands as an equal path |
+| Prior-work overlap followed only by a disclaimer | **One-Round Collision-to-Pivot**: extracts two text-supported premises from real colliding papers and revises one to sharpen the frontier claim |
+| Vague proposals with no kill condition | **Dual-Dimension 7-Day Falsification**: combines executable daily actions with a discriminating signature prediction (`Sig`) and `Go / No-Go / Inconclusive` |
 
-The adapter makes the selected scope explicit instead of silently replacing a broad area with a popular implementation.
-
-### Single or multiple keywords
-
-```text
-Use deep-ideator. Keywords: active immune tolerance + continual learning
-in foundation models. Auto mode, offline for this run.
-Describe both relational structures before proposing a bridge.
-Identify a new discriminating prediction and where the biological analogy fails.
-Do not attach a biological name to an otherwise unchanged module.
-```
-
-A single keyword such as “negative space” starts with an operational definition, a boundary example, and a change of context or carrier. An unrelated discipline is not required.
-
-### Papers or abstracts
-
-```text
-Use deep-ideator on the materials-science abstract I will provide.
-Separate explicit statements, inferred assumptions, and unknown details.
-Examine whether mass loss and structural degradation have been operationalized
-as the same thing. Do not invent sample sizes, instruments, or unreported controls.
-Auto mode: return three directions and a first-week verification plan.
-```
-
-The skill can use one to three full papers, excerpts, abstracts, or links. An abstract's silence is not proof that the authors omitted an experiment.
-
-## Interaction modes
-
-Ordinary use pauses after Stage 1 at **Checkpoint 1**. The user selects the question worth pursuing.
-
-**Auto** runs through the checkpoint only when explicitly requested. Missing context is marked `[Assumed — 请按需修正]`; it never implies that data access or experiment approval already exists.
-
-**Upgrade** treats an existing proposal as a baseline to surpass. It can be combined with any input type and with Auto. The method may survive as a useful application even if its novelty claim does not.
+---
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    A["Stage 0: adapt input and record constraints"] --> B["Stage 1: two columns, L1-L5, frontier anchors"]
-    B --> C{"Checkpoint 1: selection or Auto?"}
-    C -->|Yes| D["Stage 2: generate and explore"]
-    C -->|No| U["Wait for user selection"]
-    U --> D
-    D --> E["Stage 3: diversify and deepen"]
-    E --> F["Stage 4: evidence, S1-S6, four axes, kill test"]
+    S0["Stage 0: Silently interpret input & vault V"] --> S1["Stage 1: Two columns · L1-L5 · Frontier anchors"]
+    S1 --> R{"Stage 1D: Autonomous cross-domain judgment"}
+    R -->|High or local value| X["Read atlas · pick 1-3 distant relational anchors"]
+    R -->|Disciplinary deepening| D["Develop native concepts & mechanisms"]
+    X --> S2["Stage 2: Generate 7-10 distinct prototypes"]
+    D --> S2
+    S2 --> S3["Stage 3: Select 5 · >=3 primary styles · Sig"]
+    S3 --> S4["Stage 4: Prior-art pivot · S1-S6 · replacements"]
+    S4 --> O["One overview + 5 compact blueprints + comparison table"]
 ```
 
-The five levels move from observed components to basic commitments, operational definitions, class-wide constraints, and abductive explanations with additional predictions.
+### Key Mechanisms
 
-Five equal pathways support conceptual revision, anomaly explanation, principled limits, problem/carrier redesign, and optional structural integration. The atlas contains twelve knowledge categories with six relational prototypes each, indexed by twelve motifs. It is loaded only when relevant.
+- **Five-Level First Principles (`L1–L5`)**: Phenomenon & variables (`L1`, entry only) → hard core vs. protective belt (`L2`) → operational re-definition (`L3`) → class-wide principle boundaries (`L4`) → anomaly-driven abductive hypotheses & new predictions (`L5`).
+- **Autonomous Cross-Domain Routing × 12-Domain Knowledge Atlas**: Stage 1D explicitly chooses **high-value cross-domain work**, **local cross-domain opportunity**, or **disciplinary deepening**. When bridging adds real predictive power, it consults the [12-category × 12-motif atlas](skills/deep-ideator/references/cross-domain-atlas.md) spanning formal, physical, life, ecological, neural/cognitive, medical, economic/game, social/legal, engineering/design, linguistic, historical/philosophical, and artistic/aesthetic structures.
+- **Epistemic Style Diversity**: The final **5 blueprints** span at least **3 of 4 primary styles** (formal theory, physical/system mechanism, empirical/causal, conceptual/carrier reconstruction; at least **2** under strictly theoretical scopes), judged by primary claim and decisive evidence.
+- **Four Original Value Axes + `S1–S6` Stress Tests**: Grounds value across Conceptual Shift, Explanatory & Predictive Power, Structural Generality, and Frontier Leverage & Testability (no fabricated acceptance scores), audited by precedent/pivot (`S1`), depth/relapse (`S2`), cross-domain emergence (`S3`), discrimination (`S4`), hidden premises & boundaries (`S5`), and edge-preserving downscaling (`S6`).
 
-Three final directions should span at least two primary epistemic styles: formal theory, physical/system mechanism, empirical/causal investigation, or conceptual/carrier reconstruction. This does not require multiple disciplines. A request for one direction remains a request for one direction.
+---
 
-## What a blueprint contains
+## One Line In, Five Distinct Ideas Out
 
-1. The changed question, conventional baselines, known foundations, and retained frontier anchors.
-2. Variables, relations, mechanism, and unresolved bridge; a mapping only when actually used.
-3. A signature prediction, abbreviated **Sig**, contrasting the proposal with a named alternative.
-4. Relevant value axes and the concrete findings of S1-S6.
-5. A minimal test setting, available resources, and unresolved dependencies.
-6. A seven-day plan with Go, No-Go, and Inconclusive conditions.
+No switches to memorize and no mid-run questionnaires. Domain, Keywords, Papers, and existing ideas act as silent internal lenses; missing context is lightly marked `[Assumed]`:
 
-The four axes concern conceptual shift, explanatory/predictive power, structural generality, and frontier leverage/testability. They are explained with evidence rather than aggregated into a score or publication probability.
+```text
+# A domain or open problem
+Use deep-ideator: degradation at solid-state battery interfaces.
 
-The pressure tests address precedent (S1), superficial depth (S2), structural emergence (S3), discrimination (S4), assumptions and hard boundaries (S5), and preservation of the core question in a smaller test (S6).
+# Single or multiple keywords
+Use deep-ideator: active immune tolerance and continual learning in foundation models.
 
-When prior work substantially overlaps, **Collision-to-Pivot** allows one round: identify actual sources, extract two supported premises, revise one through conceptual analysis, and state the narrower claim and new prediction. Missing evidence is reported, not filled with invented premises.
+# A paper abstract or existing rough idea
+Use deep-ideator on this abstract: "A film loses mass more rapidly at high humidity; the abstract does not report thickness or moisture correction."
+```
 
-Offline status is `[未联网查重 — 拿到邻近文献后可触发 Collision-to-Pivot]`. A real preliminary search uses `[已联网初查]`; neither status certifies novelty. User-supplied full texts can support a bounded comparison even without network access.
+> **Minimal-Input Trial Highlight**: Given just a short phrase (*"finite memory in embodied navigation"*), `deep-ideator` ran end-to-end with zero questions, checked 2024–2026 literature for real Collision-to-Pivot refinement, judged disciplinary deepening more appropriate than decorative analogies, and delivered **5 distinct blueprints spanning all 4 primary epistemic styles** plus a prioritized 7-day execution table.
 
-## Installation across hosts
+---
 
-Run full validation in the source repository first. Copy the entire `skills/deep-ideator/` folder, including references. The validator checks the whole repository; run it from the source checkout if only the skill folder was installed.
+## Quick Install (Multi-Host Compatible)
 
-From the repository root, choose one destination:
+> Note: Copy the **entire `skills/deep-ideator/` directory** (copying only `SKILL.md` leaves out its on-demand references).
 
+### 1. Clone and Run the Zero-Dependency Validator
 ```bash
-# Codex user location; a project can instead use .agents/skills
-spark_parent="$HOME/.codex/skills"
-# Claude Code: spark_parent="$HOME/.claude/skills"
-# Cursor: spark_parent="$HOME/.cursor/skills"
-# Antigravity: spark_parent="$HOME/.gemini/config/skills"
+git clone https://github.com/ebosong/episteme-spark.git
+cd episteme-spark
+python skills/deep-ideator/scripts/validate_skill.py
+```
+> Requires Python 3.9+ with no third-party packages. The script runs 13 static structural and hygiene checks; ideas are generated by your host AI agent reading the skill.
 
-if [ -e "$spark_parent/deep-ideator" ]; then
-  printf '%s\n' 'Destination exists; compare or back it up first.' >&2
-  exit 1
-fi
+### 2. Install into Your Agent Client
+
+**macOS / Linux (Bash / Zsh)**
+```bash
+# Pick one target directory for your host client:
+# Codex (user):       spark_parent="$HOME/.codex/skills"   # or project-level .agents/skills
+# Claude Code (user): spark_parent="$HOME/.claude/skills"
+# Cursor (user):      spark_parent="$HOME/.cursor/skills"
+# Antigravity (user): spark_parent="$HOME/.gemini/config/skills"
+
+spark_parent="$HOME/.codex/skills"
 mkdir -p "$spark_parent"
 cp -R skills/deep-ideator "$spark_parent/deep-ideator"
 ```
 
-Current Codex documentation also lists `~/.agents/skills/` for user discovery. Choose the path your client uses and avoid duplicate installations. Project discovery uses `.agents/skills/`. [Codex documentation](https://learn.chatgpt.com/docs/build-skills)
-
-PowerShell installation uses the same choice of directory:
-
+**Windows (PowerShell)**
 ```powershell
+# Pick one target path:
+# Codex: '.codex/skills' | Claude Code: '.claude/skills'
+# Cursor: '.cursor/skills' | Antigravity: '.gemini/config/skills' | Project: './.agents/skills'
 $sparkParent = Join-Path $env:USERPROFILE '.codex/skills'
-# Alternatives: '.claude/skills', '.cursor/skills', '.gemini/config/skills'
-# Project scope: './.agents/skills'
-$sparkTarget = Join-Path $sparkParent 'deep-ideator'
-if (Test-Path -LiteralPath $sparkTarget) { throw 'Destination exists; compare or back it up first.' }
 New-Item -ItemType Directory -Path $sparkParent -Force | Out-Null
-Copy-Item -LiteralPath './skills/deep-ideator' -Destination $sparkTarget -Recurse
+Copy-Item -LiteralPath './skills/deep-ideator' -Destination (Join-Path $sparkParent 'deep-ideator') -Recurse
 ```
 
-Invoke `$deep-ideator` in Codex or `/deep-ideator` through Claude Code's skill command mechanism. In other hosts, use their skill selector or explicit natural-language reference. Tool access and discovery are controlled by the host; portable packaging does not certify runtime behavior in every client.
+- **Invocation**: `$deep-ideator` in Codex, `/deep-ideator` in Claude Code, or by naming `deep-ideator` in any compatible host.
+- **Try Without Installing**: Open this repository as a workspace and ask your agent to read [skills/deep-ideator/SKILL.md](skills/deep-ideator/SKILL.md).
+- Host documentation: [Codex](https://learn.chatgpt.com/docs/build-skills) · [Claude Code](https://code.claude.com/docs/en/skills) · [Cursor](https://cursor.com/docs/context/skills) · [Antigravity](https://antigravity.google/docs/skills/).
 
-Host references: [Claude Code](https://code.claude.com/docs/en/skills), [Cursor](https://cursor.com/docs/context/skills), [Antigravity](https://antigravity.google/docs/skills/).
+---
 
-## Validation and repository map
+## What Each Response Delivers
 
-```bash
-python skills/deep-ideator/scripts/validate_skill.py
+1. **One Compact Overview**: scope & `[Assumed]` context, two-column baselines, L2–L5 insights, frontier anchors, and the explicit **Stage 1D cross-domain decision**.
+2. **Five Compact Blueprints (`Idea 1–5`)**, each with six modules: changed question & frontier anchors · core mechanism (with a 4-step mapping & failure-boundary table only when cross-domain is used) · signature prediction `Sig` · value axes & `S1–S6` audit (including prior-art status and Collision-to-Pivot) · minimal test setting · 7-day falsification plan (`Go / No-Go / Inconclusive`).
+3. **One-Page Comparison Table & Decision Log**: compares all five directions by style, pathway, cross-domain status, core bet, first-week cost, and suggested priority. Rejected candidates may be replaced from unused Stage 2 prototypes; if fewer than five survive, the shortfall is reported honestly rather than padding with blacklisted baselines.
+
+---
+
+## Repository Layout
+
+```text
+episteme-spark/
+├── LICENSE                                         # MIT License
+├── README.md                                       # Chinese README
+├── README_EN.md                                    # English README (this file)
+├── docs/
+│   └── methodology.md                              # Methodology whitepaper
+└── skills/
+    └── deep-ideator/
+        ├── SKILL.md                                # 5-stage uninterrupted cognitive workflow
+        ├── references/
+        │   ├── input-adapters.md                   # Silent Domain / Keywords / Paper lenses
+        │   ├── first-principles-depth.md           # L1-L5, two-column register, frontier anchors
+        │   ├── cognitive-pathways.md               # Autonomous routing, 5 pathways, diversity, lab review
+        │   ├── cross-domain-atlas.md               # 12-domain x 12-motif atlas (loaded on demand)
+        │   └── stress-test-and-grounding.md        # S1-S6, collision-to-pivot, 4 axes, 7-day protocol
+        ├── resources/
+        │   └── idea-blueprint-template.md          # Compact 5-blueprint & comparison template
+        ├── examples/
+        │   └── showcase-cases.md                   # Multi-input showcase examples
+        └── scripts/
+            └── validate_skill.py                   # Zero-dependency 13-check static validator
 ```
 
-The script checks thirteen deliverables, metadata, line counts, seven direct references, framework identifiers, atlas coverage, paths, and specified text residues. `CLEAN_ROOM` scans Markdown and Python, excluding only the validator's own literal rule constant.
+---
 
-Acceptance requires `FAIL=0`; release material should also have `WARN=0`. The main instruction target is 280-400 lines and the methodology document is 150-250 lines. Metadata parsing supports this package's flat string format, not arbitrary YAML.
+## Scope & License
 
-- [Input adapters](skills/deep-ideator/references/input-adapters.md)
-- [First-principles depth](skills/deep-ideator/references/first-principles-depth.md)
-- [Cognitive pathways](skills/deep-ideator/references/cognitive-pathways.md)
-- [Cross-domain atlas](skills/deep-ideator/references/cross-domain-atlas.md)
-- [Stress tests and grounding](skills/deep-ideator/references/stress-test-and-grounding.md)
-- [Blueprint](skills/deep-ideator/resources/idea-blueprint-template.md)
-- [Three input showcases](skills/deep-ideator/examples/showcase-cases.md)
-
-## Limits and license
-
-The project is written as a standalone implementation of its supplied requirements and has no dependency on another skill package. Text-residue scanning cannot establish historical independence, legal provenance, scientific originality, or correctness.
-
-Cognitive labels organize work; examples and synthetic abstracts are teaching materials, not reported discoveries. Claims still need appropriate proofs, observations, experiments, and independent scrutiny.
-
-Distributed under the [MIT License](LICENSE). The two owner-supplied copyright fields are intentionally unfilled; the publisher must supply the real year and rights holder. Subject to the license terms, the material may be used, modified, and distributed, including commercially.
+- **Epistemic Honesty**: `deep-ideator` is a hypothesis and blueprint generator, not a substitute for experiments, formal proofs, or independent peer review. Offline runs carry `[未联网查重 — 拿到邻近文献后可触发 Collision-to-Pivot]` and never fabricate citations or results.
+- **License**: Released under the [MIT License](LICENSE) (fill in your year and rights holder in `LICENSE` before publishing). Issues, cross-domain showcases, and PRs are welcome!
