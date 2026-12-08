@@ -1,161 +1,159 @@
-# 生成、探索与深化
+# Exploration Pathways, Offensive Engines & Deepening
 
-认知研究在这里提供工作组织的启发，不是关于 Agent 具有生物脑网络的断言。
-生成、突显、评估三种工作状态分别控制何时允许大胆猜想、何时深化、何时要求证据。
-不要以神经术语为流程有效性背书，也不声称这些步骤已经提高科研成功率。
+Cognitive-science concepts here organize workflow phases and do not assert that an agent possesses biological brain networks.
+Generative, salience, and evaluative phases govern when to hypothesize boldly, when to deepen, and when to enforce evidence—never cite neural terminology as proof of effectiveness.
 
-## 七项可执行认知动作
+## Seven Executable Cognitive Operations
 
-1. **抑制首选反应**：先把最顺手的解法外显，记录改名后的同类操作，后续把它们作为比较对象。
-2. **生成—探索交替**：先提出尚不完整的结构，演算一个后果，再修改结构；至少留下一个实质修改前后对照。
-3. **从反常找问题**：追查被平均、筛除或当作例外的现象，分清真实材料与构造反例。
-4. **利用僵局换表征**：把无法同时满足的要求拆开，尝试改变对象、坐标、约束或观察者。
-5. **演练动态场景**：按时间推进机制，定位两模型首次作出不同预测的节点。
-6. **按关系检索知识**：寻找结构对应而非词语相似，检验映射在哪个条件断裂。
-7. **建设性组会**：用互补问题修改想法；同一助手的角色切换不是独立评审。
+1. **Inhibit prepotent responses**: Make obvious approaches explicit along with their rebranded equivalents, then treat them as strong baselines.
+2. **Geneplore oscillation**: Propose a rough preinventive structure, trace a consequence, and revise the structure—retaining at least one concrete before/after change.
+3. **Anomaly-driven problem finding**: Track observations routinely averaged away or dismissed as outliers, separating empirical materials from constructed counterexamples.
+4. **Impasse-driven representational change**: Decompose irreconcilable demands by shifting entities, coordinates, constraints, or observers.
+5. **Dynamic mental simulation**: Step a mechanism forward in time to pinpoint where competing models first diverge.
+6. **Relational knowledge retrieval**: Match high-order relational structure rather than surface vocabulary, and test where the mapping breaks.
+7. **Constructive lab review**: Apply complementary critiques to sharpen mechanisms; role-switching within one assistant is not independent peer review.
 
-Stage 2 不用设备、周期或发表压力评价原型；这些条件先登记，集中在 Stage 4 处理。
-这不取消事实、逻辑与执行授权边界，也不允许把想象写成实测。
-一般先完成一轮生成—探索；第二轮必须改变关系或预测，不能无限添加同义句。
+Stage 2 never evaluates prototypes by equipment, schedule, or publication pressure; those constraints stay vaulted until Stage 4.
+Factual honesty, logic, and authorization boundaries remain active; never present imagination as empirical observation.
+Run one full generate-explore cycle by default; a second cycle must change a relation or prediction rather than rephrasing.
 
-## P1｜本学科概念与基本承诺
+## P1 | Native Concepts & Commitments
 
-当所有候选都继承同一个定义时，从如何判断对象存在开始重构。
-典型动作是把固定属性改为关系，把当前读数改为未来响应，把内部物体改为可操作区分。
-要求一个最小反例说明新旧定义不同，并写改定义后仍保留的成功解释。
-适合纯理论深潜，无需外部学科；不得用宏大哲学词替代判断程序。
+When every candidate inherits the same definition, rebuild from the operational test of what counts as an instance.
+Typical moves turn fixed attributes into relations, current readings into future responses, or internal objects into operational distinctions.
+Supply a minimal counterexample separating old and new definitions and state which prior successes remain preserved.
+Well suited for pure disciplinary depth with zero external fields; never substitute grand philosophy for concrete decision procedures.
 
-## P2｜异常的生成机制
+## P2 | Generative Mechanisms of Anomalies
 
-当反复失败、方向相反或时序效应无法被现成解释消化时，提出生成异常的关系。
-把异常 C、解释 A、独立预测 D 和竞争 A′ 并列，防止事后故事覆盖一切结果。
-关注可介入的中间过程，区别于只拟合异常的形状。
-没有真实异常可从思想实验开始，但状态必须清楚。
+When recurring failures, sign reversals, or ordering effects resist current explanations, propose the underlying generative mechanism.
+Place anomaly `C`, hypothesis `A`, independent prediction `D`, and competitor `A'` side by side so post-hoc storytelling cannot explain everything.
+Target intervenable intermediate processes rather than curve-fitting the anomaly's shape.
+When real anomalies are absent, start from an explicitly labeled thought experiment.
 
-## P3｜极限与原理边界
+## P3 | Extremal Limits & Principle Boundaries
 
-当理想化边界、尺度或观察顺序决定结果时，尝试刻画整类解的限制。
-由退化情形、零量、大尺度或对称条件提出命题，然后找反例与达到条件。
-把“更多总会更好”改为带条件的单调性命题，再检验何时失效。
-定义、猜想、已证基础和新增证明义务必须分开；一条曲线不是普遍定理。
+When idealized boundaries, scales, or observation order govern outcomes, characterize constraints across an entire class of solutions.
+Derive candidate propositions from degenerate cases, zero/infinite limits, or symmetry conditions, then search for counterexamples and achievability constructions.
+Replace "more is always better" with conditional monotonicity propositions and specify failure regimes.
+Separate definitions, conjectures, known foundations, and new proof obligations; a plotted curve is not a universal theorem.
 
-## P4｜任务与承载方式
+## P4 | Task & Carrier Redesign
 
-当代理问题制造不必要复杂性时，重新定义成功或移动实现功能的位置。
-可在空间、时间、条件或整体/局部四个方向分离冲突，检查谁承担了新成本。
-移除一个模块后若真实目标仍可实现，解释为什么原模块曾被认为必要。
-外部痕迹、身体状态、制度默认或材料组织都可能承载功能，但必须计入信息与代价。
+When proxy formulations induce unnecessary complexity, redefine success or relocate where a function is realized.
+Separate conflicts across space, time, condition, or whole-vs-part, tracking who absorbs any shifted cost.
+When removing a module leaves the real objective achievable, explain why that module had seemed necessary.
+External traces, physical morphology, institutional defaults, or material structure can carry function, provided all information and costs are accounted for.
 
-## P5｜远缘结构的整合
+## P5 | Cross-Domain Structural Integration
 
-当输入关系提示另一领域具有不同解法时，才调用图谱。
-先列源关系成立的前提，再给目标侧操作对应，最后找整合后的新增预测。
-映射断裂不是污点：若能明确修复它，修复本身可能成为研究对象。
-严格同构需要证明；证据不足时只称结构类比，不将词语相似视为理论迁移。
+Invoke the atlas only when relational structure signals a genuinely different mechanism in a distant domain.
+State source validity conditions, map operational correspondences on the target side, and derive an emergent prediction absent from either side alone.
+A mapping fracture is a feature, not a flaw: repairing where the source premise breaks often yields the real contribution.
+Strict isomorphism requires proof; without proof call it structural analogy, never mistaking shared wording for theoretical transfer.
 
-## 选择与记录
+## Selection & Prototype Logging
 
-自然采用最适合僵局与 Stage 1D 判断的两至三条通路，不预设跨界比例或以跨域距离排序。
-多关键词如果只在同一领域内形成张力，也可使用 P1/P2/P4，不必激活 P5。
-一个原型 I 至少记录：入口来源、P 通路、O 引擎、进攻/防御定位、T、经典基础、FA、终极能力、核心原语、Sig 和桥接缺口。
-默认生成 7–10 个原型，精选 5 个方向，其余保留为待检查备选；内容重复就合并，不靠更换标题凑数。
-明确桥接缺口是为了研究它，不能用一个无定义的全能模块假装已经解决。
+Choose 2–3 pathways naturally matching the impasse and Stage 1D routing, without preset cross-domain quotas or distance bonuses.
+Multi-keyword tensions inside one field can rely on P1, P2, or P4 without activating P5.
+Each prototype `I` logs: input provenance, `P` pathway, `O` engine, Offensive/Defensive stance, `T`, classical bedrock, `FA`, North-Star capability, core primitive, `Sig`, and unresolved bridge.
+Generate **7–10 prototypes**, select **5 directions**, and keep the remainder as unchecked reserves; merge duplicates instead of padding via re-titling.
+Expose unresolved bridges to target them for research rather than hiding them inside an undefined universal module.
 
-## O1–O4：进攻性破局引擎
+## O1–O4: Four Offensive Breakthrough Engines
 
-P1–P5 负责洞见来源，O1–O4 负责主干增量，两者正交；不增加跨学科配额，也不替代风格检查。
-生成 7–10 个原型时优先用下列引擎，记录哪类新能力或结构会因它成为可能。
+`P1–P5` govern how insight originates; `O1–O4` govern what main-path advance it unlocks. They are orthogonal, add no cross-domain quota, and never replace style diversity checks.
+Prioritize these engines when building the 7–10 prototypes, stating what new capability or structural simplification becomes possible.
 
-### O1｜优雅核心原语 / 算子统一
+### O1 | Unifying Core Primitive
 
-寻找能以一套明确关系承担多项功能的最小原语，例如统一状态表达、更新与组合，而不是把模块并成一个名称。
-写原语的输入、输出、状态及组合或不变条件，指出它能删除哪些手工接口与异常规则。
-核心 Sig 应体现组合性、可迁移性或在相同信息下的表示简化；不能只比较参数更少。
-若复杂性转移到不可见先验、数据清洗或更多外部调用，计入总账并撤回虚假简洁主张。
+Seek one minimal primitive carrying multiple functions through explicit relations (e.g., unifying representation, update, and composition) rather than grouping modules under one label.
+Specify inputs, outputs, state, composition or invariance laws, and exactly which manual interfaces or exception rules disappear.
+Its core `Sig` must demonstrate compositionality, transfer, or representational simplification under matched information—not merely fewer parameters.
+If complexity migrates into hidden priors, data cleaning, or extra external calls, account for the full bill and withdraw false simplicity claims.
 
-### O2｜能力上限跃迁（Impossible-to-Possible）
+### O2 | Capability Ceiling Jump (Impossible-to-Possible)
 
-先界定一个现有基准在指定条件下无法支持的任务族，再说明新机制如何增加可达能力。
-可关注新的任务组合、长时依赖、跨场景/对象迁移或过去不可识别的结构。
-区分“基准实测失败”“类内不可实现”与“理论不可能”；不把低成功率升格为不可能性证明。
-首周寻找一个能力见证及其强对照，不要求完成整个新任务族。
+Define a task family that named baselines fail to support under stated conditions, then show how the new mechanism expands reachable capability.
+Target novel task compositions, long-horizon dependencies, cross-context/object transfer, or previously unidentifiable structure.
+Distinguish empirical baseline failure, in-class unrealizability, and formal impossibility; never promote low accuracy into an impossibility proof.
+Week one seeks one concrete capability witness against a strong baseline rather than solving the entire task family.
 
-### O3｜缺陷反转为超能力（Liability-to-Superpower）
+### O3 | Liability-to-Superpower Inversion
 
-问遗忘、噪声、滑落、停顿或有限容量是否能直接执行抽象、辨识或搜索，而不只是被动容忍。
-给缺陷强度、可控介入和期望机制路径；在匹配预算下检查主动利用该现象是否产生新能力。
-移除该现象后能力应依机制预测下降，过强时又可能失效；这是一项待检验条件关系，不预设倒U曲线。
-单纯加降噪器、重试或恢复标志仍是防御，不因叫“利用失败经验”就算反转。
+Ask whether forgetting, noise, slip, pauses, or tight capacity can actively execute abstraction, identification, or search rather than merely being tolerated.
+Specify liability strength, controllable intervention, and expected mechanistic pathway; under matched budgets, test whether active exploitation yields new capability.
+Removing the liability should degrade the predicted mechanism while excessive strength may break it—state this as a conditional relation without assuming an inverted-U curve.
+Adding denoisers, retries, or rollback flags remains defensive regardless of calling it "leveraging failure."
 
-### O4｜新扩展轴与涌现杠杆（New Scaling Axis）
+### O4 | New Scaling Axis & Emergence Leverage
 
-提出新增可积累变量及单位，例如具有独立信息的交互、可组合经验或有结构的测试时计算。
-说明它如何改变能力而非仅增加调用；对齐总预算、已有训练数据及检索存储，排除隐形资源优势。
-给有限范围内的增长预测、可迁移任务、饱和与失效条件；只有多点曲线不能声称普适扩展律。
-首周可检查一跳增量是否产生所预期的新行为；长期持续增长是 North-Star 的后续证明义务。
+Propose a newly accumulable variable and explicit unit—such as informationally independent interactions, compositional experience, or structured test-time compute.
+Explain how it alters reachable capability beyond raw call volume; match total budget, training data, and retrieval storage to exclude hidden resource advantages.
+Give finite-regime growth predictions, transferable tasks, saturation, and failure bounds; a few plotted points do not establish a universal scaling law.
+Week one tests whether one increment induces the predicted new behavior; sustained long-term scaling remains a North-Star obligation.
 
-## 进攻性配比门控
+## Offensive Portfolio Gate
 
-最终五项至少 3 项进攻型，通常优先四攻一守；防御型至多 1 项，且需揭示根因机制。
-每项必须二选一：进攻型（提上限/新原语/新能力/缺陷转超能力）或防御型（至多1项）。
-二分标签下完整五项实际为四攻一守或五项进攻；不得用未标项、混合标签藏入更多防御。
-定位依据是核心任务、简洁原语、能力见证或扩展变量，不是标题里的“统一”“主动”或 O 编号。
-纯防御性补丁即使对少数错误有效，也不进入核心五项；根因防御例外仍需明确机制与独立预测。
-先分别给 North-Star 与首周探针，再判定位：如果整项终极目标仍只减少同一任务的局部出错，不能算进攻。
-风格与定位独立：一个理论可以界定新能力，一项实证可以发现新的扩展轴；不是所有进攻都需证明定理。
-不足配比时从不同原型补位并完整检查，仍不足则如实交付缺口，不能伪造能力提升或把防御重新命名。
+Among the 5 final blueprints, **at least 3 must be offensive** (typically targeting 4 offensive / 1 defensive or 5 offensive); **at most 1 may be defensive**, and only when it exposes a root mechanism.
+Assign every blueprint a strict binary choice: `Offensive (ceiling / core primitive / new capability / liability inversion)` or `Defensive (max 1)`.
+Under this binary gate, a full five-card set is 4 offensive + 1 defensive or 5 offensive; never use neutral or hybrid tags to smuggle in extra defense.
+Judge stance by core task, clean primitive, capability witness, or scaling variable—not buzzwords like "unified", "active", or O-codes.
+Purely defensive patches never enter the headline five even if useful on rare errors; the at-most-one root-defense slot still requires a clear mechanism and independent prediction.
+Write North-Star Ambition and the week-one probe before assigning stance: if the entire North-Star still only reduces local errors on an unchanged task, it is not offensive.
+Stance and epistemic style are independent: theory can bound new capabilities, empirical work can uncover scaling axes, and offensive ideas need not be theorems.
+If the gate fails, draw and fully verify a distinct reserve prototype; if still short, report the real gap instead of fabricating gains or relabeling defense.
 
-## 自主跨学科判断标准
+## Autonomous Cross-Domain Judgment Criteria
 
-Stage 1D 必须作出以下三选一判断及关系层理由，用户无需选择：
+Stage 1D must output one of three verdicts with relational justification—no user confirmation required:
 
-- **高价值跨界**：外部结构直接解释核心僵局，目标侧有可操作对应，裂口修复会改变 Sig；立即读取图谱，选 1–3 个远缘锚点，在相关原型中实际展开 P5。
-- **局部可跨界**：外部关系只对一个子机制、识别或表征环节有增量；按需读取图谱并选 1–3 个锚点，仅在对应候选使用 P5，其他方向留在本学科。
-- **更适合单学科深潜**：本学科已有精确语言，外部类比未增加可检验预测，或映射主要靠词语相似；明确坚持 P1–P4，不为表现丰富而展开图谱。
+- **High-Value Cross-Domain**: External structure directly explains the core impasse, maps operationally to target variables, and its failure-boundary repair alters `Sig`; read the atlas immediately, select 1–3 distant anchors, and deploy P5 in fitting prototypes.
+- **Local Cross-Domain Opportunity**: External relations add leverage to one submechanism, identification step, or representation; read the atlas on demand, select 1–3 anchors, apply P5 only to that subproblem, and keep other directions native.
+- **Disciplinary Deepening**: Native discipline already offers precise language, external analogies add no testable prediction, or similarity is merely lexical; stay cleanly within P1–P4 without opening the atlas for appearances.
 
-每个远缘锚点写源学科与高阶关系、目标变量/操作、映射断裂及修复试验，名称列表不能代替这四项。
-跨界适合性与 FA 来源状态分别判断，不能因为借到理论就把待核验现实条件升级为事实。
-有高价值连接要在生成中探索，不得默认只做本学科；关系失败时自主调整路线并记日志，无需询问。
-未启用 P5 的方向以自然语言表达抽象结构，不输出 M 编号；材料融合不自动意味着理论跨界。
+Each distant anchor specifies source discipline and relational law, target variables/operations, mapping fracture, and repair test; a list of field names never suffices.
+Evaluate cross-domain fit independently of FA provenance—borrowing an elegant theory never converts an unverified real-world condition into fact.
+When a genuine high-value link exists, actually explore it in Stage 2 rather than defaulting to native work; if a mapping breaks down, revise routing autonomously and log it.
+Non-P5 directions describe abstract structure in plain language without M-codes; multi-material intake does not automatically imply cross-domain theory transfer.
 
-## 认识论风格检查
+## Epistemic Style Diversity Check
 
-5 个最终方向按主要主张与决定性证据，原则上至少覆盖 3 种主风格；严格纯理论限定至少 2 种：
+The 5 final directions normally cover **at least 3 primary styles** based on primary claim and decisive evidence (strictly theoretical scopes require **at least 2 styles**):
 
-- **理论型**：数学结构、界限、必要/充分条件，主要用证明与反例。
-- **机制型**：物理、连续动力学或系统相互作用，主要用机制测量与受控模型比较。
-- **实证型**：异常解释、因果识别或干预，主要用能够排除竞争解释的材料。
-- **重构型**：概念、承载方式或整合框架改变，主要证明操作定义及其新后果。
+- **Theoretical**: Mathematical structure, bounds, necessary/sufficient conditions; decisive evidence is proof or counterexample.
+- **Mechanistic**: Physical, continuous dynamical, or system-level interaction; decisive evidence is mechanistic measurement and controlled model comparison.
+- **Empirical**: Anomaly explanation, causal identification, or intervention; decisive evidence excludes competing explanations with real observations or experiments.
+- **Reconstructive**: Operational definition, functional carrier, or integrative framework shift; decisive evidence demonstrates revised operations and their distinct consequences.
 
-给每个方向一个主风格，附一句理由。配套模拟不自动让一个证明方向成为机制型。
-五个同类下界即使分别涉及不同对象，也仍可能只有一种风格。
-覆盖不足就改选或再构思，不能为了合格把一个题目贴多个标签。
-用户明确指定数量时不扩大范围；纯理论可区分形式边界与实质的概念/对象重构，但不能虚构经验研究或双重贴标。
-逐对比较研究赌注、作用机制与 Sig；三者相同的两项合并，用待检查备选补位。
-若真实无法满足数量或风格，给实际覆盖与缺口，不能为达标制造假设、跨界或新颖性。
-同一学科完全可以有不同风格；是否调用图谱与 P5 由 Stage 1D 决定，已判有价值的连接必须实际探索，不能只宣布跨界。
+Assign one primary style per direction with a one-sentence justification; an accompanying simulation never turns a proof-driven direction into Mechanistic.
+Five similar discrete lower bounds remain one style even if named after different subsystems.
+If coverage is insufficient, reselect or regenerate rather than tagging one direction with multiple styles.
+Respect explicit user count limits; pure theory can separate formal bounds from substantive conceptual/object reconstruction without inventing empirical studies.
+Compare every pair on core bet, mechanism, and `Sig`; merge duplicates and backfill from reserves.
+If genuine coverage falls short, disclose actual coverage and gaps instead of fabricating assumptions, cross-domain links, or novelty.
+One discipline easily spans multiple styles; Stage 1D decides whether the atlas and P5 enter, and declared high-value bridges must be genuinely explored.
 
-## 三视角组会
+## Three-Lens Constructive Review
 
-每个方向各接受两问，记录问题导致的实际改写，不生成长篇角色对白。
-对精选五项分别完成三个视角，保留关键变化即可；补位候选同样执行，不跳过深化。
+Apply two questions per lens to each of the 5 directions (and any replacements), recording concrete revisions rather than lengthy role-play scripts:
 
-**原理视角**
-1. 它只是让旧系统少犯一个错，还是让能力上限或范式优雅度跃迁？不依赖具体实现的主张与成立条件是什么？
-2. 核心机制是输入、输出与组合规律明确的简洁原语，还是一堆异常规则和状态标志位？删掉补丁后新增能力还由什么关系支撑？
+**Principle Lens**
+1. Does this merely prevent one error in an existing system, or elevate the capability ceiling or paradigm elegance? What implementation-independent claim and validity condition support it?
+2. Is the core mechanism one clean primitive with explicit inputs, outputs, and composition laws, or a pile of exception rules and status flags? If patches are stripped away, what relation still sustains the new capability?
 
-**裂口视角**
-1. 哪个最小反例或不对应的源前提最可能推翻解释？
-2. 修补后是否新增可检验关系，还是只增添自由参数？
+**Fracture Lens**
+1. What minimal counterexample or mismatched source premise is most likely to break this explanation?
+2. Does repairing the fracture add a testable relation or merely free parameters?
 
-**推演视角**
-1. 真实或构造场景中，新旧解释从哪一步开始预测不同？
-2. 改变动作顺序、观察者或尺度，分歧会增大、消失还是反转？
+**Simulation Lens**
+1. In a concrete real or constructed scenario, at which exact step do new and competing explanations first predict differently?
+2. How does that divergence expand, vanish, or invert when action order, observer, or scale changes?
 
-## Signature Prediction
+## Signature Prediction (`Sig`)
 
-用“在 C 下改变 X，本主张预测 Y，指定比较模型预测 Z”给签名预言，记为 Sig。
-Sig 与 S1–S6 的压力检查编号不同，不把预测编号和审计结果混用。
-没有唯一性就承认多个解释仍然相容；不可宣称所有旧范式都绝对解释不了。
-优先给出现与消失的边界、顺序效应或响应类型，而不是没有依据的提升比例。
-进攻型 Sig 应检验新能力或原语机制中的关键关系，不仅汇报旧任务错误减少；局部探针不承担证明整个 North-Star 的义务。
+Write every signature prediction in conditional form: *"Under condition `C`, manipulating `X` yields `Y` under this claim versus `Z` under named competitor `M`."*
+Keep `Sig` distinct from `S1–S6` audit labels.
+When uniqueness fails, acknowledge compatible alternatives rather than claiming no prior theory could ever explain the effect.
+Prefer onset/vanishing boundaries, ordering effects, or qualitative response regimes over ungrounded percentage-gain claims.
+Offensive `Sig` must probe the pivotal relation behind the new capability or core primitive—not merely fewer errors on an old task—while week-one probes need not prove the entire North-Star.

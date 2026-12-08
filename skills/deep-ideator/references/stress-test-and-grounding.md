@@ -1,137 +1,135 @@
-# 证据压力、价值坐标与小规模验证
+# Epistemic Stress Tests, Value Axes & Minimal Verification
 
-在 Stage 4 使用。先描述证据状态，再决定保留、修改、暂缓或撤回哪项主张。
-六项测试是提出问题的顺序，不是给研究者打分，也不折算成录用概率。
-每项记录检查对象、已知材料、仍缺什么与下一步；未知不自动等于错误。
-默认一轮交付五个紧凑蓝图及横向对比表，不在查新、条件匹配或筛选时暂停问用户。
-发散的进攻力度不降低这里的证据标准：大命题、局部心跳信号和已经取得的结果分别记录。
+Used in Stage 4. Establish evidence status first, then decide which claim to keep, revise, defer, or withdraw.
+The six stress tests form a structured audit sequence, not a score sheet or acceptance probability calculator.
+Log target claim, known evidence, open gaps, and next action for every item; unknown status never equals refutation.
+Deliver five compact blueprints plus a one-page comparison table in one uninterrupted turn without pausing to query the user.
+Exploratory ambition never relaxes convergence rigor: separate long-term propositions, local heartbeat signals, and already-verified facts cleanly.
 
-## S1｜先例与一次反击
+## S1 | Precedent Overlap & One-Round Collision-to-Pivot
 
-比较候选与最接近工作的对象、信息、定义、关系和可检验结论。
-有获准检索能力时实际检索，先阅读能支撑差异判断的原始材料，再作新颖性声明。
-不能只凭标题相近判重复，也不能凭没搜到就宣布空白。
+Compare each candidate against the closest prior work on target object, observability, operational definitions, relations, and testable conclusions.
+When permitted search tools are available, run targeted mechanism-level queries and read primary texts supporting differentiation before making novelty claims.
+Neither similar titles alone nor zero search hits certify duplication or blank-slate novelty.
 
-发现高重合时执行一次 Collision-to-Pivot：
+When substantial overlap appears, run one **Collision-to-Pivot** round:
 
-1. 选最接近的一至两篇真实材料，给出处与重合位置。
-2. 提取其结论依赖的两项条件，逐一注明明确陈述还是基于已读机制推断。
-3. 将其中最值得挑战的一项与 FA 对接，利用 L2/L3 改写，给新的命题、差异范围和 Sig。
-4. 对同一前作重新检查新命题，若仍等价就撤回当前原创主张；不开始无穷递归。
+1. Lock onto the 1–2 closest real works, citing exact provenance and overlap points.
+2. Extract 2 load-bearing conditions their result depends on, marking each as explicitly stated or inferred from read mechanisms.
+3. Couple the most challengeable condition with FA, revise it via L2/L3, and produce a tightened proposition, explicit difference boundary, and updated `Sig`.
+4. Recheck the revised claim against the same prior works; if still equivalent, withdraw that novelty claim instead of looping indefinitely.
 
-材料不足以支持两项条件时只列实际证据及缺口，不为完成格式编造作者前提。
-无检索且无原文时标 `[未联网查重 — 拿到邻近文献后可触发 Collision-to-Pivot]`。
-用户给出的全文足够时，离线也可作有范围的比较，注明仅检验这些材料。
-联网初查标 `[已联网初查]`，该标签不代表穷尽检索。
+When available materials cannot support two conditions, report actual evidence and exact text gaps rather than inventing author assumptions.
+When offline without supplied texts, mark `[Unverified Novelty — Trigger Collision-to-Pivot with Adjacent Literature]`.
+If the user provided sufficient full texts offline, conduct a bounded comparison against those texts while noting external search remains incomplete.
+Real searches carry `[Preliminary Online Search]`, which never claims exhaustive literature coverage.
 
-## S2｜深度与惯性检查
+## S2 | Depth & Relapse Audit
 
-去掉新标题、理论名字和形容词，剩余关系是否仍只是在给 T 改权重、增加容量或替换实现？
-重新查看是否只完成了 L1，是否把栏 B 的基础结论当成新命题。
-修正办法不是补一段免责声明，而是改变操作定义、机制解释或前沿条件下的结论。
-若只增加防抖、防污染撤销或防缓存冲掉等规则，且无新能力、上限或原语简化，则按栏 A 的纯防御性补丁处理，不能因标“进攻型”放行。
-如果没有独立的新增主张，可以保留应用价值，但不能保留原创理论的包装。
+Strip away new titles, prestigious theory names, and adjectives: does the remaining mechanism reduce to reweighting, expanding capacity, or swapping implementations inside Column A `T`?
+Verify that the proposal moved beyond L1 and did not relabel Column B classical bedrock as a fresh theorem.
+Fix S2 failures by changing operational definitions, explanatory mechanisms, or frontier-bound propositions—never by appending disclaimers.
+Proposals that only add anti-jitter, contamination rollback, or cache-protection rules without unlocking capability, scaling leverage, or primitive simplification belong to Column A defensive patches and cannot pass by wearing an Offensive tag.
+Without an independent new claim, retain practical application value if useful, but remove claims of original theory.
 
-## S3｜跨界是否产生新结构
+## S3 | Cross-Domain Structural Emergence
 
-检查源关系、目标对应、整合预测和断裂修复是否真实存在。
-不同术语并列或一项工具用于另一领域，不足以证明结构耦合。
-具有这四项内容的 P5 不应因跨界而被否定，仍需要 S1 检查先例。
-没有跨域操作的方向注明不适用，不强行完成映射表。
+Verify that source relation, target operation, emergent prediction, and fracture repair all hold substantively.
+Placing foreign terms side by side or porting a known tool to a new dataset does not prove structural coupling.
+A P5 direction passing all four steps should never be penalized merely for crossing disciplines, while still undergoing S1 precedent checks.
+Mark S3 as N/A for single-discipline cards without forcing an empty mapping table.
 
-## S4｜签名能否区分解释
+## S4 | Discriminative Power of `Sig`
 
-指定最强竞争模型、双方预测、共同输入条件与干预变量。
-如果任何结果都能挽救主张，或两个解释对全部可得观测相同，则当前试验没有证伪力。
-增加有针对性的比较、反例或材料，不只是堆更多样本。
-数学要求证明或反例；规范与解释研究要求公开判断标准、竞争解释和反证材料。
-不显著、未观察到与等效不是同义词，结论应受误差和可辨识能力约束。
+Specify the most formidable competing model, both predictions, shared input conditions, and the manipulated variable.
+If every empirical outcome can be rationalized, or both explanations agree across all reachable observations, the test lacks falsifying power.
+Sharpen comparisons, counterexamples, or materials rather than merely enlarging sample size.
+Formal work requires proof or counterexample; normative and interpretive inquiry requires explicit criteria, rival arguments, and counterevidence.
+Non-significance, non-observation, and equivalence are distinct; bound every claim by measurement precision and identifiability.
 
-## S5｜前提与硬边界
+## S5 | Hidden Premises & Hard Boundaries
 
-检查逻辑、已核实物理条件与真实执行权限，区分研究假设与已证规律。
-列出所有可携带信息或成本的载体，包括日志、观察者先验、环境痕迹、公共信号与协作者。
-新条件比旧条件更强时应明示；改变任务目标时不能宣称同条件优势。
-需要法律或医学事实作结论时核查合适的一手来源，不把概念构思当专业处置建议。
-违反必要条件的构造先修正；暂未取得权限不是可以默认绕过的空白。
+Audit logic, verified physical laws, and real execution permissions while separating research hypotheses from proven laws.
+Account for every information- or cost-bearing carrier: logs, observer priors, environmental traces, public signals, and collaborators.
+When a revised framework relies on more stringent conditions than prior work, state this explicitly; altering the task objective invalidates same-condition advantage claims.
+Consult primary domain sources for clinical or legal facts—never treat conceptual ideation as medical or legal advice.
+Fix boundary violations first; ungranted permissions are never silent defaults.
 
-## S6｜缩小后锋芒是否还在
+## S6 | Edge-Preserving Downscaling
 
-先固定 North-Star Ambition：进攻型写最终解锁的能力或替代架构，允许的根因防御项写机制解释范围；再给最不可替代关系、Sig 与至少一条 FA。
-再列限制执行的具体依赖，选择少变量模型、短时段、公开资料或局部切面。
-明确缩小前后什么保持、什么暂未测试，为什么仍能检验通向终极能力的必要一跳；缩小载体不改写大命题为小补丁。
-若 FA 仅保留在标题中，实际验证又回到经典理想模型，缩小无效。
-若 Sig 消失或新旧模型不再分歧，回到设计，不拿容易完成当作有意义。
-没有可行切面时记录暂缓条件；不能自动退回 T 来凑交付。
+Fix **North-Star Ambition** first (capability unlocked or architecture replaced for offensive cards; mechanistic explanatory scope for the at-most-one root-defense card), together with the irreplaceable relation, `Sig`, and at least one FA.
+List concrete execution bottlenecks, then select a low-variable model, short horizon, public dataset, or local subclaim.
+Specify what stays intact, what remains untested, and why the reduced setting still tests the pivotal jump toward North-Star—shrinking the carrier never rewrites the big question into a minor patch.
+If FA survives only in the title while the actual test reverts to a classical idealization, downscaling fails.
+If `Sig` vanishes or competing models stop diverging, redesign instead of treating ease as relevance.
+When no faithful carrier exists, log deferral conditions without falling back to Column A to fill a slot.
 
-## 四轴价值坐标
+## Four Value Axes
 
-### Axis 1｜Conceptual Shift：概念与本体跃迁
+### Axis 1 | Conceptual Shift
 
-判断对象或问题边界是否改变，以及改变后的操作判断能识别什么旧定义遗漏的情形。
-证据可以是最小反例、新分类对结果的影响或定义产生的可证命题。
-仅改名字、增添形容词或把所有概念扩大到包罗万象，都不构成跃迁。
+Evaluate whether the target entity or problem boundary changed, and what previously missed instances the revised operational test distinguishes.
+Evidence includes minimal counterexamples, classification shifts altering decisions, or provable consequences of the new definition.
+Renaming, adding adjectives, or stretching a concept until it covers everything is not a shift.
 
-### Axis 2｜Explanatory & Predictive Power：解释与预测张力
+### Axis 2 | Explanatory & Predictive Power
 
-判断机制是否在解释已有材料之外给出额外预言，能否和强替代解释分离。
-证据可以是条件性定理、独立观测、干预响应或未用于拟合的材料。
-把更多现象都归入一个故事不一定更有解释力，代价也可能是不可证伪。
+Evaluate whether the mechanism delivers independent predictions beyond fitting existing facts and separates itself from strong rivals.
+Evidence includes conditional theorems, out-of-sample observations, interventional responses, or held-out materials.
+Subsuming more phenomena into one loose narrative is not explanatory power if falsifiability evaporates.
 
-### Axis 3｜Structural Generality：结构通用性与迁移
+### Axis 3 | Structural Generality
 
-判断哪些关系跨对象或情境保持，以及迁移需要哪些不变条件。
-证据可以是同一机制的独立实例、条件映射和迁移失败边界。
-将同一程序用于多个任务但各自加参数，不自动表明结构统一。
+Evaluate which relations stay invariant across objects or contexts and which boundary conditions govern transfer.
+Evidence includes independent instances of the same mechanism, conditional mappings, and explicit transfer failure bounds.
+Running one script on multiple tasks with per-task tuning does not establish structural unification.
 
-### Axis 4｜Frontier Leverage & Testability：前沿杠杆与可检验性
+### Axis 4 | Frontier Leverage & Testability
 
-判断被保留的真实条件是否改变了一个重要结论，以及能否以可取得证据检验。
-证据可以是 FA 的删除/恢复试验、测量协议或具有现实条件的反例。
-可做性不是价值的全部；但无法指出任何检验路线的宏大主张仍需收紧。
+Evaluate whether retained contemporary conditions change an important conclusion and yield an accessible evidence path.
+Evidence includes FA deletion/restoration experiments, concrete measurement protocols, or realistic counterexamples.
+Feasibility is not the sole measure of value, yet grand claims lacking any testable bridge still require tightening.
 
-每个方向选择最相关的两至四轴，按“机制变化 → 竞争基准 → 证据形态 → 失效边界”展开。
-不计算总分，不给未经校准的成功概率；没有贡献的轴可不展开。
+Expand the 2–4 most relevant axes per direction as `mechanistic change -> competing baseline -> evidence form -> failure boundary`.
+Never emit composite scores or uncalibrated success probabilities; omit axes lacking substantive support.
 
-## 最小现实检查
+## Minimal Practicality Check
 
-解封 V 后只核实当前计划真正依赖的时间、数据/场地/设备/许可、技能及合作。
-写已具备、待确认和有替代三种状态，避免把行业常见资源当成用户拥有。
-用关键依赖估计周期，不用统一月份表评价所有领域。
-首周证明一个子命题、校准一项测量或排除一种解释，不等于完成长期研究。
-未知资源用 `[Assumed]` 的保守首周载体或条件分支继续，不发资源问卷，也不虚构可用设备。
+Upon unsealing `V`, check only the actual time, data/site/hardware/ethics permissions, skills, and collaborations required by the current plan.
+Mark each dependency as Confirmed, Unknown, or Substitutable without assuming typical lab resources exist.
+Estimate timelines from critical-path bottlenecks rather than one rigid universal schedule table.
+Proving a sub-proposition, calibrating a measurement, or ruling out one explanation in week one never equals completing a multi-year study.
+For unknown resources, use conservative `[Assumed]` week-one carriers or conditional branches—never issue resource questionnaires or invent hardware.
 
-## 五方向补位与最终组合
+## Five-Blueprint Replacements & Final Portfolio
 
-S1/S2/S5 淘汰的方向从 Stage 2 的 7–10 个原型中选尚未用过的备选，不由新标题复活旧机制。
-其他压力测试不通过的方案同样不能进入最终组合；每个补位项完成深化、独立 Sig、查新和 S1–S6 后再纳入。
-每个备选最多检查一次，S1 反击仍限一轮；耗尽备选后停止，真实不足五项就说明缺口。
-最终五项原则上覆盖至少三种主风格，纯理论限定至少两种；反击或降维后再次核对。
-进攻配比独立复查：至少3项进攻型，防御型至多1项且仅保留根因机制；二分标签的完整五项应为四攻一守或五项进攻。
-若反击把新原语磨成异常规则或止损位，回炉或撤回该项并补位，不能以首周容易验证为理由保留。
-将核心赌注、机制、预测逐对比较，不能仅按标题、任务或通路不同就宣布差异化。
-最终只写一次共用前提，卡片保留个别证据与判断；末尾表列成本、跨域来源和建议优先顺序。
-五个首周计划是可供选择的路线；若共用预算明确说明共享步骤与首选试验，不默认同时花五倍资源。
+Candidates eliminated under S1, S2, or S5 are replaced from unused Stage 2 prototypes (`7–10` pool), never by resurrecting a rejected mechanism under a new title.
+Candidates failing other stress tests also cannot pass unfixed; every replacement completes Stage 3 deepening, independent `Sig`, prior-art checks, and full S1–S6.
+Check each reserve at most once, keeping S1 pivots capped at one round; if reserves run out, report the genuine shortfall honestly.
+Final five blueprints normally cover at least 3 primary styles (at least 2 under strict pure-theory scopes); recheck after pivots and downscaling.
+Recheck the **offensive portfolio gate** independently: at least 3 offensive cards and at most 1 defensive card (root mechanism only); under binary tags, a full five-card set is 4 offensive + 1 defensive or 5 offensive.
+If a pivot erodes a core primitive into exception rules or defensive flags, revise or withdraw and backfill—never keep it simply because week one is easy.
+Compare every pair on core bet, mechanism, and `Sig` so distinct titles or pathways never disguise equivalent ideas.
+State shared premises once in the overview; reserve cards for distinct evidence and judgments, closing with the comparison table.
+The five week-one plans represent alternative options; note shared setup steps and top pick rather than assuming fivefold concurrent effort.
 
-## North-Star Ambition 与 7-Day Heartbeat Probe
+## North-Star Ambition vs. 7-Day Heartbeat Probe
 
-终极能力上限（North-Star Ambition）回答：若完整命题成立，能做哪类以前不能做的事、怎样统一旧架构或形成何种扩展关系？
-对至多一项根因防御例外，North-Star 对应可推广的根因解释与可区分预测，必须明确不声称提升能力上限。
-七天最小心跳探针（7-Day Heartbeat Probe）回答：本周最便宜的哪一跳可行性信号，会改变对该大命题的判断？
-先提出终极主张再选择探针，严禁为七天方便跑完而把研究目标倒改为边缘错误修复。
-探针写“必要桥接关系 → 最小干预与强对照 → Sig/FA 保留方式 → 尚未检验的终极能力部分”。
-当主张需要长期积累，首周只能发现局部增长信号或机制反例，不要求七天证明长期扩展律。
-小试未检出信号时区分可测性不足与机制反证；不得降低门槛保住漂亮标题。
+**North-Star Ambition** answers: if the full proposition holds, what previously impossible capability becomes reachable, what fragmented architecture collapses into one primitive, or what scaling relation emerges? (For the at-most-one root-defense exception, North-Star states generalizable mechanistic explanation and discriminating prediction without claiming ceiling expansion.)
+**7-Day Heartbeat Probe** answers: what lowest-cost pivotal feasibility signal this week would change our judgment of the full proposition?
+Commit to North-Star first and derive the probe second; **never shrink the research objective into an edge-case bug fix just to make seven days easy**.
+Frame each probe as `pivotal bridge -> minimal intervention & strong baseline -> preserved Sig/FA -> untested North-Star remainder`.
+When a claim requires long-term accumulation, week one checks a local increment or mechanistic counterexample rather than proving a universal scaling law.
+If a small probe sees no signal, distinguish insufficient sensitivity from mechanistic refutation without lowering thresholds to save an attractive title.
 
-### 双维度七天协议
+### Dual-Dimension Seven-Day Protocol
 
-- 第1–2天：冻结问题、输入权限、竞争模型与判据，检查必要材料是否可得。
-- 第3–4天：形成最小构造或分析材料，施加能够改变 Sig 的干预。
-- 第5–6天：用保留条件或独立材料检验 Sig 与至少一条 FA，核对替代解释。
-- 第7天：整理支持、反证和不足，决定下一阶段具体动作。
+- **D1–2**: Freeze definitions, information permissions, competing baselines, and decision thresholds; verify material access.
+- **D3–4**: Build the minimal construction or analytical corpus and apply the intervention governing `Sig`.
+- **D5–6**: Test `Sig` and at least one FA on held-out conditions or independent materials against rival explanations.
+- **D7**: Synthesize supporting evidence, counterevidence, and gaps to select the next concrete decision.
 
-操作维度需有工时、材料、执行步骤和产物；理论维度需有变量、预测差异与反证条件。
-Go 表示关键一跳获得支持，值得继续追逐 North-Star，不是整个大命题或新颖性已成立；No-Go 仅否定被有效检验的桥接关系或当前执行方案。
-Inconclusive 表示精度、材料或区分能力不足；不能把它换名为成功。
-数值阈值来自理论、实际需求或独立预实验，评价后不能倒改。
-交付日志区分未入选、改写、待补证、缩小验证与撤回，不制造不存在的实验失败。
+Operational dimension specifies hours, materials, steps, and artifacts; theoretical dimension specifies variables, diverging predictions, and refutation criteria.
+`Go` supports pursuing North-Star further (not proof of the full claim or originality); `No-Go` refutes the tested bridge or current execution plan; `Inconclusive` flags insufficient precision, data, or discrimination (never relabeled as success).
+Pre-commit quantitative thresholds from theory, practical requirements, or independent calibration—never move them post hoc.
+The decision log distinguishes unchosen reserves, revisions, evidence gaps, downscaled tests, and withdrawals without fabricating failed experiments.

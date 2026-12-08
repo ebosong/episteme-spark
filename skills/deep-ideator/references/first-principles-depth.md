@@ -1,101 +1,99 @@
-# 深度解剖工作页
+# Deep First-Principles Anatomy Worksheet
 
-Stage 1 使用本文件，把熟悉的提问方式拆成可以改变的研究选择。
-各层不是荣誉等级；需要展示改写带来的实质后果，而不只是写满层级名称。
+Used in Stage 1 to dismantle familiar problem framings into actionable conceptual and mechanistic choices.
+Levels are not prestige badges; demonstrate the concrete consequences of each revision rather than merely reciting level names.
 
-## 双栏抑制清单
+## Two-Column Suppression Register
 
-栏 A 记录最容易出现的 3–5 个常规方向，编号 T1…T5。
-每条写实际操作、为什么不足以解释本题，以及怎样换名称仍属同一做法。
-栏 A 还要拦截纯防御性补丁：只抑制误触发、撤销污染、避免缓存挤出等局部异常，却不打开新能力、扩展关系或核心原语简化。
-故障对照和必要防护仍可使用，但不能把多个守底线的小修复当成五个主研究方向。
-栏 B 记录 Known Classical Bedrock：可能已解决理想化问题的经典结论与适用条件。
-栏 A 用来防止局部修补冒充新机制；栏 B 用来防止经典推演换领域名称后冒充新发现。
-两栏都可用于强基准。数学工具不被禁止，须明确新增命题与现成工具之间的边界。
-未知的经典归属写成查证任务，不能为了清单完整杜撰题名或定理。
+Column A records the 3–5 most obvious conventional approaches (`T1...T5`), detailing actual operations, why they fail to resolve the core tension, and synonymous rebrandings that remain identical.
+Column A also intercepts purely defensive hygiene patches that merely suppress misfires, roll back contamination, or protect caches on an unchanged task without unlocking capability, opening a scaling axis, or simplifying a core primitive.
+Failure controls and safeguards remain valid baselines or subcomponents, but multiple defensive fixes cannot occupy the five headline directions.
+Column B records **Known Classical Bedrock**: established theories or limits that already solve idealized versions of the problem, together with their exact validity conditions.
+Column A blocks local patches from posing as novel mechanisms; Column B blocks textbook derivations from posing as fresh discoveries under new terminology.
+Both columns remain legitimate baselines and mathematical tools; explicitly state where the new claim goes beyond ready-made results.
+Log uncertain classical attributions as verification tasks rather than inventing theorem names or citations.
 
-## 主干能力天花板｜Main-Path Ceiling
+## Main-Path Ceiling
 
-将 Edge-Case Hygiene 与 Main-Path Ceiling 分开：前者让旧任务少出错，后者改变正常任务能做什么、怎样组合或如何扩展。
-必须回答：“如果不只是修补现有系统的错误，而是改写最核心的操作原语或表示，哪类现有范式根本做不到的能力、扩展律或统一性可以被解锁？”
-用四项记录：具名基准及条件／正常运行时的能力瓶颈／候选最小原语／可检验的新能力或统一范围。
-对原语给输入、状态、更新或组合规则，以及被替代的模块；把许多补丁装进一个神经模块不算简洁。
-让思想实验从一个更长、可组合或可迁移的正常任务开始，再考虑失效边界，避免只在错误恢复区打转。
-“做不到”需限定现有基准、信息与资源；未经证明的限制标工作假说，不假称全领域不可能。
-进攻目标可以是统一解释或新的可构造性，不强迫所有学科追求算法性能。
-先保留 North-Star Ambition，再找其必要一跳；最小验证的大小不决定研究命题的大小。
+Separate **Edge-Case Hygiene** (making an existing task fail less often) from **Main-Path Ceiling** (changing what normal tasks can achieve, compose, or scale).
+Explicitly answer: *"Rather than patching errors in the current system, if we rewrite the core operational primitive or representation, what capability, scaling law, or unification unattainable under current paradigms becomes possible?"*
+Record four items: `named baseline & conditions / normal-operation capability bottleneck / candidate minimal primitive / testable new capability or unification scope`.
+For a candidate primitive, specify inputs, state, update or composition laws, and deleted modules; stuffing many patches into one neural block is not elegance.
+Start thought experiments from a longer, compositional, or transferable normal task before examining failure modes so ideation does not stay trapped in error recovery.
+Bound "unattainable" to named baselines, information, and resources; label unproven limits as working hypotheses rather than absolute field impossibilities.
+Offensive targets include unifying explanations and new constructibility—never force every discipline into algorithmic speed/accuracy benchmarks.
+Lock in **North-Star Ambition** first, then identify its pivotal jump; week-one test size never dictates research question size.
 
-## L1｜列出可观察的组成
+## L1 | Observable Components
 
-区分研究对象、观测、可控操作、结果与成本；一段即可。
-将“希望出现的结果”与“已经看到的现象”分开。
-追问若每个组件都改进一点，困惑是否仍会存在；存在的部分进入更深层。
-仅给成本函数增加一项、增加材料种类或扩大样本，不代表已经回答机制问题。
+Separate target entity, observations, controllable interventions, outcomes, and costs in one concise paragraph.
+Distinguish desired outcomes from actually observed phenomena.
+Ask whether the core puzzle would persist even if every component improved slightly; carry what persists into deeper levels.
+Adding a cost term, extra material, or larger sample never by itself resolves a mechanistic question.
 
-## L2｜基本承诺与辅助解释
+## L2 | Hard Core & Protective Belt
 
-沿研究主张向回追溯：哪些实体必须被认为存在，哪些关系必须被视为基本？
-这些是当前研究纲领的硬核承诺；为适应材料加入的近似、校正和例外属于保护带。
-两者都不是自然定律的同义词。逻辑边界、有效定理与伦理边界另行保留。
-用如下记录避免泛泛批评：
+Trace backward from current claims: which entities must exist and which relations are treated as fundamental?
+Those form the research program's **hard-core commitments**; approximations, calibrations, and exceptions added to fit data form its **protective belt**.
+Neither is synonymous with laws of nature; logical bounds, verified theorems, and ethical limits are tracked separately.
+Use this table to avoid vague criticism:
 
-| 记录 | 问题 |
+| Entry | Guiding Question |
 | --- | --- |
-| 承诺 | 若否认这一点，原问题的对象或意义会怎样改变？ |
-| 辅助条件 | 哪个近似或程序负责把承诺连接到实际观测？ |
-| 裂口 | 现象与模型分歧发生在测量、辅助条件还是概念边界？ |
-| 保留要求 | 改写后仍需解释原模型的哪些成功情形？ |
+| Commitment | If denied, how does the problem's object or meaning change? |
+| Auxiliary Condition | Which approximation or procedure bridges the commitment to actual observation? |
+| Fracture Site | Does disagreement arise in measurement, auxiliary assumptions, or conceptual boundaries? |
+| Preservation Duty | Which successes of the prior model must a revised framework still explain? |
 
-来自论文的推断标明依据，不能声称作者明确接受一个从未表达的承诺。
+Ground any inference from a paper in cited text; never attribute an unstated philosophical commitment as an author's explicit belief.
 
-## L3｜重写概念的判断程序
+## L3 | Rewriting Operational Definitions
 
-选取一至两个决定问题走向的概念，回答以下问题。
+Select 1–2 load-bearing concepts that steer the entire field and answer:
 
-1. 没有现有实现时，怎样判断这个概念是否成立？
-2. 哪种实验、观察或论证能区分它与相邻概念？
-3. 概念是否默认绑定某个主体、载体、时间尺度或制度？
-4. 能否找到旧定义包含但功能失败、或旧定义排除却发挥功能的情形？
-5. 新判断程序保留什么、改变什么，并预测哪一个额外差别？
+1. Without the current implementation, what operational procedure determines whether this concept holds?
+2. Which experiment, observation, or argument separates it from adjacent concepts?
+3. Is the concept silently bound to a specific agent, carrier, timescale, or institution?
+4. Can we construct an instance included by the old definition that fails functionally, or excluded by it that succeeds?
+5. What does the revised procedure preserve, what does it alter, and what additional observable difference does it predict?
 
-输出“旧判断程序／反例／新判断程序／可测或可论证差异”。
-如果只是拓宽一个词的用法而不能改变任何推论，就尚未完成概念改写。
-把历史划分成类别时，检查关系是否具有所需的自反、对称、传递性质。
-如果只存在共同可用动作，不自动构成等价关系；在线表示还可能要求转移相容。
+Output: `old procedure / counterexample / revised procedure / measurable or arguable difference`.
+Widening a word's usage without altering any inference is not a conceptual revision.
+When partitioning histories into equivalence classes, verify reflexivity, symmetry, and transitivity; sharing an admissible action does not automatically form an equivalence relation, and online representations may additionally require transition compatibility.
 
-## L4｜寻找约束一类解的命题
+## L4 | Class-Wide Principle Boundaries
 
-构造性问题问怎样组装系统，原理性问题问哪些解根本不可能、哪些关系必须保持。
-选择恰当的类、边界条件与观察协议，再提出不变性、极值、必要条件或充分条件。
-写出量词：适用于每一个系统，还是平均情形、特定分布或局部尺度？
-必要条件不自动充分；数值符合不等于证明；改变定理前提不等于推翻原定理。
-优先找小反例或达到边界的构造，以免用抽象形式隐藏空主张。
-极限实验可检查尺度变换、退化情形或极限次序，不要求每题都有相变。
-既有理论若完全解释结果，保留为校准，不把重推本身命名为贡献。
+Constructive questions ask how to assemble a system; principle questions ask which outcomes are impossible and which relations must hold across an entire class of systems.
+Fix the system class, boundary conditions, and observation protocol before proposing an invariance, extremum, necessary condition, or sufficient condition.
+State quantifiers explicitly: universal across all instances, average-case, distribution-specific, or local-scale?
+Necessity is not sufficiency; numerical agreement is not proof; changing a theorem's premises does not overturn the original theorem.
+Prefer minimal counterexamples or boundary-achieving constructions so abstract formalism never hides vacuous claims.
+Extremal tests probe scaling transforms, degenerate limits, or order of limits without expecting a phase transition in every problem.
+When existing theory already explains a result, retain it as calibration rather than naming a re-derivation as novelty.
 
-## L5｜从反常提出生成解释
+## L5 | Anomaly-Driven Abductive Explanation
 
-先写 C：某观察为什么让具体旧解释惊讶；来源是什么，误差和选择效应是否可能造成它？
-再写 A：怎样的生成机制会让 C 更自然或更可能，而非宣称 A 已被证明？
-然后写 D：在未用于构造 A 的条件下，A 与竞争解释会给什么不同结果？
-随机现象不要求“必然发生”；预测可以是概率、顺序或响应范围的差别。
-没有真实资料就使用明确标注的思想实验，不能发明领域内长期存在的异常。
-从 C 推出“必为 A”是无效论证；至少保留一个能够解释同一 C 的竞争假说。
+State `C` first: why an observation surprises a specific prior model, its source, and whether measurement error or selection bias could produce it.
+State `A` next: what generative mechanism makes `C` natural or more probable—without claiming `A` is proven.
+State `D` last: under conditions unused to construct `A`, what distinct outcome separates `A` from a competing explanation?
+Stochastic mechanisms predict shifts in probability, ordering, or response regime rather than deterministic certainty.
+Without real empirical anomalies, use clearly labeled thought experiments; never fabricate "long-standing field anomalies."
+Inferring "therefore `A` must be true" from `C` is invalid; retain at least one competing hypothesis that also accounts for `C`.
 
-## 抽象结构与 Frontier Anchor
+## Relational Signature & Frontier Anchors
 
-关系摘要尽量不含领域行话：谁依赖谁、可做何种操作、哪里发生冲突、什么被隐藏。
-但抽象不能擦掉当前问题的真实难点，旁边保留 FA1、FA2 中至少一项。
-每个 FA 写来源状态、变量或操作、经典模型省略的条件，以及保留后哪条预测会变。
-候选条件如异质反馈、连续测量噪声、分布随行动变化、基座先验或制度干预耦合；不是写出关键词就算前沿。
-做删除检验：删掉 FA 后如果只剩栏 B 的已知结论，那部分属于校准；新增研究必须来自带 FA 的命题。
-缩小试验时也要保留 FA 的作用，否则验证的是另一个更简单的问题。
-没有资料证明 FA 为真实条件时标待核验，并给最便宜的观测或原文检查。
-未使用 P5 时以自然语言描述关系，不输出图谱编号；跨域确有必要再由主入口加载图谱。
+State core relations in jargon-free prose: what depends on what, which interventions exist, where tension arises, and what remains hidden.
+Never strip away the problem's real contemporary difficulty—keep 1–2 **Frontier Anchors (`FA1–FA2`)** beside the abstract structure.
+For each FA, specify provenance status, concrete variables or operations, what classical idealizations omit, and which prediction shifts when it is kept.
+Candidate conditions (heterogeneous feedback, continuous measurement noise, action-dependent distribution shift, foundation-model priors, institutional coupling) count only once operationalized in the current problem.
+Execute the **deletion test**: if deleting FA leaves only Column B known results, classify that core as calibration; new research must arise from the FA-bearing proposition.
+Minimal week-one tests must likewise preserve FA's active effect rather than testing a simpler classical proxy.
+Mark unverified FA candidates clearly with the lowest-cost empirical or textual check.
+When P5 is inactive, express relations in plain language without atlas M-codes; load the atlas from `SKILL.md` only when cross-domain transfer adds genuine value.
 
-## 脑内电影与僵局
+## Dynamic Mental Simulation & Impasse
 
-用一段短故事给出初始状态、观察权限、动作顺序和两种解释发生分歧的时刻。
-一次只改一个关键条件，例如谁先看到信号、信息是否在决策前可读或扰动发生的顺序。
-找不到分歧可能说明机制等价，也可能是场景不具区分力，不需要强造戏剧性。
-改坐标、拆解概念或移动载体后，重查真实目标是否还在；删掉目标不能算解开僵局。
+Write a concise dynamic scenario specifying initial state, observability, action order, and the exact step where two explanations diverge.
+Change one critical factor at a time—who observes first, whether information is readable prior to a decision, or perturbation ordering.
+Finding no divergence signals either mechanistic equivalence or an uninformative scenario; never force artificial drama.
+After changing coordinates, decomposing chunks, or shifting carriers, verify the user's real goal remains intact; discarding the goal does not resolve an impasse.

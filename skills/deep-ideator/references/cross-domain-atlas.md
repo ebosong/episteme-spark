@@ -1,138 +1,138 @@
-# 关系原型图谱
+# Cross-Domain Relational Prototype Atlas
 
-本图谱支持按关系寻找候选连接，不要求每次研究调用。
-当 P5 或多关键词分析确需跨域映射时，由主文件直接读取；未使用 P5 时输出使用自然语言，不强加 M 编号。
-每个条目是询问关系的起点，不是已经证明可迁移的定理。正式使用需核验来源与条件。
+This atlas supports relational search across distant domains and is never loaded by default.
+Read it directly from `SKILL.md` only when Stage 1D or multi-keyword analysis establishes genuine cross-domain leverage; when P5 is inactive, express abstract structure in plain language without M-codes.
+Each entry is a starting point for relational questioning, never a pre-proven theorem of transfer; formal use requires verifying domain assumptions and sources.
 
-## 01｜形式科学与抽象结构
+## 01 | Formal Sciences & Abstract Structures
 
-- **等价与商结构**：决定哪些差异可以忽略，同时检查忽略后操作是否仍定义良好。
-- **图与连通障碍**：将可达关系与瓶颈分开，寻找局部改变引发全局不可达的情形。
-- **对偶关系**：交换对象和约束的角色，寻找原表述中不明显的可解形式。
-- **逻辑与可构造性**：证明存在、给出构造和能够计算是不同承诺，需要各自证据。
-- **描述复杂度**：研究表达一项对象所需的最短规则，区分理论描述长度与实际可求编码。
-- **率失真**：只有先说明哪类信息损失有代价，才能讨论容量的最优交换。
+- **Equivalence & Quotient Structures**: Decide which distinctions may be collapsed while checking whether downstream operations remain well-defined.
+- **Graph Connectivity & Cut Bottlenecks**: Separate reachability from bottleneck capacity, locating small local shifts that induce global disconnection.
+- **Duality**: Swap the roles of objects and constraints to expose tractable structures hidden in the primal formulation.
+- **Logic & Constructibility**: Proving existence, exhibiting a construction, and computing efficiently are distinct commitments requiring distinct evidence.
+- **Descriptive Complexity**: Study the shortest rule generating an object while separating theoretical description length from computable encoding.
+- **Rate-Distortion Theory**: Capacity tradeoffs become meaningful only after specifying which forms of information loss carry operational cost.
 
-## 02｜物质与宇宙科学
+## 02 | Physical & Cosmological Sciences
 
-- **守恒与通量**：稳定的宏观量可能由不断流入流出维持，静态数值并不解释过程。
-- **对称与破缺**：区分方程允许的等价状态和实际选择的状态，追问选择机制。
-- **临界与有限尺度**：陡峭变化可能是交叉而非严格相变，结论取决于极限与尺度。
-- **粗粒化**：把局部细节平均掉后，哪些耦合仍影响宏观结果是关键问题。
-- **耗散与驱动**：维持某种结构需要外部供给，必须同时计算系统内外的代价。
-- **测量耦合**：测量过程可能改变被测对象，要把观测程序放入模型；微观结论不直接外推到其他领域。
+- **Conservation & Flux Balance**: A stationary macroscopic quantity may be sustained by continuous inflow and outflow; static values do not explain process dynamics.
+- **Symmetry & Spontaneous Breaking**: Separate states permitted by governing equations from the state actually selected, interrogating the selection mechanism.
+- **Criticality & Finite-Size Effects**: Sharp transitions may reflect smooth crossovers rather than strict phase transitions; conclusions depend on limits and scale.
+- **Coarse-Graining & Renormalization**: After averaging out microscopic detail, identify which couplings still govern macroscopic behavior.
+- **Dissipation & Driven Systems**: Maintaining organized structure requires continual external supply; account for costs both inside and outside the system.
+- **Measurement Coupling**: Observation can perturb the measured system and must enter the model; microscopic conclusions do not extrapolate blindly across scales.
 
-## 03｜生命与演化科学
+## 03 | Life & Evolutionary Sciences
 
-- **选择与漂变**：同一群体变化可以来自差异适应或随机作用，需区分性预测。
-- **发育可达性**：某种形态是否可出现受生成过程限制，不只是终态是否有利。
-- **环境可塑性**：相同基底在不同情境产生不同表现，不能把响应看作固定属性。
-- **共演化**：一个主体的变化会改变另一个主体面对的问题，静态最优可能失效。
-- **代谢分配**：有限物质和能量在相互竞争的过程间流动，浓度和流量不能互相替代。
-- **耐受与情境识别**：相似刺激可引发抑制或激活，结果依赖调节关系；不是简单删除历史记忆。
+- **Selection & Neutral Drift**: Identical population shifts can arise from differential fitness or random drift, requiring discriminating predictions.
+- **Developmental Accessibility**: Whether a form emerges depends on generative pathways, not solely on terminal utility.
+- **Phenotypic Plasticity**: The same substrate expresses different behaviors across contexts; never treat response as an immutable trait.
+- **Coevolution**: One agent's adaptation alters the problem faced by another, invalidating static optima.
+- **Metabolic Allocation**: Finite matter and energy divide across competing processes; concentration and flux are not interchangeable.
+- **Immune Tolerance & Contextual Recognition**: Similar stimuli can trigger suppression or activation depending on regulatory context, rather than mere memory erasure.
 
-## 04｜生态与复杂适应系统
+## 04 | Ecology & Complex Adaptive Systems
 
-- **斑块觅食**：当前资源回报下降时，迁移机会与迁移代价一起决定离开时机。
-- **生态位改造**：行动会改变未来资源与选择条件，环境不是固定输入。
-- **痕迹协同**：局部行为留下的痕迹影响后继行为，需考虑持久、可读与误导。
-- **吸引域**：相同外部输入可能因初始状态不同而收敛到不同结果。
-- **网络级联**：局部失效通过依赖关系扩散，连接数多不总意味着更有韧性。
-- **冗余与响应多样性**：多个单元只有失效方式不同才可能共同缓冲冲击。
+- **Patch Foraging**: Under diminishing local returns, migration opportunity and travel cost jointly determine optimal departure timing.
+- **Niche Construction**: Actions reshape future resources and selection pressures; environments are not fixed exogenous inputs.
+- **Stigmergy (Trace Coordination)**: Local actions leave readable environmental traces guiding subsequent actions, subject to persistence, noise, and overwriting.
+- **Basins of Attraction**: Identical external inputs can converge to distinct outcomes depending on initial state.
+- **Network Cascades**: Local failures propagate along structural dependencies; dense connectivity does not always increase resilience.
+- **Redundancy & Response Diversity**: Multiple units buffer shocks only when they fail through distinct pathways.
 
-## 05｜心智、神经与行为科学
+## 05 | Mind, Brain & Behavioral Sciences
 
-- **注意选择**：处理能力有限时，选择什么进入后续推理本身改变错误类型。
-- **预测与误差**：经验形成的期待帮助解释输入，也可能使异常被误当噪声。
-- **图式组织**：共享结构能压缩经验，但可能牺牲不符合结构的细节。
-- **情境检索**：信息是否可用取决于编码与提取条件，不仅取决于是否曾经存入。
-- **延展认知**：身体或环境的稳定关系可能承担认知功能，边界必须操作化。
-- **巩固与可塑性**：稳定已有能力和接纳新经验可能在不同时间尺度上协同，而非单一强弱轴。
+- **Attentional Selection**: Under bounded processing capacity, choosing what enters downstream reasoning reshapes error structure itself.
+- **Predictive Processing & Error**: Experience-built expectations aid interpretation yet can misclassify genuine anomalies as noise.
+- **Schema Organization**: Shared mental templates compress experience at the expense of schema-incongruent detail.
+- **Context-Dependent Retrieval**: Whether stored information is usable depends on encoding and retrieval cues, not merely on prior storage.
+- **Extended Cognition**: Stable body or environmental couplings can carry cognitive function when boundaries are operationalized rigorously.
+- **Consolidation & Plasticity**: Stabilizing existing skill and assimilating novel experience coordinate across multiple timescales rather than one rigid tradeoff.
 
-## 06｜医学、临床与公共卫生
+## 06 | Medicine, Clinical & Public Health
 
-- **储备与代偿**：结果指标可在隐藏负担积累时保持正常，失代偿才显现断裂。
-- **传播结构**：同样的平均接触率在不同网络上可能有不同传播结果。
-- **诊断更新**：新证据改变解释的相对可信度，后续检查应针对最能区分解释的部分。
-- **异质疗效**：总体平均可能掩盖不同亚组的相反响应，需要机制而非事后分组支持。
-- **时变干预**：按阶段状态调整行动时，过去行动也改变未来的选择条件。
-- **替代结局**：易测指标是否代表健康结果，需要独立的桥接证据。
+- **Reserve & Decompensation**: Outcome metrics can appear normal while hidden load accumulates until sudden decompensation exposes fracture.
+- **Transmission Structure**: Identical average contact rates produce markedly different spread dynamics across distinct network topologies.
+- **Sequential Diagnostic Updating**: New evidence shifts relative hypothesis plausibility; next tests should target maximum discrimination between competing explanations.
+- **Heterogeneous Treatment Effects**: Population averages can mask opposing subgroup responses, demanding mechanistic justification rather than post-hoc slicing.
+- **Time-Varying Interventions**: When actions adapt to stage states, earlier interventions alter future eligibility and confounding structure.
+- **Surrogate Endpoints**: Whether an easily measured proxy tracks true clinical outcomes requires independent bridging evidence.
 
-## 07｜经济、博弈与决策科学
+## 07 | Economics, Game Theory & Decision Sciences
 
-- **信号与模仿**：可见行为只有在不同类型难以同样复制时才可能传递私人信息。
-- **激励设计**：规则的目标能否实现，取决于参与者在规则下实际愿意怎样行动。
-- **选项价值**：等待可能保留未来行动能力，尤其当行动不可逆且信息会到来时。
-- **匹配稳定性**：个体偏好、可退出性与分配规则共同决定谁会破坏现有匹配。
-- **策略演化**：策略的长期占比由收益与更新机制共同决定，不只是一次均衡计算。
-- **共有资源**：个体收益与公共损失分离时，监督、承诺和边界规则改变可持续性。
+- **Signaling & Mimicry**: Observable actions convey private information only when distinct types face different imitation costs.
+- **Mechanism & Incentive Design**: Whether a rule achieves its target depends on how participants actually choose to act under that rule.
+- **Real Option Value**: Waiting can preserve future action capacity, especially when actions are irreversible and new information arrives over time.
+- **Matching Stability**: Individual preferences, exit options, and allocation rules jointly determine which coalitions destabilize an assignment.
+- **Evolutionary Strategy Dynamics**: Long-run strategy shares depend on both payoffs and update dynamics, not merely static equilibrium calculation.
+- **Common-Pool Governance**: When private gains diverge from collective depletion, monitoring, commitment, and boundary rules govern sustainability.
 
-## 08｜社会、法学与制度治理
+## 08 | Social, Legal & Institutional Governance
 
-- **关系桥接**：连接不同群体可能带来稀缺信息，也可能受到信任和传播规则制约。
-- **制度惯性**：过去协调形成的规则可能在条件变化后持续存在，转换需要承担协同成本。
-- **证明负担**：要求谁举证以及证据缺失时默认如何决定，会改变实际权利与行为。
-- **裁判边界**：具体案件通过解释规则适用范围改变后续预期，不能脱离管辖与材料谈统一答案。
-- **责任分布**：决策、核查、收益与承担后果的主体不一致时，可能产生系统性偏差。
-- **组织耦合**：局部自主有利于试验，过度分离也可能阻断信息与责任传递。
+- **Structural Bridging**: Spanning disconnected groups grants scarce information yet remains constrained by trust and transmission norms.
+- **Institutional Path Dependence**: Coordination rules established under past conditions persist after conditions shift due to collective switching costs.
+- **Burden of Proof & Defaults**: Who bears the evidentiary burden—and what holds when evidence is absent—reshapes effective rights and incentives.
+- **Adjudicative Boundaries**: Concrete rulings clarify rule applicability and alter future expectations within explicit jurisdictional and evidentiary limits.
+- **Distributed Accountability**: Systemic distortion arises whenever decision-makers, auditors, beneficiaries, and risk-bearers diverge.
+- **Organizational Coupling**: Local autonomy encourages exploration, while excessive decoupling severs feedback and accountability.
 
-## 09｜工程、控制与设计科学
+## 09 | Engineering, Control & Design Sciences
 
-- **反馈延迟**：纠正误差的动作若来得太晚，可能扩大而不是缩小偏差。
-- **可观与可控**：看得见一种状态不等于能把系统带到该状态，两个条件要分别验证。
-- **鲁棒集合**：保证针对明确的不确定范围成立，超出范围不能沿用结论。
-- **空间组织**：连接、视线与通路影响可采取的行动，空间布局也是系统机制。
-- **可供性**：可做什么是对象与行动者能力之间的关系，不是对象孤立的标签。
-- **防错界面**：通过限制动作或即时反馈减少错误机会，效果与责任转移都要评价。
+- **Feedback Delay**: Corrective action arriving too late can amplify rather than damp deviation.
+- **Observability & Controllability**: Seeing a state does not imply the ability to steer the system there; verify both conditions independently.
+- **Robustness Sets**: Guarantees hold strictly over a declared uncertainty set and cannot be extrapolated outside it.
+- **Spatial Syntax & Layout**: Connectivity, sightlines, and corridors govern feasible actions; spatial organization acts as a system mechanism.
+- **Affordances**: Actionable possibilities emerge from the relation between object properties and agent capabilities, not isolated object labels.
+- **Error-Proofing Interfaces (Poka-Yoke)**: Constraining actions or giving immediate feedback cuts error rates while shifting cognitive or operational costs elsewhere.
 
-## 10｜语言、符号与传播学
+## 10 | Linguistics, Semiotics & Communication
 
-- **组合规则**：有限成分的组合能力不等于接收者在有限时间内能够理解。
-- **语境含义**：共同知识与互动目标影响一句表达实际指向什么。
-- **索引关系**：有些符号靠与现场的指向关系传递信息，离开情境后会丢失功能。
-- **隐喻映射**：一个领域的关系组织另一个领域的理解，但不能据此推出相同物理机制。
-- **框架选择**：相同事实在不同参照框架下可能触发不同判断，需分离内容与呈现。
-- **语义修复**：缺损信号可以借先验补全，同时可能产生系统性误读。
+- **Compositional Rules**: Finite combinatorial expressiveness does not guarantee comprehensibility under bounded decoding time.
+- **Pragmatic Context**: Shared background and interactive intent determine what an utterance operationally conveys.
+- **Indexicality**: Certain signs convey information strictly through situational pointing and lose function when detached from context.
+- **Conceptual Metaphor**: Relational structure from one domain organizes understanding in another without proving identical physical mechanisms.
+- **Framing Effects**: Identical facts presented under different reference frames elicit divergent judgments; separate content from framing.
+- **Semantic Repair**: Priors can reconstruct degraded signals while introducing systematic interpretive distortion.
 
-## 11｜历史、哲学与科学史
+## 11 | History, Philosophy & History of Science
 
-- **纲领承诺**：区分基本实体假定和可调辅助条件，判断分歧发生的位置。
-- **问题发现**：改变需要解释的对象，可能比在既定指标上推进更有知识价值。
-- **操作定义**：把概念接到判断程序，同时防止某次测量垄断概念全部含义。
-- **长时段结构**：慢变关系可能决定短时事件的作用，单次冲击不能解释一切。
-- **反事实历史**：改变一个前提后仍受现存材料约束，不能自由补写因果故事。
-- **多元价值**：不同判断标准未必可折算为同一数，研究应公开权衡而非隐去它。
+- **Programmatic Commitments**: Separate foundational entity assumptions from adjustable auxiliary hypotheses to locate where disagreement truly lies.
+- **Problem Finding**: Changing what requires explanation often carries greater epistemic value than pushing an entrenched metric.
+- **Operationalism**: Ground concepts in concrete decision procedures without letting one instrument monopolize a concept's full meaning.
+- **Long-Duration Structures**: Slow-moving background relations govern the impact of short-term shocks; single events rarely explain everything.
+- **Counterfactual History**: Altering one premise remains bounded by surviving evidence; counterfactuals cannot invent unconstrained causal chains.
+- **Value Pluralism**: Competing normative criteria may be incommensurable; expose explicit tradeoffs rather than collapsing them into one number.
 
-## 12｜艺术、音乐与美学
+## 12 | Arts, Music & Aesthetics
 
-- **负空间**：未占据区域通过形状与位置组织已有元素，面积相同不保证功能相同。
-- **对位关系**：独立声部在相互约束中形成整体，局部和谐不等于整体结构成立。
-- **张力与解决**：预期建立与延迟满足可以改变体验，顺序本身成为变量。
-- **并置叙事**：相邻材料产生单个片段中没有的解释，但解释效果不能冒充因果证据。
-- **陌生化**：改变熟悉对象的呈现使既定分类失效，促使重新观察。
-- **视点与整体**：改变分组或观察位置会改变对象边界，提供检验默认实体的方式。
+- **Negative Space**: Unoccupied regions organize occupied elements through shape and placement; identical area does not imply identical function.
+- **Counterpoint**: Independent voices form a coherent whole under mutual constraints; local harmony never guarantees global structural integrity.
+- **Tension & Resolution**: Expectation building and delayed resolution reshape experience, making temporal ordering an active variable.
+- **Montage & Juxtaposition**: Placing fragments side by side creates emergent interpretation absent from isolated pieces without constituting causal proof.
+- **Defamiliarization**: Altering familiar presentation breaks entrenched categorization and forces renewed observation.
+- **Viewpoint & Gestalt**: Shifting grouping or vantage point redraws object boundaries, offering a direct test of assumed entities.
 
-## 母题索引
+## Cross-Domain Meta-Structure Motif Index
 
-| 编号与关系问题 | 可探索门类 |
+| Motif & Relational Question | Candidate Categories |
 | --- | --- |
-| M1 历史、遗忘与衰减 | 03 耐受；05 检索；10 索引；11 长时段 |
-| M2 内外边界与身份 | 01 等价；05 延展；08 责任；12 视点 |
-| M3 压缩、稀疏与留白 | 01 率失真；05 图式；10 语义修复；12 负空间 |
-| M4 不可逆与路径依赖 | 02 耗散；03 发育；07 选项；08 制度惯性 |
-| M5 探索与资源配置 | 04 觅食；05 注意；06 诊断；07 匹配 |
-| M6 局部作用与整体涌现 | 02 临界；04 级联；06 传播；12 对位 |
-| M7 冲突与激励制衡 | 03 共演化；07 激励；08 证明负担；09 防错 |
-| M8 反常、噪声与韧性 | 02 测量；04 响应多样性；06 异质疗效；12 陌生化 |
-| M9 观察与介入相互影响 | 02 测量；04 生态位；07 信号；10 语境 |
-| M10 层级与尺度变换 | 01 商结构；02 粗粒化；08 组织耦合；11 长时段 |
-| M11 隐藏信息与因果判断 | 01 可构造性；06 替代结局；08 举证；10 框架 |
-| M12 维持、代偿与适应 | 03 代谢；05 可塑性；06 储备；09 反馈 |
+| M1 History, Forgetting & Decay | 03 Tolerance; 05 Retrieval; 10 Indexicality; 11 Long-Duration |
+| M2 Boundaries, Carriers & Identity | 01 Equivalence; 05 Extended; 08 Accountability; 12 Viewpoint |
+| M3 Compression, Sparsity & Negative Space | 01 Rate-Distortion; 05 Schema; 10 Semantic Repair; 12 Negative Space |
+| M4 Irreversibility & Path Dependence | 02 Dissipation; 03 Developmental; 07 Real Options; 08 Path Dependence |
+| M5 Exploration & Resource Allocation | 04 Foraging; 05 Attention; 06 Diagnostics; 07 Matching |
+| M6 Local Interaction & Global Emergence | 02 Criticality; 04 Cascades; 06 Transmission; 12 Counterpoint |
+| M7 Conflict, Incentives & Counterbalance | 03 Coevolution; 07 Incentives; 08 Burden of Proof; 09 Poka-Yoke |
+| M8 Anomalies, Noise & Resilience | 02 Measurement; 04 Response Diversity; 06 Heterogeneity; 12 Defamiliarization |
+| M9 Observer-Intervention Coupling | 02 Measurement; 04 Niche Construction; 07 Signaling; 10 Pragmatics |
+| M10 Hierarchy & Scale Transforms | 01 Quotients; 02 Coarse-Graining; 08 Coupling; 11 Long-Duration |
+| M11 Hidden Information & Causal Identification | 01 Constructibility; 06 Surrogates; 08 Burden of Proof; 10 Framing |
+| M12 Homeostasis, Compensation & Adaptation | 03 Metabolism; 05 Plasticity; 06 Reserve; 09 Feedback |
 
-## 四步关系映射
+## Four-Step Relational Mapping Protocol
 
-第一步说明源关系及其前提，不从名字直接跳到目标。
-第二步逐项对应目标中的对象、操作和测量，标明哪里只类似而非等价。
-第三步写出组合目标条件后才产生的预测，指出它为什么不是单纯复述源结论。
-第四步选择最重要的断裂：源前提为何不满足，如何修复，修复怎样被单独检验。
-若没有新增预测或映射无法成立，停止该连接，回到输入适配器重构桥接问题。
+1. State the source relation and its validity premises explicitly—never leap straight from a trendy label to the target.
+2. Map each element to target entities, operations, and measurements, marking where alignment is analogous rather than equivalent.
+3. Derive a new prediction that arises only after integrating target conditions, explaining why it is not a trivial restatement of the source theorem.
+4. Select the decisive mapping fracture: explain why the source premise breaks in the target, how to repair it, and how that repair is tested independently.
+If no new prediction emerges or the mapping collapses, abandon the bridge and return to the input lens to reformulate the bridging problem.

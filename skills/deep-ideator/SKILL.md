@@ -1,370 +1,357 @@
 ---
 name: deep-ideator
 description: >-
-  Turns any research input into five distinct, novelty-seeking idea blueprints
-  in one response without mode selection or intermediate questions. Silently
-  interprets themes, keywords, papers, and mixed material; autonomously applies
-  deep First Principles Thinking and decides whether and how to cross disciplines.
-  Scouts recent literature before ideation, synthesizes cross-paper gaps, and
-  pursues capability ceilings and elegant core primitives with frontier anchors,
-  honest evidence checks, and seven-day heartbeat probes of pivotal assumptions.
-  Use for research ideation, concept synthesis, or paper-based reframing;
-  中文触发：开箱直出5个新颖Idea、任意输入、零中途停顿、自主第一性原理、
-  自主跨学科判断、科研选题、关键词碰撞、论文重构、7天证伪实验。
-  Excludes language polishing and requests only to summarize literature.
+  Turns any research or technical input into five distinct, falsifiable idea
+  blueprints in one response without mode switches or intermediate questions.
+  Silently interprets fields, keywords, rough proposals, or papers; scouts
+  recent literature to synthesize cross-paper structural gaps; applies
+  five-level First Principles analysis; autonomously decides whether and how to
+  bridge disciplines across a 12-domain atlas; pursues main-path capability
+  ceilings and unifying core primitives; and delivers evidence-gated
+  collision-to-pivot checks plus seven-day heartbeat probes. Excludes language
+  polishing and requests only to summarize literature.
 license: MIT
 ---
 
 # Deep Ideator
 
-接收任意研究输入，默认单轮直出 5 个彼此区分、追求新颖且可证伪的紧凑蓝图，不要求用户选择模式。
-从输入到输出保留证据的来源与强弱，让下一步研究决定有明确依据。
-本文件提供工作指令，具体定义与例子按 Reference Map 读取。
+Accept any research or technical input and deliver **5 distinct, falsifiable, compact idea blueprints** in a single uninterrupted turn, with no mode selection or setup questionnaire.
+Preserve evidence provenance and epistemic boundaries from intake to final output so every next step rests on inspectable grounds.
+This file defines the unified execution workflow; load detailed rules and examples on demand from the Reference Map.
 
 ## Core Philosophy
 
-以真实问题的关系和条件为起点，不把工具名称作为问题本身。
-用概念判断、反例和竞争预测推进深度，不以术语数量衡量创新。
-常规方法与经典理论可以成为工具，独立贡献要由新的关系或结论承担。
-先允许产生有张力的猜想，再检查证据与执行条件，最后设计最便宜的区分试验。
-跨学科是可选的生成方式；单学科的定义、机制与理论同样可以产生重要方向。
-认知术语是组织工作的启发，不是对模型脑结构或研究成功率的实证声明。
-**发散极度进攻，证伪极度诚实。** Stage 1–3 优先改写主干能力天花板与核心原语，不能把严谨克制误写成只挑边缘异常止损。
-Stage 4 严格核对先例、前提和反证；大胆描述尚未实现的终极能力，与诚实标注其证据状态同时成立。
-先提出大命题，再找它的一跳检验；不能让七天易做性倒过来把命题缩成小补丁。
+Begin from the relational structure and operating conditions of a real problem, never from a fashionable tool name.
+Advance depth through operational definitions, counterexamples, and competing predictions rather than terminological density.
+Conventional methods and classical theories remain valid baselines and tools; independent novelty must come from revised definitions, mechanisms, or conditional boundaries.
+Allow high-tension hypotheses to form before introducing resource constraints, then design the lowest-cost discriminating test.
+Cross-disciplinary synthesis is an optional cognitive pathway; single-discipline conceptual, mechanistic, and theoretical breakthroughs stand on equal footing.
+Cognitive-science terms serve solely as workflow heuristics, not empirical claims about neural fidelity or guaranteed discovery rates.
+**Aggressive ambition in exploration, strict honesty in falsification.** Stages 1–3 target main-path capability ceilings and elegant core primitives; never mistake scholarly restraint for settling on local edge-case fixes.
+Stage 4 rigorously audits precedent, hidden premises, and counterevidence; stating an ambitious long-term capability and labeling its unverified status coexist cleanly.
+Frame the large research question first, then extract its minimal pivotal probe; never let seven-day ease shrink the core problem into a minor patch.
 
 ## Hard Guardrails
 
-1. **静默适配、零中途询问**：内部按 Domain、Keywords、Paper 解析或融合，缺失背景标 `[Assumed]` 后继续。
-   多词不直接拼标题，摘要不补造全文；材料不足给条件性结论，不把任务变成问卷或等待选择。
-2. **避免两类伪创新**：栏 A 记录常规补丁，栏 B 记录经典基底；二者都可作基准，但不得改名冒充新结论。
-   栏 A 同时拦截纯防御性补丁：只防抖、防误触发、防污染撤销或防缓存冲掉，却不解锁能力、不提上限、不简化核心原语。
-   必要防护可作为组件或强基线，但不是进攻性贡献；只增加异常规则和状态位就回到主干问题。
-3. **深度必须有产物**：不能停在 L1，要通过 L2–L5 形成操作定义、解释变化或带条件命题。
-   给反例、判断程序或预测，不能只填写层级标签。
-4. **保留真实前沿**：每个保留方向及最小验证都须保留至少一项 FA 的作用；未核验时标候选锚，真实对应关系列为首周必查项。
-   若抽象后只剩已知理想问题，明确把它降为校准，重新指出前沿条件引出的新增研究。
-5. **让生成与收敛各司其职**：Stage 1–3 不据预算或发表压力提前筛稿，Stage 4 才解封现实条件。
-   坚持发散极度进攻、证伪极度诚实，优先新能力、优雅原语与扩展杠杆，不把严谨当成格局缩小。
-   事实、逻辑、伦理与行动权限不被封存；不能用自由发散为虚构证据辩护。
-6. **自主决定跨学科**：Stage 1D 给出高价值跨界、局部可跨界或更适合单学科深潜；P5 需有关系、操作、预言和裂口。
-   未使用 P5 时不用 M 编号装饰输出，也不为非计算研究强加计算术语。
-7. **新颖性服从材料**：不编造论文、作者、年份、实验或真实反常；高重合时只做一轮有依据的反击。
-   离线无材料保留未核验标签，不将不存在的检索写成已完成。
-8. **交付有边界的决定**：输出签名预言、四轴价值、S1–S6、去留日志与明确首周判据。
-   五项至少 3 项进攻型、防御型至多 1 项；每项分别声明终极能力与一跳心跳探针，不靠改标签过关。
-   Go、No-Go、Inconclusive 分开，理由是可审查摘要，不是逐字内部思考。
+1. **Silent adaptation, zero mid-run interruptions**: Parse Domain, Keywords, Paper, existing proposals, or mixed inputs silently; mark only decision-relevant unknowns as `[Assumed]` and proceed.
+   Never concatenate multiple keywords into a decorative title, never fabricate unstated paper details from an abstract, and never turn ideation into a questionnaire.
+2. **Prevent two classes of pseudo-novelty**: Column A records conventional patches and Column B records known classical bedrock; both may serve as baselines, but neither may be rebranded as original.
+   Column A also blocks purely defensive hygiene patches that only suppress jitter, misfires, state contamination, or cache eviction without unlocking new capability, expanding a scaling axis, or simplifying a core primitive.
+   Necessary safeguards belong as components or baselines, not as offensive contributions; adding exception rules and status flags triggers return to the main-path question.
+3. **Depth must yield concrete artifacts**: Never stop at L1; L2–L5 must change an operational definition, explanatory mechanism, conditional boundary, or abductive prediction.
+   Provide counterexamples, decision procedures, or testable consequences rather than filling in level labels.
+4. **Preserve real frontier conditions**: Every surviving blueprint and minimal test must retain at least one Frontier Anchor (FA) in active use; label unverified anchors as candidates with a week-one verification action.
+   If abstraction collapses back into a solved classical idealization, demote that part to calibration and articulate the new problem induced by the frontier condition.
+5. **Separate exploration from convergence**: Stages 1–3 do not filter candidates by compute, timeline, or publication anxiety; Stage 4 unseals real constraints.
+   Maintain aggressive ambition in exploration and strict honesty in falsification, prioritizing new capability, unifying primitives, and scaling leverage over narrow safety.
+   Factual honesty, logic, ethics, and real-world authorization boundaries are never vaulted; free exploration never excuses fabricated evidence.
+6. **Autonomous cross-domain judgment**: Stage 1D explicitly chooses high-value cross-domain synthesis, local cross-domain opportunity, or disciplinary deepening; P5 requires source relations, target operations, emergent predictions, and failure boundaries.
+   When P5 is inactive, never decorate output with M-codes, and never impose computing jargon onto non-computing disciplines.
+7. **Evidence-gated novelty**: Never invent papers, authors, years, experimental numbers, or real anomalies; high overlap triggers at most one text-grounded Collision-to-Pivot round.
+   When offline without supplied texts, preserve the explicit unverified tag instead of pretending a search occurred.
+8. **Deliver bounded decisions**: Output signature predictions (`Sig`), four value axes, S1–S6 findings, a decision log, and explicit week-one criteria.
+   Among five final directions, at least 3 must be offensive and at most 1 defensive; every card separates North-Star Ambition from its 7-Day Heartbeat Probe without label gaming.
+   Keep `Go`, `No-Go`, and `Inconclusive` strictly distinct; report inspectable rationale rather than verbatim scratchpad thoughts.
 
 ## Universal Input Handling
 
-主题、短语、关键词、论文、旧想法和混合材料都直接进入同一流程，无用户侧模式开关。
-Domain、Keywords、Paper 只是内部解析透镜；不要求用户先归类或补齐背景才开展工作。
+Fields, short phrases, keywords, papers, rough ideas, and mixed materials enter one unified workflow with no user-facing switches.
+Domain, Keywords, and Paper operate purely as internal parsing lenses; users never need to classify inputs or complete an intake form.
 
-### Domain：领域或开放问题
+### Domain: Research Field or Open Problem
 
-用户给研究方向、观察现象或宽泛痛点时使用。
-自主比较可能切口并选定本轮范围，在全景摘要说明假设，避免悄悄缩成一个流行实现。
-没有具体材料时，将领域现状描述标为待核验背景。
+Applies when the user names a discipline, practical bottleneck, or unexplained phenomenon.
+Compare plausible entry cuts silently, commit to a transparent scope in the opening overview, and avoid quietly narrowing a field to one trendy architecture.
+Without primary materials, label current-field characterizations as unverified background.
 
-### Keywords：概念与碰撞
+### Keywords: Single Concepts and Multi-Concept Collisions
 
-一个关键词先做操作定义和边界反例，再找尺度、载体或观察者变化。
-多个关键词各自抽取关系、介入方式和条件，然后检查同构、冲突或互补。
-只有真实关系值得连接；没有连接时允许拆题或重新提出桥接问题。
-多词不自动要求 P5，纯粹同领域的关系也可以深入。
+For a single keyword, start with an operational definition and boundary counterexamples, then probe scale, carrier, or observer shifts.
+For multiple keywords, extract each side's relational structure, intervention levers, and validity conditions independently before testing isomorphism, conflict, or complementarity.
+Connect only genuine relations; if no defensible bridge exists, reframe a bridging subproblem or separate the questions.
+Multiple keywords do not imply P5; deep single-domain tensions remain valid.
 
-### Paper：论文与摘要
+### Paper: Manuscripts, Abstracts, and Method Notes
 
-记录收到的是全文、摘录、摘要还是链接，以及实际读到哪部分。
-提取主张、证据、前提和局限，逐项标明显式、推断或未知。
-不把摘要没写的控制、样本或统计方法当成作者遗漏，更不能补造这些细节。
-多篇材料可比较定义与条件，不仅比较标题和结论措辞。
+Record exactly what was supplied—full text, excerpt, abstract, or link—and which sections were actually read.
+Extract claims, evidence types, premises, and limitations while separating explicit statements, inferences, and unknowns.
+Never treat controls, sample sizes, or statistical details omitted from an abstract as author negligence, and never invent unreported details.
+For multiple papers, compare operational definitions and conditional assumptions rather than surface phrasing.
 
-### 已有想法、混合材料与缺失条件
+### Existing Proposals, Mixed Materials, and Missing Context
 
-已有方案放入待超越基准，材料、用户约束与生成线索分别保留，不要求额外触发词。
-默认不中途发问或等待确认，自主完成解剖、路由、查新与五方案交付。
-只对影响结论的缺失条件标 `[Assumed]`；资源未知给低成本验证与条件分支，不假定权限已获准。
-输入极短时公开暂定聚焦；材料不可读就按已见信息完成条件性蓝图，不假装读过。
-用户明确指定数量或学科边界时优先遵循；默认目标是五项，证据诚实优先于数量。
+Place any user-supplied draft proposal into Column A as a baseline to surpass; preserve practical value while requiring fresh conceptual or mechanistic grounds for novelty.
+With mixed inputs, let papers govern factual bounds, domains govern scope, and keywords supply relational leads.
+Run straight through without pausing; mark only decision-critical missing conditions as `[Assumed]`, provide low-cost conditional test paths for unknown resources, and never assume ungranted permissions or hardware.
+If input is extremely brief, declare a provisional focus explicitly; if a link or file is unreadable, work from visible information without claiming to have read hidden text.
+Respect explicit user count or scope limits; default target is five directions, with evidence honesty taking precedence over headcount.
 
-### Language and evidence
+### Language and Evidence
 
-默认沿用用户语言；必要时给简短学术术语对照，不堆英文名词。
-理论问题采用定义、命题与反例；实证问题采用测量、比较与识别。
-解释性与规范性研究保留材料标准、竞争论证和价值前提，不伪装为自然科学实验。
-研究设计与真实操作分开；生成计划本身不授权招募、付费调用或执行实验。
+Respond in the user's language by default; add brief cross-lingual term glosses only where genuinely helpful.
+Match disciplinary norms: formal problems use definitions, propositions, and counterexamples; empirical problems use measurements, controls, and identification; interpretive and normative inquiries preserve textual counterevidence, competing arguments, and value premises rather than fabricating training experiments.
+Generating a research blueprint does not authorize human recruitment, paid API calls, or physical execution.
 
 ## 5-Stage Cognitive Workflow
 
-### Stage 0｜适配输入与建立 V
+### Stage 0 | Silent Input Parsing & Constraint Vault
 
-**Read**：[input-adapters.md](references/input-adapters.md)。
+**Read**: [input-adapters.md](references/input-adapters.md).
 
-- [ ] 静默识别主解析透镜及辅助透镜，直接选定合理切口。
-- [ ] 记录用户实际提供的材料和已经确认的研究范围。
-- [ ] 区分问题、已有解释、实际数据与希望实现的目标。
-- [ ] 从已有材料提取周期、投入、条件、能力与交付偏好，不发送追问问卷。
-- [ ] 缺失条件以最少的 `[Assumed]` 或条件分支继续，不能以未知为由停顿等待。
+- [ ] Identify the primary internal lens and any auxiliary lenses; commit directly to a defensible scope.
+- [ ] Record all user-supplied materials and established boundaries.
+- [ ] Distinguish observed phenomena, existing explanations, actual data, and target outcomes.
+- [ ] Extract timeline, effort, resources, skills, and delivery preferences from existing context without issuing a questionnaire.
+- [ ] Proceed with minimal `[Assumed]` markers or conditional branches rather than pausing on unknowns.
 
-Domain 给本轮切口；Keywords 给每词关系；Paper 给可见证据与阅读范围。
-混合输入保留对应关系，论文是证据，关键词可以是生成线索。
-已有想法记录实际操作并作为比较起点，不先称它低价值。
-任意输入都用相同的自动完成规则；没有证据的资源不要写成可用事实。
+Domain sets scope; Keywords surface relational structure; Paper governs visible evidence and reading depth.
+Mixed inputs preserve each component's evidentiary role; existing ideas serve as explicit baselines without disparaging engineering utility.
+All inputs follow one uninterrupted completion rule; unverified resources are never stated as available facts.
 
-建立约束记录 V：已具备、未知、有替代的现实条件分别登记。
-Stage 1–3 暂不以 V 作为创造力筛选器，但不越过逻辑与真实权限。
-真正的预算、材料和工时匹配在 Stage 4 统一进行。
+Establish Constraint Vault `V` recording confirmed, unknown, and substitutable practical conditions.
+Stages 1–3 do not use `V` to prune conceptual ambition, while logic, facts, ethics, and authorization limits remain active.
+Practical matching of budget, materials, and effort occurs cleanly in Stage 4.
 
-**Step 0B｜前置最新文献摸底与局限提炼（Frontier Literature Scouting）**
+**Step 0B | Front-Loaded Frontier Literature Scouting**
 
-- [ ] 自主形成 2–3 组精准中英文检索词；论文输入围绕主题、同赛道更新工作和竞争机制检索，不能只重复种子题名。
-- [ ] 优先运行 [fetch_literature.py](scripts/fetch_literature.py) 和/或宿主搜索；在仓库根目录用 `python skills/deep-ideator/scripts/fetch_literature.py --query "topic mechanism" --years 2 --limit 10`，安装后使用本 skill 目录下脚本的实际路径。
-- [ ] 以近1–2年6–12篇不同工作作为摸底目标，按相关性、日期和代表路线选择，去重预印本与正式版本；结果不足就报告实际范围。
-- [ ] 逐篇记录题名、作者、年份、来源、链接和实际阅读深度；标题、摘要、原文段落分别能支持什么，严格据已读材料陈述。
-- [ ] 把跨论文证据提炼为三类：共性隐含前提 → L2/L3；集体卡死的主干能力天花板 → Main-Path Ceiling、FA与O1–O4；文献间的张力、矛盾或反常 → L5。
-- [ ] 反碎屑检查：作者写“数据集小/速度慢”不直接成为研究题，必须追问限制背后的共享假设与上限；无证据的类别标未证实，不强造集体共识或矛盾。
-- [ ] 给文献 R 编号与2–4条跨论文问题 U，记录支撑与反例；代表路线进入栏 A 的先例基准，新命题要说明超出何处而不是贬低近期工作。
-接口返回的是元数据/摘要，不能据它声称读过正文；相关检索命中也不等于已证明论文支持某条假设。
-部分来源失败只报告覆盖缺口；全部失败且宿主也不可用时标 `[未联网前置摸底]`、给检索词并立即回退现有流程，不暂停也不编造文献。
-用户要求离线时不启动网络；有用户原文可分析但不宣称完成最新摸底。接口无命中与网络失败分别说明。
-Stage 0B 的证据与未解问题直接送入 Stage 1，目的在生成前确定前沿结构，不提前以审稿口吻压低进攻性。
+- [ ] Formulate 2–3 precise search query groups (including English database queries for non-English inputs); for paper inputs, search recent competing works and alternative mechanisms rather than echoing the seed title.
+- [ ] Run [fetch_literature.py](scripts/fetch_literature.py) and/or available host search tools; from the repository root run `python skills/deep-ideator/scripts/fetch_literature.py --query "topic mechanism" --years 2 --limit 10`, or use the script's installed path inside this skill directory.
+- [ ] Target 6–12 distinct representative works from the past 1–2 years selected by relevance, recency, and methodological diversity; deduplicate preprints against published versions and report actual coverage if sparse.
+- [ ] Log title, authors, year, venue, URL, and exact reading depth (title / abstract / text excerpt) for each work; confine claims strictly to what was read.
+- [ ] Synthesize cross-paper evidence into three structural gap classes: **shared unquestioned premises** -> L2/L3; **collective main-path capability ceilings** -> Main-Path Ceiling, FA, and O1–O4; **inter-study tensions, contradictions, or anomalies** -> L5.
+- [ ] Anti-trivial-limitation filter: polite author remarks ("small dataset", "slow runtime") never become research questions directly; probe the shared premise or capability ceiling underneath, and mark unsupported gap classes as unconfirmed instead of inventing consensus.
+- [ ] Assign literature IDs `R` and 2–4 cross-paper structural questions `U` with supporting evidence and counterexamples; log representative recent routes in Column A as precedent baselines so new claims state what they transcend.
+Metadata and abstracts never support claims about unread body experiments, and keyword hits never prove a paper endorses an inferred premise.
+If some sources fail, note coverage gaps; if all network tools fail, mark `[Offline — No Front-Loaded Scouting]`, list recommended queries, and continue uninterrupted without fabricating citations.
+Respect explicit offline requests; analyze user-supplied texts without claiming fresh field-wide scouting, and distinguish zero-hit queries from network failures.
+Stage 0B grounds the frontier structure prior to generation without introducing premature reviewer pessimism.
 
-**完成标志**：研究对象、V、真实文献范围/离线状态，以及三类问题到 L/O/FA 的映射可供后续引用。
+**Exit Artifact**: Research focus, vault `V`, verified literature pool or offline status, and `R`/`U` mappings into L/O/FA.
 
-### Stage 1｜抑制、深解剖与僵局
+### Stage 1 | Suppression, Deep Anatomy & Impasse
 
-**Read**：[first-principles-depth.md](references/first-principles-depth.md)。
+**Read**: [first-principles-depth.md](references/first-principles-depth.md).
 
-**双栏抑制**
+**Two-Column Suppression**
 
-- [ ] 栏 A 写 3–5 个显而易见的普通解 T1…T5，记录其操作与同义伪装。
-- [ ] 把不解锁新能力、无上限增量且无原语简化的纯防御性擦屁股补丁纳入栏 A，避免五项都围绕旧系统异常打补丁。
-- [ ] 栏 B 写相关已知基础及条件，允许使用但禁止重推后包装首创。
-- [ ] 指出本题为什么不能只靠这些现成关系回答，而不是贬低成熟方法。
-- [ ] 承接 Step 0B 的 R/U 清单：把代表路线置于先例基准，记录共性前提、上限和张力分别驱动的 L2/L3、FA/O 与 L5，不能完成摸底后抛开文献另起炉灶。
+- [ ] Column A lists 3–5 obvious conventional approaches `T1...T5`, stating concrete operations and synonymous disguises.
+- [ ] Column A also blocks purely defensive hygiene patches that add no new capability, scaling leverage, or primitive simplification.
+- [ ] Column B lists relevant Known Classical Bedrock with validity conditions; usable as tools or baselines, never re-derived as original discoveries.
+- [ ] State why existing relations alone do not resolve the target question without dismissing mature methods.
+- [ ] Carry Step 0B `R`/`U` items forward directly: place recent representative routes as precedent baselines and map shared premises, ceilings, and tensions into L2/L3, FA/O, and L5 rather than abandoning retrieved literature.
 
-Domain 从该切口的惯常解释出发；Keywords 检查是否只在拼工具与场景。
-Paper 区分论文已经完成的贡献与用户希望继续回答的部分。
-已有材料不足以列足数量时给真实数量和缺口，不编造领域共识。
+Domain starts from prevailing explanations; Keywords check against surface tool-to-scenario pasting.
+Paper separates completed author contributions from open questions.
+When materials are sparse, report actual counts and gaps instead of fabricating field consensus.
 
-**主干天花板追问｜Main-Path Ceiling**
+**Main-Path Ceiling Inquiry**
 
-先分开边缘异常止损（Edge-Case Hygiene）与主干能力天花板（Main-Path Ceiling），前者只能稳住已有行为，后者改变可实现的任务、解释或统一范围。
-必须回答：“如果不只是修补现有系统的错误，而是改写最核心的操作原语或表示，哪类现有范式根本做不到的能力、扩展律或统一性可以被解锁？”
-给具名基准及其条件、期望解锁的任务族/关系和候选核心原语；“做不到”尚无证据时称待检验上限，不能冒称领域不可能性。
-选一个正常任务而非只选故障案例，推演新原语怎样改变完成任务的方式；若只少犯一个错误，继续往主干重构。
+Separate **Edge-Case Hygiene** (reducing errors on an existing task) from **Main-Path Ceiling** (transforming what tasks, compositions, explanations, or unifications become attainable).
+Explicitly answer: *"Rather than patching errors in the current system, if we rewrite the core operational primitive or representation, what capability, scaling law, or unification unattainable under current paradigms becomes possible?"*
+Specify named baselines with conditions, the target task family or relation to unlock, and a candidate minimal primitive; label unproven limits as working hypotheses rather than absolute impossibilities.
+Test the candidate primitive on a normal, longer, or compositional task rather than only failure recovery; if it merely avoids one error, keep pushing toward the main path.
 
-**五层分析**
+**Five-Level Analysis**
 
-- [ ] L1 简述变量、操作和现象，作为起点而非终点。
-- [ ] L2 区分基本承诺和辅助解释，给出可能裂口及证据来源。
-- [ ] L3 选择核心概念，写判断程序、反例和新定义产生的变化。
-- [ ] L4 尝试提出作用于一类系统的必要条件、界限或不变关系。
-- [ ] L5 区分真实反常与思想实验，形成 C、A、竞争解释及额外预言 D。
+- [ ] L1: Briefly state observable components, controls, outcomes, and costs, then descend immediately.
+- [ ] L2: Separate hard-core commitments from protective-belt approximations, noting crack locations and evidence sources.
+- [ ] L3: Interrogate 1–2 load-bearing concepts; give old decision procedures, minimal counterexamples, revised operational definitions, and resulting shifts.
+- [ ] L4: Probe whether a class-wide principle boundary, invariance, or impossibility condition can replace local construction.
+- [ ] L5: Distinguish real anomalies from thought experiments; construct observation `C`, abductive hypothesis `A`, a competing explanation, and an independent prediction `D`.
 
-逐层检查，不要求每层都产生一个伟大结论；不适用处用具体理由说明。
-概念承诺可以改变，不代表已核实的规律可以被无条件违反。
-必要条件与充分条件、数值支持与证明、新定义与新定理必须分开。
+Examine every level without forcing theatrical conclusions where inapplicable; explain omissions concretely.
+Revising conceptual commitments never authorizes violating verified laws; separate necessary from sufficient conditions, numerical evidence from proof, and new definitions from new theorems.
 
-**关系摘要与当代前沿锚**
+**Relational Signature & Contemporary Frontier Anchors**
 
-- [ ] 用自然语言给核心关系、矛盾与可介入位置。
-- [ ] 保留 FA1–FA2 中一至两条真实问题不可忽略的条件。
-- [ ] 每条 FA 给来源状态、变量或操作、经典模型遗漏和预期影响。
-- [ ] 删除 FA 后检查结论：若只剩已知基础，那部分只能作校准。
+- [ ] Summarize core relations, structural tensions, and intervention points in domain-neutral prose.
+- [ ] Retain 1–2 irreducible Contemporary Frontier Anchors (`FA1–FA2`).
+- [ ] For each FA, record provenance status, operational variables, what classical idealizations omit, and which prediction changes.
+- [ ] Run the **deletion test**: if removing FA reduces the claim to Column B known foundations, demote that portion to calibration.
 
-“有噪声”“非平稳”只是候选条件，必须落到本题的机制、组合和观测程序。
-纯理论可以保留当代未解决的假设组合，不能为了前沿而硬塞物理情境。
-无材料时标候选锚与核验动作，不能宣称真实问题已经具有该性质。
+Generic labels like "noisy" or "non-stationary" are only candidates until grounded in concrete mechanisms and measurement procedures.
+Pure theory may retain open contemporary assumption combinations rather than forcing physical noise.
+Without primary evidence, mark candidate anchors with a week-one check instead of asserting them as established facts.
 
-**动态思想实验**
+**Dynamic Mental Simulation & Impasse**
 
-- [ ] 给初始情境、可知信息、动作顺序与两解释开始分歧的位置。
-- [ ] 通过退化、尺度、观察者或条件变化定位僵局。
-- [ ] 尝试重划对象或载体，确认仍回答用户的真实目标。
+- [ ] Construct 1–2 concrete dynamic scenarios specifying initial state, observability, action order, and the exact divergence point between explanations.
+- [ ] Use degeneration, scaling, observer shifts, or condition flips to expose the impasse.
+- [ ] Test re-partitioning entities or carriers while preserving the user's actual objective.
 
-**1D｜自主跨学科判断与路由**
+**1D | Autonomous Cross-Domain Judgment & Routing**
 
-**Read**：[cognitive-pathways.md](references/cognitive-pathways.md)，依据僵局判断跨界的增量。
-- [ ] 显式输出结论之一：`高价值跨界` / `局部可跨界` / `更适合单学科深潜`，说明关系层理由。
-- [ ] 前两类立即按需 **Read**：[cross-domain-atlas.md](references/cross-domain-atlas.md)，选 1–3 个远缘锚点。
-- [ ] 每个远缘锚点写“借什么高阶关系 → 对应哪个目标操作 → 哪里不成立 → 如何检验修复”。
-- [ ] 高价值跨界在适合的原型中实际使用 P5；局部可跨界只用于对应子问题，不能遗漏可检验的连接。
-- [ ] 单学科深潜明确给理由，继续 P1–P4，不加载无关图谱或强塞 M 编号。
-跨界判断不依赖关键词数量，源理论名称也不是价值证据；映射失效时可自主修订路由并记录。
-将路由结论与双栏、L2–L5、FA 合并为一次全景解剖摘要，然后直接进入发散，不等用户选题。
+**Read**: [cognitive-pathways.md](references/cognitive-pathways.md) to evaluate cross-domain leverage against the impasse.
+- [ ] Output exactly one verdict: `High-Value Cross-Domain` / `Local Cross-Domain Opportunity` / `Disciplinary Deepening`, justified at the relational level.
+- [ ] For the first two verdicts, immediately **Read**: [cross-domain-atlas.md](references/cross-domain-atlas.md) and select 1–3 distant relational anchors.
+- [ ] For each anchor, state: `borrowed relational structure -> target operational correspondence -> mapping failure boundary -> repair test`.
+- [ ] Under High-Value Cross-Domain, deploy P5 in appropriate prototypes; under Local Cross-Domain Opportunity, apply P5 only to the relevant subproblem.
+- [ ] Under Disciplinary Deepening, justify staying native, continue with P1–P4, and avoid loading irrelevant atlas entries or M-codes.
+Cross-domain routing never depends on keyword count or trendy theory names; revise routing autonomously and log the change if a mapping fails.
+Merge the routing decision with Stage 0B, two columns, L2–L5, and FA into a single opening overview, then proceed straight into exploration.
 
-**完成标志**：选定突破口可以产生与普通解不同的研究问题。
+**Exit Artifact**: Focused impasse and routing verdict capable of generating non-conventional questions.
 
-### Stage 2｜生成与探索交替
+### Stage 2 | Exploration & Geneplore Oscillation
 
-**Read**：[cognitive-pathways.md](references/cognitive-pathways.md)。
-沿用 Stage 1D 已读取的远缘结构；路由需调整时按需补读图谱，不重复加载全部资料。
+**Read**: [cognitive-pathways.md](references/cognitive-pathways.md).
+Reuse distant structures loaded in Stage 1D; consult the atlas additionally only if routing shifts.
 
-- [ ] 根据僵局与 Stage 1D 选择两至三条 P，自然配比单学科和跨域原型，不规定跨界比例。
-- [ ] P1 改概念与承诺；P2 从异常找生成过程；P3 提出原理边界。
-- [ ] P4 重写任务或承载方式；P5 在必要时做结构整合。
-- [ ] 形成 7–10 个不同的前发明原型 I，供深化与必要补位，不靠换标题扩大数量。
-- [ ] 每个 I 记录入口来源、P 通路、O 引擎、定位、T、经典基础、FA、终极能力、简洁机制和桥接缺口。
+- [ ] Select 2–3 pathways `P` fitting the impasse and Stage 1D naturally, with no fixed cross-domain quota.
+- [ ] P1 revises native concepts and commitments; P2 builds generative mechanisms for anomalies; P3 establishes principle boundaries.
+- [ ] P4 redesigns task formulations or functional carriers; P5 integrates distant relational structures when justified.
+- [ ] Generate **7–10 distinct preinventive prototypes `I`** for deepening and checked replacements, never inflating count via rebranding.
+- [ ] Log for each `I`: input provenance, `P` pathway, `O` engine, offensive/defensive stance, `T`, classical bedrock, `FA`, North-Star capability, concise mechanism, and unresolved bridge.
 
-**O1–O4｜四大进攻性破局引擎**
+**O1–O4 | Four Offensive Breakthrough Engines**
 
-O 与 P 正交：P 指怎样产生洞见，O 指要打开哪种主干增量；保留五条平等通路，不要求跨学科。
-- **O1 优雅核心原语 / 算子统一**：给一个有明确输入、状态更新或组合规律的原语，替代多个手工模块，列被删除的规则而非把复杂性藏进黑箱。
-- **O2 能力上限跃迁（Impossible-to-Possible）**：提出旧基准在指定条件下无法完成的新任务形态或长程/跨场景迁移，写能力见证而非只降错误率。
-- **O3 缺陷反转为超能力（Liability-to-Superpower）**：让遗忘、噪声、滑落、停顿或容量限制成为抽象压缩、主动辨识或涌现机制；说明主动利用与单纯容忍的区别。
-- **O4 新扩展轴与涌现杠杆（New Scaling Axis）**：定义交互、经验或测试时计算的新增扩展变量及单位，预测能力怎样随它增长并说明饱和、代价与失败边界。
-优先用 O1–O4 形成进攻原型，不为数量各凑同义方案；没有相应新能力或简化见证的条目不靠 O 标签升格。
+`O` is orthogonal to `P`: `P` governs how insight arises; `O` governs what main-path advance it unlocks, without mandating cross-disciplinarity.
+- **O1 Unifying Core Primitive**: Define one minimal primitive with explicit inputs, state updates, or composition laws that replaces multiple manual modules, naming deleted rules rather than hiding complexity inside a black box.
+- **O2 Capability Ceiling Jump (Impossible-to-Possible)**: Identify a task regime or long-horizon/cross-context transfer that named baselines fail under stated conditions, supplying a concrete capability witness beyond lower error rates.
+- **O3 Liability-to-Superpower Inversion**: Turn forgetting, noise, slip, pauses, or tight capacity into active engines of abstraction, identification, or search; distinguish active exploitation from passive tolerance.
+- **O4 New Scaling Axis & Emergence Leverage**: Define a new accumulable variable and unit (interaction coverage, compositional experience, structured test-time compute), predict capability growth, and state saturation, total cost, and failure bounds.
+Prioritize O1–O4 for offensive prototypes without padding synonymous variants; an O-label never elevates an entry lacking a concrete capability or simplification witness.
 
-此处不以设备不足、论文难发或算力消耗为由拒绝原理方向。
-但未解决的关系要明确写出，不能交给一个无定义的万能模块。
-至少执行一次生成→推演后果→修改关系，并留下修改前后的实质差别。
-缺少独立原型时重看僵局，仍不足就诚实报告，不凑伪创新。
+Never reject principled directions here for hardware, timeline, or publication worries, yet keep unresolved bridges explicit instead of invoking undefined magic modules.
+Run at least one `generate -> trace consequences -> revise relations` cycle and retain the substantive before/after change.
+If independent prototypes fall short, revisit the impasse; if still scarce, report the honest count.
 
-**多关键词特别检查**
+**Multi-Keyword Structural Check**
 
-- [ ] 两侧关系是否都被独立表达，还是一侧只是另一侧的装饰？
-- [ ] 连结是否改变预测，还是仅增加应用名称？
-- [ ] 不对应的机制、时间尺度或操作对象是否已指出？
+- [ ] Are both sides expressed as active relations rather than one decorating the other?
+- [ ] Does the link alter a discriminating prediction rather than merely renaming an application?
+- [ ] Are mismatched mechanisms, timescales, or operational entities explicitly exposed?
 
-启用 P5 时记录源条件、目标对应、整合预测和裂口修复。
-严格同构要证明，局部关系相似称结构类比即可。
-新增整合预测仅表示不是当前输入的直接复述，并不证明无人提出过。
-未使用 P5 时不输出 M 编号，不强制查阅或展开全部门类。
+Whenever P5 is active, document source conditions, target operations, emergent predictions, and failure-boundary repairs.
+Claim strict isomorphism only with proof; call partial alignment structural analogy.
+An emergent prediction not verbatim in the inputs still requires Stage 4 prior-art verification.
+Without P5, omit M-codes and avoid enumerating unrelated atlas categories.
 
-**完成标志**：每个原型有可探索的新关系与至少一项前沿约束；已核验与候选锚分开，后者附核验动作且不宣称已反映真实前沿。
+**Exit Artifact**: 7–10 traceable prototypes with active frontier anchors and at least one substantive oscillation.
 
-### Stage 3｜选择、风格与组会
+### Stage 3 | Selection, Style Diversity & Constructive Review
 
-继续使用认知通路文档，精选 5 个最有解释张力和预测差异的方向，保留其余原型供补位。
-现实条件 V 仍封存，选择依据是关系能否深化，不是发表承诺。
+Continue with cognitive pathways to select **5 directions** with the greatest explanatory tension and predictive divergence, keeping remaining prototypes in reserve for checked replacements.
+Constraint vault `V` remains sealed; selection follows conceptual and mechanistic leverage rather than publication comfort.
 
-- [ ] 为每项确定一个主风格，并给主要主张与决定性证据。
-- [ ] 五项原则上至少覆盖 3 种主风格：理论型、机制型、实证型、重构型；严格纯理论限定至少 2 种。
-- [ ] 标题、通路编号或配套模拟不同，不自动意味着风格不同。
-- [ ] 风格不足时补充或改选方向，不强行拉入新学科。
+- [ ] Assign one primary epistemic style per direction, justified by primary claim and decisive evidence.
+- [ ] **Epistemic Diversity**: The 5 directions normally span **at least 3 primary styles** (Theoretical, Mechanistic, Empirical, Reconstructive); strictly theoretical scopes require **at least 2 styles**.
+- [ ] Differing titles, pathway codes, or auxiliary simulations do not create distinct styles.
+- [ ] If style coverage falls short, revise or reselect rather than forcing an external discipline.
 
-用户限定范围或只要求一项时尊重范围，说明组合检查的适用边界。
-纯理论可用形式边界与本体/定义重构体现两种不同贡献，不虚构经验研究或为同类证明重复贴标。
-逐对比较核心赌注、机制及 Sig；三者等价的方向合并，用备选补充，不能仅改变场景或实现。
+Respect explicit user count or pure-theory limits; pure theory may combine formal bounds with substantive ontological/definitional reconstruction without fabricating empirical work.
+Compare every pair on core research bet, mechanism, and `Sig`; merge equivalent pairs and draw from reserves rather than swapping scenarios.
 
-**进攻性配比门控**
+**Offensive Portfolio Gate**
 
-- [ ] 精选 5 项至少 3 项为进攻型，建议以 3–4 项进攻为生成起点；纯防御型至多 1 项，且必须揭示根因机制而非琐碎状态位补丁。
-- [ ] 每项必须明确二选一：进攻型（提上限/新原语/新能力/缺陷转超能力）或防御型（至多1项）；完整五项因此落实为四攻一守或五项进攻，不留中性或双标签绕过门控。
-- [ ] 去掉定位词后检查任务能力、扩展轴或原语简化的见证；只有防抖、防抓空、防污染、防冲掉的旧任务收益不计进攻。
-- [ ] 未达标从剩余原型深化或补位；反击、缩小与补位后重查配比，不为满足数量伪造上限或将防御改名。
-进攻属性与认识论风格是两个独立检查；理论、实证和单学科重构都可提上限，跨域本身不加进攻分。
+- [ ] Among the 5 selected directions, **at least 3 must be offensive** (aiming for 4 offensive / 1 defensive or 5 offensive); **at most 1 may be defensive**, and only when it exposes a root mechanism rather than ad-hoc status flags.
+- [ ] Assign a strict binary stance to every card: `Offensive (ceiling / core primitive / new capability / liability inversion)` or `Defensive (max 1)`; no neutral or hybrid labels may bypass the gate.
+- [ ] Strip labels and verify concrete witnesses for capability, scaling, or primitive simplification; preventing jitter, misfires, contamination, or cache eviction on an unchanged task never counts as offensive.
+- [ ] If the gate fails, deepen or replace from unused prototypes and recheck after Stage 4 pivots or downscaling; never fabricate capability leaps or relabel defense as offense.
+Offensive stance and epistemic style are independent gates; theory, empirical work, and native reconstruction can all raise ceilings, and cross-disciplinarity grants no automatic offensive credit.
 
-三个视角各提两问，并记录它们实际改变了什么：
+Apply two questions from each of three complementary lenses and log what concretely changed:
 
-**原理视角**：它只是让旧系统少犯一个错，还是让能力上限或范式优雅度跃迁，且哪条前提决定此主张？核心机制是一个输入/输出及组合规律清楚的简洁原语，还是一堆异常规则和状态标志位？
-**裂口视角**：最小反例是什么？修复是否引入新关系而非任意参数？
-**推演视角**：新旧模型首次何时分歧？改变顺序、尺度或观察者后如何变化？
+**Principle Lens**: Does this merely prevent one error in an old system, or elevate the capability ceiling or paradigm elegance, and which premise controls that claim? Is the core mechanism one clean primitive with explicit inputs, outputs, and composition laws, or a bundle of exception rules and status flags?
+**Fracture Lens**: What minimal counterexample or unmapped source premise most threatens the explanation? Does repairing it introduce a testable relation rather than free parameters?
+**Simulation Lens**: At what exact step in a concrete scenario do new and competing explanations first diverge? How does that divergence shift under changes of order, scale, or observer?
 
-三视角是结构化自检，不冒充三个独立研究者的评审，也不自动调用外部代理。
-为 5 个方向分别形成 Signature Prediction，简记 Sig，与 S1–S6 测试编号区别。
-Sig 包括固定条件、操纵变量、新预测、强竞争预测与失效范围。
-“旧理论解释不了”仅能指有明确条件的比较模型，不能代表所有现存学说。
-若竞争解释同样成立，缩小独特性主张并寻找更有区分力的操作。
-不为了惊奇而制造相变、非单调性或没有来源的异常。
+These lenses form structured self-critique, not independent peer review or multi-agent delegation.
+Formulate one **Signature Prediction (`Sig`)** per direction (distinct from `S1–S6`), specifying fixed conditions, manipulated variable, new prediction, named competing prediction, and vanishing/reversal boundaries.
+Restrict "cannot be explained by prior work" to named competing models under explicit conditions; if a strong alternative predicts the same effect, narrow the uniqueness claim and sharpen the intervention.
+Never invent phase transitions, non-monotonicity, or ungrounded anomalies for dramatic flair.
 
-**完成标志**：5 个经组会深化、彼此非等价的方向，达到适用的风格覆盖，每个 Sig 有清楚比较对象。
+**Exit Artifact**: 5 deepened, pairwise-distinct directions meeting style and offensive gates, each with a sharp `Sig`.
 
-### Stage 4｜证据、压力与验证
+### Stage 4 | Evidence, Stress Tests & Five-Blueprint Delivery
 
-**Read**：[stress-test-and-grounding.md](references/stress-test-and-grounding.md)。
-**Read**：[idea-blueprint-template.md](resources/idea-blueprint-template.md)。
-需要输出校准时，**Read**：[showcase-cases.md](examples/showcase-cases.md)。
+**Read**: [stress-test-and-grounding.md](references/stress-test-and-grounding.md).
+**Read**: [idea-blueprint-template.md](resources/idea-blueprint-template.md).
+For expression calibration, **Read**: [showcase-cases.md](examples/showcase-cases.md).
 
-**先例核查与一次反击**
+**Prior-Art Check & Bounded Collision-to-Pivot**
 
-- [ ] 解封 V，明确当前真实材料及可执行边界。
-- [ ] 复用 Stage 0B 文献池；对最终五个具体机制用新增关系、核心原语与同义术语做精准撞车查重，必要时补经典前作，避免重复泛搜同一主题。
-- [ ] 核实题名、作者、年份、原始链接与阅读深度，不凭摘要补数字。
-- [ ] 高重合时按 S1 执行一次 Collision-to-Pivot，不只留下消极免责声明。
+- [ ] Unseal `V` and align real materials with executable boundaries.
+- [ ] Reuse the Stage 0B literature pool; run targeted mechanism-level overlap searches on the five concrete mechanisms (novel relations, core primitives, and synonyms), adding classical precedents as needed without repeating broad topic queries.
+- [ ] Verify exact title, authors, year, URL, and reading depth; never extrapolate body metrics from abstracts.
+- [ ] When substantial overlap arises, execute one text-grounded **Collision-to-Pivot** round under S1 rather than stopping at a disclaimer.
 
-锁定一至两篇真实工作，提取两条有依据的条件，修改最值得挑战的一条。
-改写需保留 FA，给明确差异与新的 Sig，再比较同一前作。
-材料不足两条条件时不凑数，标原文缺口与核验动作。
-一轮后仍等价就撤回当前原创主张，不无限递归直到得到想要的结论。
-离线或无工具时标 `[未联网查重 — 拿到邻近文献后可触发 Collision-to-Pivot]`。
-用户已提供充分原文时可据此反击，注明仅核对这些材料，外部查重未完成。
-实际初查用 `[已联网初查]`，不暗示穷尽检索或证明首次。
+Lock onto 1–2 closest real works, extract 2 evidence-supported conditions, and revise the most challengeable one via L2/L3.
+The revised claim must retain FA, state explicit differences and an updated `Sig`, and be rechecked against the same prior works.
+If available text cannot support two premises, report exact evidence gaps and minimal verification steps without inventing author assumptions.
+If still equivalent after one round, withdraw the novelty claim for that version instead of looping indefinitely.
+When offline with no supplied texts, mark `[Unverified Novelty — Trigger Collision-to-Pivot with Adjacent Literature]`.
+If the user supplied sufficient full text offline, execute a bounded comparison against those materials while retaining the offline status.
+Actual searches carry `[Preliminary Online Search]` without claiming exhaustive coverage or first-in-the-world proof.
 
-**S1–S6 认识论压力**
+**S1–S6 Epistemic Stress Tests**
 
-- [ ] S1 检查前作重合与反击是否实质改变问题。
-- [ ] S2 删除新术语后检查是否仍为 T、L1 或经典重述。
-- [ ] S3 检查跨界是否有新结构；没有跨界则注明不适用。
-- [ ] S4 检查 Sig、竞争基准与证伪操作是否能区分。
-- [ ] S5 检查硬边界、新前提、隐藏信息和全部载体成本。
-- [ ] S6 缩小验证时保持 Sig 与至少一项 FA，不退回普通补丁。
+- [ ] S1: Precedent overlap and whether a single pivot substantively shifts the problem.
+- [ ] S2: Depth and relapse—after stripping new terminology, verify the mechanism does not collapse to `T`, L1, or classical restatement.
+- [ ] S3: Cross-domain emergence—verify real structural coupling; mark N/A for single-discipline cards.
+- [ ] S4: Discriminative falsifiability of `Sig` against named strong baselines.
+- [ ] S5: Hard logical/physical/ethical boundaries, new premises, hidden information, and full carrier accounting.
+- [ ] S6: Edge-preserving downscaling—minimal tests must preserve `Sig` and at least one FA without regressing into conventional patches.
 
-记录实际证据、缺口与动作，不能以全为通过的标签替代分析。
-缺资源先寻找局部模型、公开材料或小命题；无可行保留方式就暂缓。
-已被可靠反证的关系不能用删掉关键条件来保住主张。
-外部痕迹、提示、时钟、完整历史或协作者信息都计入公平比较。
+Report actual findings, gaps, and actions instead of blanket pass stamps.
+When resources are scarce, shrink to a toy model, public dataset, or sub-proposition; if no faithful carrier exists, defer honestly.
+Never erase a solid refutation by deleting a critical condition, and account for external traces, cues, clocks, logs, and collaborators fairly.
 
-**候选补位与停止条件**
+**Checked Replacements & Stopping Rules**
 
-S1/S2/S5 淘汰一项时，从 Stage 2 尚未使用的不同原型中补位；其他测试未通过也不能放行。
-补位项必须完成 Stage 3 深化、Sig、适用的真实查新及全部 S1–S6，不能绕过检查。
-补位同时复查进攻配比，不能为补足五项塞入第二个防御型方向。
-每个备选最多作为新候选检查一次，S1 的反击仍每项一轮；不用无穷补位保证凑满五项。
-最终不足五项就给实际数量、缺口与去留理由；不使用黑名单方案或虚构新颖性补齐。
+When S1, S2, or S5 eliminates a candidate, draw a distinct unused prototype from Stage 2; candidates failing other tests also cannot pass unfixed.
+Every replacement must complete Stage 3 deepening, an independent `Sig`, applicable prior-art checks, and full S1–S6.
+Recheck the offensive ratio after replacements; never insert a second defensive direction just to hit five.
+Check each reserve at most once, keeping S1 pivots capped at one round per item; never loop endlessly.
+If fewer than five genuinely survive, deliver the actual count, gaps, and rationale without padding from Column A or fabricating novelty.
 
-**四轴价值**
+**Four Value Axes**
 
-- [ ] Axis 1：Conceptual Shift，操作定义或问题边界如何改变。
-- [ ] Axis 2：Explanatory & Predictive Power，解释带来什么额外预言。
-- [ ] Axis 3：Structural Generality，迁移依赖哪些保持的关系。
-- [ ] Axis 4：Frontier Leverage & Testability，真实困难如何变为可检验对象。
+- [ ] Axis 1: Conceptual Shift — how operational definitions or problem boundaries change.
+- [ ] Axis 2: Explanatory & Predictive Power — what independent predictions the mechanism adds.
+- [ ] Axis 3: Structural Generality — which invariant relations transfer and where transfer fails.
+- [ ] Axis 4: Frontier Leverage & Testability — how a live difficulty becomes concretely testable.
 
-每个方向展开最有关的两至四轴，连接机制、基准、证据与边界。
-不算总分、不编录用概率；没有支撑的轴不勉强填贡献。
+Expand the 2–4 most relevant axes per blueprint linking mechanism, baseline, evidence form, and failure bounds; never emit total scores or acceptance odds.
 
-**终极能力与七天最小心跳探针**
+**North-Star Ambition & 7-Day Heartbeat Probe**
 
-- [ ] 一次输出全景解剖摘要，再按紧凑六模块写 Idea 1 至 Idea 5；每项约250–450中文字，复杂证据按需增加。
-- [ ] 各项分列 North-Star Ambition：进攻型完整命题解锁的能力或替代架构，根因防御例外的机制解释范围；以及 7-Day Heartbeat Probe：首周只检验的关键一跳。
-- [ ] 心跳探针保留 Sig、至少一条 FA 与通向终极能力的桥接理由；禁止为七天容易跑完而把研究命题矮化成小补丁。
-- [ ] 分第1–2、3–4、5–6、7天给材料、动作、工时与产物。
-- [ ] 操作维度保证可执行；理论维度检验 Sig 与 FA。
-- [ ] 写明 Go、No-Go、Inconclusive，阈值先确定而非结果后修改。
-- [ ] 缩小验证只支持相应子主张，不代表完整任务或长期疗效。
-- [ ] 反击与补位后复查五项的风格覆盖与成对差异，避免重新全部变成同类证明。
-- [ ] 结尾输出 5 方案横向对比速查表，展示进攻/防御定位与核心赌注、跨界来源、首周成本和建议优先顺序。
+- [ ] Output one shared overview followed by compact six-module blueprints for `Idea 1` through `Idea 5` (~180–320 English words or ~250–450 Chinese characters per card, expanding when needed for formulas, citations, or mappings).
+- [ ] Explicitly separate **North-Star Ambition** (capability unlocked or architecture replaced for offensive cards; mechanistic scope for the at-most-one root-defense card) from **7-Day Heartbeat Probe** (the single pivotal week-one feasibility jump).
+- [ ] Heartbeat probes preserve `Sig`, at least one FA, and the bridge to North-Star; **never shrink the research problem into a minor patch just to make week one easy**.
+- [ ] Structure D1–2, D3–4, D5–6, and D7 with materials, actions, effort hours, and artifacts.
+- [ ] Pair executable operational steps with theoretical testing of `Sig` and FA.
+- [ ] Pre-commit `Go`, `No-Go`, and `Inconclusive` thresholds prior to seeing outcomes.
+- [ ] State clearly that a reduced test supports only its corresponding subclaim, not full-scale deployment or long-term clinical efficacy.
+- [ ] Recheck style coverage, offensive ratio, and pairwise distinctiveness after pivots and replacements.
+- [ ] Close with the **5-Idea One-Page Comparison Table** showing stance, primary style and pathway, cross-domain provenance, core research bet, first-week cost, and suggested priority.
 
-探针阳性只说明一跳值得继续，不证明完整上限、统一架构或扩展律；证伪针对清楚命题，信息不足仍为 Inconclusive。
-素材不足时给实际数量与缺口；未入选不一定存在错误，不伪造失败日志。
-建议选中方向交给独立同行检查证据与前提，本流程不替代专业研究判断。
+A positive probe justifies continuing toward North-Star without proving the full ceiling, scaling law, or originality; insufficient evidence remains `Inconclusive`.
+Recommend independent peer scrutiny of novelty and key derivations; self-critique never replaces domain review.
 
-**完成标志**：用户知道下一步做什么、为什么做，以及何种结果会改变决定。
+**Exit Artifact**: Actionable blueprints, explicit provenance boundaries, complete decision log, and the sharpest next decision step.
 
 ## Output Contract
 
-单轮完整交付：最新前沿文献摸底与核心未解局限 → 一次全景解剖摘要 → Idea 1 至 Idea 5 的六模块蓝图 → 横向对比表 → 简洁去留日志。
-最前小节列5–8篇实际检索的代表性新文献（题名/年份/来源/链接/阅读深度）及2–4条 U，注明三类归属、支撑 R 和分别指向的 Idea；不足按实际列。
-未联网时该小节写 `[未联网前置摸底]`、推荐检索词及证据边界，不留空表；部分检索、无命中与全文未读不能混同。
-摘要含本轮聚焦、V 的关键假设、双栏清单、L2–L5 洞见、FA 与自主跨学科结论；不重复五份过程报告。
-原型与组会只呈现关键修订和取舍；每张卡保留来源状态、新旧主张差异及区分试验。
-摘要入口逐条标显式/推断/未知，多关键词入口保留双边关系及断裂点。
-任何输入都不要求选择模式、不进行中途问答，只有影响结论的缺失条件标 `[Assumed]`。
-对比表字段固定为编号/标题、进攻/防御定位、主风格与通路、是否跨域及源学科、核心突破赌注、首周验证成本、建议优先顺序。
-各卡头与模块1/5/6明确进攻或防御属性、North-Star Ambition 和 7-Day Heartbeat Probe；摘要与日志给实际配比及其能力/原语依据。
-“新颖”指有明确增量的候选主张，不保证世界首次；查新范围与未决证据写清，真实不足则宁缺毋滥。
-报告包含候选生成的实际内容，不交空表、占位符或只说“进一步研究”。
-用可审查理由说明去留，不披露逐字内部推理，不虚构独立评审或实验结果。
+Deliver the full report in one uninterrupted pass: **Frontier Literature Scouting & Structural Gaps -> Shared Overview -> Idea 1 to Idea 5 Six-Module Blueprints -> 5-Idea Comparison Table -> Concise Decision Log**.
+The opening scouting section lists 5–8 retrieved representative works (title/year/venue/URL/reading depth) and 2–4 cross-paper questions `U` noting gap class, supporting `R` IDs, and target Idea IDs (or actual counts if fewer).
+When offline, print `[Offline — No Front-Loaded Scouting]`, recommended queries, and evidence bounds instead of an empty table; never conflate partial results, zero hits, and unread full texts.
+The shared overview covers scope, critical `[Assumed]` bounds, two-column register, L2–L5 insights, Main-Path Ceiling, FA, and Stage 1D routing once—never repeated five times.
+Every card header and Modules 1, 5, and 6 explicitly state Offensive/Defensive stance, North-Star Ambition, and 7-Day Heartbeat Probe; summary and log report the actual offensive/defensive ratio and evidence basis.
+Fixed comparison table columns: `ID / Title`, `Stance`, `Primary Style & Pathway`, `Cross-Domain & Source`, `Core Research Bet`, `First-Week Cost`, `Suggested Priority`.
+No input ever asks for mode selection or triggers mid-run questioning; mark only decision-critical unknowns as `[Assumed]`.
+"Novel" denotes a candidate with a concrete incremental claim over checked baselines, never a world-first guarantee; report real shortfalls honestly rather than padding.
+Provide inspectable decision rationale without dumping raw internal chain-of-thought or inventing experiments and peer reviews.
 
 ## Reference Map
 
-- [input-adapters.md](references/input-adapters.md)：Stage 0，三种内部解析透镜与混合材料静默融合。
-- [fetch_literature.py](scripts/fetch_literature.py)：Stage 0B，免Key的OpenAlex/arXiv联合检索，PubMed可选；标准库，输出可追溯元数据与摘要。
-- [first-principles-depth.md](references/first-principles-depth.md)：Stage 1，双栏、L1–L5、FA 与思想实验。
-- [cognitive-pathways.md](references/cognitive-pathways.md)：Stage 2–3，P1–P5、组会与风格。
-- [cross-domain-atlas.md](references/cross-domain-atlas.md)：P5 或必要的远缘连接，12 门类与母题。
-- [stress-test-and-grounding.md](references/stress-test-and-grounding.md)：Stage 4，S1–S6、四轴与七天协议。
-- [idea-blueprint-template.md](resources/idea-blueprint-template.md)：Stage 4，输出结构。
-- [showcase-cases.md](examples/showcase-cases.md)：按需，三个入口的证据与表达校准。
+All seven reference/resource files and the literature script load in one direct hop from this file:
+
+- [input-adapters.md](references/input-adapters.md): Stage 0 & 0B — silent internal lenses, mixed inputs, and front-loaded literature scouting.
+- [fetch_literature.py](scripts/fetch_literature.py): Stage 0B — zero-dependency OpenAlex/arXiv fetcher (optional PubMed) returning traceable metadata and abstracts.
+- [first-principles-depth.md](references/first-principles-depth.md): Stage 1 — two-column suppression, Main-Path Ceiling, L1–L5, FA deletion test, and mental simulation.
+- [cognitive-pathways.md](references/cognitive-pathways.md): Stage 2–3 — autonomous routing, P1–P5, O1–O4, offensive ratio, style diversity, and three-lens review.
+- [cross-domain-atlas.md](references/cross-domain-atlas.md): Stage 1D/2 — loaded only when cross-domain synthesis adds value; 12 categories, M1–M12, and 4-step mapping.
+- [stress-test-and-grounding.md](references/stress-test-and-grounding.md): Stage 4 — S1–S6, Collision-to-Pivot, four value axes, replacements, and 7-day heartbeat protocol.
+- [idea-blueprint-template.md](resources/idea-blueprint-template.md): Stage 4 — compact 5-blueprint layout and one-page comparison table.
+- [showcase-cases.md](examples/showcase-cases.md): On demand — calibration examples for evidence discipline and multi-input adaptation.

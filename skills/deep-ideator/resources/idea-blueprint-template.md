@@ -1,96 +1,95 @@
-# 一轮直出 5 蓝图
+# One-Shot Five-Blueprint Output Protocol
 
-本模板规定最终交付，不要求用户填表或选择模式。默认连续完成后一次输出。
-先写一次共用全景，再用 Idea 1 至 Idea 5 展开五个不同主张，最后给一页对比与去留记录。
-正常每张卡约250–450中文字，六模块各用一至三句；必要公式、引用与映射可增加篇幅，不削掉证据。
-宁可保留关键对照与反证，也不要复制五遍生成过程或为每项讲完整综述。
+This template governs the final single-turn delivery—no intake forms, mode switches, or mid-run pauses.
+Output one shared overview first, followed by five distinct claims (`Idea 1` through `Idea 5`), closing with a one-page comparison table and concise decision log.
+Target ~180–320 English words (or ~250–450 Chinese characters) per blueprint—1–3 sharp sentences per module, expanding only for essential formulas, citations, or mappings.
+Preserve decisive baselines and counterevidence rather than repeating the generation process or writing five full literature reviews.
 
-## 全景解剖摘要：只出现一次
+## Shared Overview (Appears Once)
 
-- **最新前沿文献摸底与核心未解局限（首先呈现）**：列5–8篇实际检索到的近期代表工作，逐项给R编号、题名、年份、来源、链接及已读层级；实际不足如实列。
-- **跨论文问题U**：凝练2–4条，标明属于共性隐含前提、集体主干能力天花板或文献张力/反常，给支持R、推断边界与后续Idea编号；三类均检查，缺证类别不凑结论。
-- **断网/覆盖缺口**：未完成联网摸底时写 `[未联网前置摸底]`、2–3组推荐检索词及已有材料边界；部分失败、无命中与全文未读分别注明，不留空表不编造论文。
-- **本轮聚焦**：如何理解输入，采用什么切口，什么属于用户材料，关键缺失条件标 `[Assumed]`。
-- **双栏清单**：栏 A 的3–5项常规补丁 T，以及栏 B 的相关经典基底与禁止重复申报的基础结论。
-- **L2–L5 洞见**：基本承诺、操作定义、条件命题、真实或构造反常与其新预测；简述 L1 起点。
-- **主干能力天花板**：区别 Edge-Case Hygiene 与 Main-Path Ceiling，指出要改变哪种正常任务能力或核心原语，栏 A 同时拦住纯防御性补丁。
-- **FA 与删除检验**：一至两项锚、来源状态、去掉后会退回何种已知问题；候选锚不当作事实。
-- **自主跨学科判断**：明确为“高价值跨界／局部可跨界／更适合单学科深潜”，给关系层理由。
-- **能怎么跨界**：适合时列1–3个远缘锚点及源关系→目标操作→断裂；不适合时解释单学科深潜的增量。
-- **证据与共用预算**：一次说明查新范围、七天有效工时或条件估计，避免逐卡重复；有实际差异再单列。
+- **Frontier Literature Scouting & Structural Gaps (First Subsection)**: List 5–8 retrieved representative recent works with `R` ID, title, year, venue, URL, and reading depth (actual count if fewer).
+- **Cross-Paper Structural Questions `U`**: Synthesize 2–4 questions tagged as Shared Unquestioned Premise, Collective Main-Path Ceiling, or Inter-Study Tension/Anomaly, with supporting `R` IDs, inference bounds, and target Idea IDs; check all three classes without inventing unsupported consensus.
+- **Offline / Coverage Gaps**: When online scouting is unavailable, print `[Offline — No Front-Loaded Scouting]`, 2–3 recommended queries, and existing material boundaries; distinguish partial failures, zero hits, and unread full texts without leaving blank tables or inventing papers.
+- **Focus & Assumptions**: State how the input was scoped, what comes from user materials, and mark only decision-critical unknowns as `[Assumed]`.
+- **Two-Column Register**: Column A lists 3–5 conventional or purely defensive patches `T`; Column B lists relevant classical foundations barred from re-derivation as novelty.
+- **L2–L5 Insights**: Hard-core commitments, revised operational definitions, principle boundaries, and empirical or constructed anomalies with predictions (briefly note L1 starting point).
+- **Main-Path Ceiling**: Contrast Edge-Case Hygiene vs. Main-Path Ceiling, specifying the normal-task capability or core primitive being transformed while Column A blocks purely defensive patches.
+- **Frontier Anchors & Deletion Test**: 1–2 anchors with provenance status and what known problem remains if deleted; never present unverified candidates as facts.
+- **Autonomous Cross-Domain Verdict**: State `High-Value Cross-Domain`, `Local Cross-Domain Opportunity`, or `Disciplinary Deepening` with relational justification.
+- **Cross-Domain Execution**: If cross-domain fits, list 1–3 distant anchors (`source relation -> target operation -> fracture`); otherwise explain the leverage of native deepening.
+- **Shared Evidence & Budget Bounds**: Summarize search scope and conditional week-one effort once; note per-card exceptions only when they differ materially.
 
-接下来使用 `## Idea 1｜标题` 至 `## Idea 5｜标题`；保留原型 I 编号以追踪补位。
-卡片头注明主风格、P 通路、适用 O1–O4、跨域来源或单学科、FA 编号和一句话 Thesis。
-每项二选一定位：`进攻型（提上限/新原语/新能力/缺陷转超能力）` 或 `防御型（至多1项）`，并简记 North-Star 与本周心跳；不留中性或混合定位。
-五项至少3项为进攻且防御至多1项；完整二分组合实际四攻一守或五项进攻。定位靠能力/原语证据，不靠标题。
-共用的新颖性标签可集中列出，个别未查新、仅有摘要或反击尚未成立的卡必须单独标出。
+Next, present `## Idea 1 | Title` through `## Idea 5 | Title`, retaining prototype ID `I` to trace replacements.
+Each header specifies: primary epistemic style, `P` pathway, applicable `O1–O4`, cross-domain source or native discipline, FA IDs, and a one-sentence Thesis.
+Assign a strict binary stance on every card: `Offensive (ceiling / core primitive / new capability / liability inversion)` or `Defensive (max 1)`, briefly pairing North-Star with its week-one heartbeat—no neutral or hybrid labels.
+At least 3 of 5 cards must be Offensive and at most 1 Defensive (yielding 4 offensive + 1 defensive or 5 offensive under binary tags); judge stance by capability/primitive evidence, not titles.
+Shared novelty tags may be stated once, while any unsearched, abstract-only, or unresolved-pivot card must flag its status individually.
 
-### 1. 突破点与前沿锚
+### 1. Breakthrough Point & Frontier Anchor
 
-写该项越过哪个 T、超出栏 B 什么已知内容、在哪一层改变定义或关系。
-用U/R编号说明它回应哪条前置结构问题、超出哪条已读代表路线的哪个条件，避免先列文献后生成无关想法。
-明确 `North-Star Ambition｜终极能力上限`：进攻型写新任务族、能力边界、扩展轴或替代的架构；防御型写根因机制及其适用范围，不能假装提上限。
-进攻型用能力或简化见证说明旧基准的限制和新原语的增量；唯一允许的根因防御项用根因机制与独立预测说明价值，不捏造上限跃迁。
-写至少一条 FA 如何改变预测，不能只有“存在噪声”等装饰词。
-Paper 输入的显式、推断和未知前提继续保持区分。
+State which `T` is transcended, what Column B foundation is exceeded, and at which level definitions or relations change.
+Cite `U`/`R` IDs to show which cross-paper structural question this card answers and which condition of a recent route it moves past—never generate ideas disconnected from scouting.
+Explicitly state **North-Star Ambition**: new task family, capability ceiling, scaling axis, or replaced architecture for Offensive cards; root mechanistic explanation and scope for the at-most-one Defensive card (without faking ceiling gains).
+Offensive cards give a concrete capability or simplification witness against named baselines; the root-defense exception gives a mechanistic witness and independent prediction.
+Explain concretely how at least one FA alters a prediction—never settle for decorative mentions of "noise."
+For Paper inputs, maintain the Explicit / Inferred / Unknown premise split.
 
-### 2. 核心原理与机制草图
+### 2. Core Principle & Mechanism Sketch
 
-给变量或操作链、关键桥接关系，以及与另外四项不同的研究赌注。
-追求简洁原语时写输入、状态变化或组合规则和被移除的模块；一个黑箱包住更多规则不算优雅。
-只有实际使用 P5 的卡片嵌入下面四步映射表，通常一行足够；单学科卡省略整表。
+Specify entities, variables, causal/operational chain, unresolved bridge, and what makes this research bet distinct from the other four cards.
+For unifying primitives, specify inputs, state transitions or composition laws, and deleted modules; wrapping many rules inside one black box is not elegance.
+Include the four-step mapping table below **only when P5 is actually used** (one dense row usually suffices); omit the entire table on single-discipline cards.
 
-| 借用的源关系与前提 | 目标侧变量或操作 | 整合后新增预测 | 映射断裂与修复检验 |
+| Borrowed Source Relation & Premises | Target Variables or Operations | Emergent Prediction | Mapping Fracture & Repair Test |
 | --- | --- | --- | --- |
 
-交付时写具体内容行，不能只给表头。所有信息载体及成本需可追溯，不能藏在外部日志或理想输入中。
+Fill concrete cells rather than leaving headers blank; trace all information carriers and costs so nothing hides in external logs or oracle inputs.
 
-### 3. 签名预言 Sig
+### 3. Signature Prediction (`Sig`)
 
-一句条件命题：固定什么、改变什么、新机制预测什么、具名强对照预测什么。
-再给现象应消失或反转的边界；现成强模型也预测同一结果时承认其区分限度。
-五张卡的 Sig 不能只替换模型或场景名；理论命题标清已知基础与待证部分。
+State one sharp conditional proposition: fixed conditions, manipulated variable, prediction of this mechanism, and prediction of a named strong competitor.
+Specify the boundary where the effect vanishes or reverses; if an existing strong model predicts the same outcome, acknowledge the discrimination limit candidly.
+The five cards' `Sig` statements must not merely swap model or scenario names; separate known foundations from unproven obligations on theoretical cards.
 
-### 4. 四轴价值与 S1–S6
+### 4. Four Value Axes & S1–S6 Audit
 
-展开最相关的两至四轴，紧扣增量及证据；不算总分。
-用紧凑清单记录 S1–S6 的实质发现，重点写最可能改变决定的两项，不能全部空写“通过”。
-高重合时给一轮 Collision-to-Pivot 的前作、两项有依据条件、改写与差异；不足则标缺口。
-复用 Stage 0B 证据，只增补当前具体机制的精准撞车检索；不得把前置主题命中当作五项都已验证新颖。
-不编造文献，也不以一句“待查新”遮盖已经确认的重复。
+Expand the 2–4 most relevant value axes tightly tied to incremental evidence; never compute aggregate scores.
+Give compact substantive findings across S1–S6, highlighting the two most decision-shaping tests rather than rubber-stamping "pass."
+On S1 overlap, record the one-round **Collision-to-Pivot**: closest real work, two text-supported premises, revised claim, difference boundary, and recheck result; report evidence gaps when text is insufficient.
+Reuse Stage 0B records and add targeted mechanism-level overlap checks for the current mechanism; never treat broad upfront scouting as proof that all five mechanisms are novel.
+Never invent citations or mask confirmed duplication behind "needs future search."
 
-### 5. 从终极能力到最小载体
+### 5. From North-Star Ambition to Minimal Carrier
 
-用一至两句列当前可执行的最小验证、关键未知与预计有效工时。
-分别写“North-Star 保持不变的主张”和“本周只覆盖的必要一跳”，为进攻型保留能力跃迁路径，为防御型保留根因检验。
-规模缩小后仍需保留 Sig 和至少一条 FA；说明不能外推的完整研究结论。
-首周只能验证一个原语在小任务上可组合时，不把题目改成只修复一个异常；尚未达到上限要如实说明。
-五方案成本是备选成本，不默认用户要在同一周并行完成五条路线。
+In 1–2 sentences, state the currently executable minimal test setting, critical unknowns, and conditional week-one hours.
+Explicitly separate the **unchanged North-Star claim** from the **single pivotal jump tested this week**, preserving capability trajectory on Offensive cards and root-cause testing on any Defensive card.
+Reduced settings must keep `Sig` and at least one FA active while explicitly stating what full-scale claims cannot yet be extrapolated.
+If week one tests only whether a primitive composes on a small task, never rewrite the problem into fixing one minor bug; state clearly that the full ceiling remains untested.
+Treat the five week-one budgets as mutually exclusive options unless shared setup is noted explicitly.
 
-### 6. 7-Day Heartbeat Probe｜七天最小心跳探针
+### 6. 7-Day Heartbeat Probe
 
-明确本卡定位与探针针对的桥接关系：进攻型先找新能力/统一原语/缺陷反转的一跳可行性信号，防御型检验揭示根因的关系。
-紧凑列 D1–2 / D3–4 / D5–6 / D7：定义和基线、最小实现或材料比较、指纹及边界、去留。
-每段给具体动作与产物，合计工时不超过本卡声明的成本。
-明确 Go / No-Go / Inconclusive，写支持、反证与证据不足各是什么，阈值不得事后移动。
-Go 仅支持继续研究 North-Star；不能把局部心跳当作完整能力、扩展律或原创性证明。严禁为了七天容易完成而矮化大命题。
-物理、理论、实证和概念重构采用各自的证据形式，不强迫所有卡做训练实验。
+State the card's stance and the exact bridge targeted by this probe: first-jump feasibility of new capability, unifying primitive, or liability inversion for Offensive cards; root mechanism discrimination for Defensive cards.
+Provide compact steps for `D1–2`, `D3–4`, `D5–6`, and `D7` (definitions & baselines, minimal build/corpus, `Sig` & boundary tests, decision), with concrete actions, artifacts, and effort staying within the stated budget.
+Specify pre-committed `Go`, `No-Go`, and `Inconclusive` criteria; never shift thresholds post hoc.
+`Go` supports continuing toward North-Star without proving full capability, scaling laws, or originality; **never shrink the research problem into a minor patch for seven-day convenience**.
+Match evidence forms to the discipline—formal, physical, empirical, or interpretive—without forcing training runs on non-ML cards.
 
-## 5 方案一页横向对比速查表
+## 5-Idea One-Page Comparison Table
 
-五张卡后必须给下表；逐项填内容，优先顺序要有取舍理由而非虚构成功率。
+Always follow the five cards with this table, grounding suggested priority in concrete tradeoffs rather than fabricated success odds:
 
-| 编号/标题 | 进攻/防御定位 | 主风格与通路 | 是否跨域及源学科 | 核心突破赌注 | 首周验证成本 | 建议优先顺序 |
+| ID / Title | Stance | Primary Style & Pathway | Cross-Domain & Source | Core Research Bet | First-Week Cost | Suggested Priority |
 | --- | --- | --- | --- | --- | --- | --- |
 
-成本使用有效工时、数据与设备条件，未知写条件估计。方向之间共享的材料可在表后一行说明。
-正常五项至少覆盖三种主风格，严格纯理论至少两种；不能将一个主张换标题拆成多个编号。
-表后报实际进攻/防御数及分类理由，明确哪些在提上限、哪些在稳底座；首周成本对应 Heartbeat，不是完成终极任务的预算。
-不足五项时仅列真实保留项并解释缺口，不生成空白 Idea 卡或让黑名单方案补位。
+Express cost in effective hours, data, and hardware/access conditions (mark unknowns as conditional estimates); note shared materials across directions in one line below the table.
+Normally cover at least 3 primary styles across five cards (at least 2 for strict pure theory); never split one claim into multiple rows via renaming.
+Below the table, report the actual Offensive/Defensive count and classification rationale, noting which cards push ceilings versus stabilize foundations; week-one cost covers the Heartbeat Probe, not full North-Star completion.
+If fewer than five genuinely survive, list only real surviving cards and explain the shortfall—never output blank cards or backfill from Column A.
 
-## 简洁去留日志
+## Concise Decision Log
 
-原型 I 编号 → 保留/改写/补位/未入选/撤回 → 对应理由和证据 → 是否保留 FA 与 Sig。
-S1/S2/S5 淘汰后从未使用备选中补位，补位须完成深化和全部检查；每个备选最多检查一次。
-补位后同时检查风格、非重复性和进攻配比；不能为了填表留下第二个防御项或用大词包装纯补丁。
-没有失败就不造失败；未入选不等于被证伪。以一个最能改变排序的下一步结束，不向用户发起中途问卷。
+Log: `Prototype I -> Kept / Revised / Replaced / Unchosen / Withdrawn -> Rationale & Evidence -> FA & Sig Status`.
+When S1, S2, or S5 removes a candidate, backfill from unused Stage 2 reserves and run full deepening plus checks; inspect each reserve at most once.
+Recheck style coverage, pairwise distinctiveness, and offensive ratio after replacements—never keep a second defensive card or dress a local patch in grand words.
+Do not invent failures where none occurred; unchosen reserves are not refuted. End with the single sharpest next step most likely to change priority ranking, without asking mid-run questions.

@@ -1,134 +1,129 @@
-# 输入适配：把不同材料变成可讨论的研究对象
+# Input Adapters & Front-Loaded Literature Scouting
 
-在 Stage 0 静默读取。任何主题、短语、材料或已有想法都直接处理，不要求用户分类或补填问卷。
-Domain、Keywords、Paper 是三种可组合的内部解析透镜；默认单轮完成，目标为五个不同蓝图及横向对比表。
+Read silently in Stage 0. Any research topic, phrase, material, or draft idea is processed directly without asking the user to classify inputs or fill out a questionnaire.
+Domain, Keywords, and Paper operate as composable internal parsing lenses; the default execution completes in one pass targeting five distinct blueprints plus a comparison table.
 
-## Domain｜领域或开放问题
+## Domain | Field or Open Problem
 
-适用输入是研究领域、实际困难或尚未形成机制的现象。
-先给领域边界、关心的结果、现有解释方式与可能观察到的失败。
-宽泛主题自主比较不同切口，例如记忆表示的可辨识性与环境改变后的信念修订。
-选定后在一次全景摘要说明范围与理由，不等待用户选择，也不偷偷替换为某个热门模型。
-把主流方法当作待核验背景，不凭模型记忆断言全领域都持有同一假设。
-交付入口摘要：对象、研究单位、真实结果、暂定切口、现成材料与关键未知。
+Applies when the user provides a research area, practical bottleneck, or unexplained phenomenon.
+Establish domain boundaries, target outcomes, prevailing explanatory frameworks, and observed failure modes.
+For wide topics, silently compare plausible research cuts (e.g., representational identifiability vs. belief revision after environmental change), commit to one cut, and state its scope and rationale transparently in the shared overview—never silently collapsing an entire field into one popular model.
+Treat mainstream approaches as unverified background until supported by retrieved or supplied materials.
+Produce an internal intake summary: target object, unit of analysis, real-world outcome, provisional focus, available materials, and critical unknowns.
 
-## Keywords｜单概念与多概念
+## Keywords | Single and Multi-Concept Inputs
 
-### 单关键词
+### Single Keyword
 
-先解释该词的可操作含义，而不是立即列应用场景。
-给两个使用边界：什么观察算它存在，什么看似相似的情形其实不属于它。
-去掉通常承载它的对象，检查该关系还能出现在哪里；没有跨界必要时留在本领域。
-随后自行推演：改变尺度、观察者、载体或任务后，概念的功能是否反转？
-例如“负空间”可先定义为对任务有作用的未占据区域，再比较位置与面积，避免直接发明新模型名。
+Start by stating the term's operational meaning rather than jumping straight to applications.
+Define two boundary cases: what observation counts as an instance of the concept, and what superficially similar phenomenon does not belong.
+Strip away its habitual carrier and check where the underlying relation still holds; stay within the native discipline when cross-domain migration adds no predictive leverage.
+Probe independently whether changing scale, observer, carrier, or task reverses the concept's function (e.g., defining "negative space" operationally as task-relevant unoccupied structure and comparing position vs. total area before inventing new module names).
 
-### 多关键词碰撞
+### Multi-Keyword Collision
 
-对每个关键词分别填四项，不先给组合命名：
+Fill four fields independently for each keyword before naming any combination:
 
-| 项目 | 要求 |
+| Field | Requirement |
 | --- | --- |
-| 关系描述 | 哪些对象通过何种调节、约束、流动或信息关系连接 |
-| 介入方式 | 什么操作能改变关系，什么量会随之变化 |
-| 成立条件 | 哪些条件属于定义，哪些只是应用习惯 |
-| 不对应处 | 哪些属性不能被带到另一个领域 |
+| Relational Structure | Which entities interact via what regulation, constraint, flow, or information coupling |
+| Intervention Lever | What concrete operation perturbs the relation and what measurable quantity responds |
+| Validity Conditions | Which conditions belong to the core definition vs. habitual application settings |
+| Non-Transferable Elements | Which properties, timescales, or causal mechanisms cannot carry over to the other side |
 
-然后辨认连接类型：共同关系、目标冲突、互补证据，或没有可用连接。
-只有共同关系还不够，需说明组合后新增了哪个可区分预测。
-“让术语一给术语二提供工具”只是候选应用，要继续找到需要研究的关系。
-没有可靠连接时提出一个桥接问题，或明确拆开两题，不能强求两词相加必出创新。
-Stage 1D 自主判断跨界增量，需要远缘映射时启用 P5 并由主入口直接加载图谱；多关键词并不自动等于 P5。
-生物术语与计算机制不能逐字对应：细胞选择、免疫耐受与参数更新的对象、时间尺度和因果过程不同。
+Identify the genuine connection type: shared relational structure, conflicting objectives, complementary evidence, or no defensible link.
+A shared relation alone is insufficient; specify what new discriminating prediction emerges from combining both sides.
+"Use term A as a tool for term B" is merely a routine application—keep searching for a researchable relational question.
+When no sound link exists, propose an explicit bridging subproblem or separate the two inquiries instead of forcing an artificial synthesis.
+Stage 1D determines cross-domain value autonomously; activate P5 and load the atlas only when distant structural mapping is warranted. Multi-keyword input does not imply P5.
+Biological terms and computational mechanisms never map word-for-word: cellular selection, immune tolerance, and parameter updates differ in entities, timescales, and causal dynamics.
 
-## Paper｜论文、摘要与方法材料
+## Paper | Manuscripts, Abstracts, and Method Materials
 
-第一步做资料清单：全文、摘要、用户摘录、可访问链接、不可访问部分分别标识。
-若链接可读取，先阅读核心定义、方法与局限；若只提供摘要，承认信息边界。
-按“研究主张 → 证据类型 → 必要前提 → 可能的限定条件”重述内容。
-尝试提出 2–3 条使主张成立的前提，但必须分开以下状态：
+Begin with a strict material inventory distinguishing full text, abstract, user excerpts, accessible links, and inaccessible sections.
+When a link is readable, inspect core definitions, methodology, and limitations first; when only an abstract is supplied, explicitly respect the information boundary.
+Restate the paper as `claim -> evidence form -> necessary premises -> scope limitations`.
+Identify 2–3 load-bearing premises while separating three provenance states:
 
-- **显式**：材料直接说出的条件，附所在句、节或页。
-- **推断**：由已见机制推导的候选前提，解释推断缘由。
-- **未知**：需要正文、补充材料或作者说明才能确定。
+- **Explicit**: Conditions stated directly in the supplied text, citing sentence, section, or page.
+- **Inferred**: Candidate premises deduced from visible mechanisms, stating the exact reasoning.
+- **Unknown**: Details requiring full text, supplementary material, or author clarification.
 
-摘要没报告随机化、样本规模、测量误差或参数选择，就不能代作者补上。
-也不能把摘要没写的控制实验直接判为作者没有做。
-硬核与外围假设的区分是本轮分析，不是作者承认的哲学立场。
-若有多篇材料，比较各自如何定义同一对象、用什么证据支持它，以及条件交集与冲突。
-交付入口摘要：可见主张、阅读范围、前提状态、未读材料、适合挑战的具体关系。
+Never supply missing randomization, sample sizes, measurement error, or parameter choices on an author's behalf, and never declare omitted abstract details to be missing experiments.
+Hard-core vs. protective-belt layering is an analytical lens of the current run, not a philosophical stance attributed to the authors.
+With multiple papers, compare how each defines the same construct, what evidence supports it, and where conditions intersect or conflict.
+Output an intake summary: visible claims, reading depth, premise statuses, unread parts, and specific relations worth challenging.
 
-## 已有想法与混合材料的静默融合协议
+## Silent Fusion of Existing Ideas & Mixed Materials
 
-用户已有方法时，先识别实际操作，再作为待超越基准；不要求任何重构开关。
-原来的实践价值可以保留，新增研究贡献要由新命题及证据承担。
-有论文证据同时有关键词时，以 Paper 管理证据，Keywords 负责提出连接，不丢失任何一边。
-用户指定一个领域与一个关键词时，Domain 定义边界，单关键词协议检查概念。
-时间、设备或研究背景缺失时登记未知，用最少的 `[Assumed]` 与条件分支继续；不发问、不停顿。
-极短或含混输入自主选定合理解释并在最终摘要公开；完全缺材料时给条件性蓝图，不伪称有数据支持。
-读取失败时使用已有内容并标阅读边界，记录最小证据需求而非要求用户先补材料。
-已有对话的约束直接继承，缺失访问权或许可不能被假设成已取得。
-术语多义时列出本轮采用的含义；涉及临床、制度或规范判断时保留相应证据标准。
+When the user supplies an existing method or rough idea, restate its concrete operations and place it into Column A as a baseline to surpass; retain practical utility while requiring a new proposition and evidence for originality.
+When papers and keywords arrive together, let Paper govern evidentiary bounds while Keywords propose relational connections.
+When a domain and a keyword arrive together, let Domain set scope while the single-keyword lens interrogates the concept.
+Record missing timeline, hardware, or domain background as unknown and proceed with minimal `[Assumed]` markers and conditional branches—never pausing to ask questions.
+For ultra-brief or ambiguous inputs, declare a sensible provisional focus in the final overview; when primary materials are absent, deliver conditional blueprints without pretending empirical support exists.
+When a file or link cannot be read, proceed from visible text, log the reading boundary, and note the minimal missing evidence rather than halting.
+Inherit constraints from prior turns directly; never assume ungranted data access, ethics approval, or equipment.
+Disambiguate polysemous terms explicitly and preserve clinical, institutional, or normative evidence standards where relevant.
 
-## 入口完成条件
+## Intake Completion Criterion
 
-读者应能回答：究竟研究什么、材料实际支持什么、哪些连接只是猜想，以及本轮聚焦范围是什么。
-这一摘要是后续解剖的输入，不是研究结论，也不提供新颖性背书。
+The reader should immediately see what is being investigated, what supplied materials actually support, which connections remain hypothetical, and what scope this run adopts. This summary feeds Stage 1 anatomy and never certifies novelty.
 
-## Step 0B｜Frontier Literature Scouting
+## Step 0B | Frontier Literature Scouting
 
-完成静默聚焦后，在发散前自主摸底，用户不需要额外开启检索模式。
-把对象、核心机制和真实条件拆成2–3组检索式：一个准确主题、一个机制同义表达、一个竞争解释或边界。
-中文主题保留本地术语，并给适合国际数据库的英文表达；脚本不自动翻译，Agent 负责语义转换。
-多关键词先分别确认概念含义，再搜关系连接，不能只搜索拼接题名。
-Paper 输入沿已知主题检索更新工作、竞争机制及相同问题的不同定义；种子论文可较旧但需单列年份。
+Immediately after silent scoping—and before Stage 2 exploration—execute front-loaded scouting with no user switch required.
+Decompose the object, core mechanism, and realistic conditions into 2–3 targeted query groups: one precise topic query, one mechanistic synonym query, and one competing-explanation or boundary query.
+For non-English inputs, preserve native terminology while crafting precise English database queries; the script does not translate, so the agent handles semantic translation.
+For multi-keyword inputs, clarify each side before querying their relational bridge rather than searching only a concatenated title.
+For paper inputs, search newer follow-ups, competing mechanisms, and alternative definitions of the same problem; a seed paper may be older if its year is clearly noted.
 
-### 脚本调用和数据解释
+### Script Execution & Data Interpretation
 
-仓库内可运行 `python skills/deep-ideator/scripts/fetch_literature.py --query "robot manipulation memory" --query "tactile memory control" --limit 12`。
-安装版用自身目录内 `scripts/fetch_literature.py` 的真实路径；检索结果不写入 skill 目录，以免污染发布文件。
-`--query` 可重复或传入多个带引号的组，默认 `--years 2`、`--limit 10`，默认联合OpenAlex与arXiv；`--source openalex`、`--source arxiv`、`--source pubmed`可单选。
-普通词组可直接使用；英文 AND/OR 表达式由服务解释。数据库专属语法只对对应来源使用，不承诺各来源语法完全一致。
-年份按当前机器日期计算：近两年指上一年1月1日至今天，不纳入未来日期；JSON的window公开实际范围。
-免API Key仅适用于服务允许的小规模请求，不代表无限额度；遇限流不索取账户或注册Key，转用可用宿主工具或诚实降级。
-脚本每次有请求超时、至多一次短重试、来源间限速与响应大小限制；PubMed先查标识再取摘要。
-OpenAlex倒排摘要被还原为词序文本，缺摘要保留空串和metadata_only，不用模型猜补。
-title/authors/year/source/abstract/url/data_source分别表示题名、作者、年份、刊物或预印本来源、实际摘要、原始链接和检索数据库；doi、日期、matched_queries与data_sources帮助去重追踪。
-返回ok表示请求成功且有结果；empty表示成功但无命中；partial表示部分请求失败；offline表示全部请求失败且papers为空。
-partial即使返回少量真实论文也可继续，附缺失来源；empty不写成断网，不悄悄放宽年份。
-失败原因包括限流、服务拒绝、超时或响应格式，不将offline字面等同物理断网。
+From the repository root run `python skills/deep-ideator/scripts/fetch_literature.py --query "robot manipulation memory" --query "tactile memory control" --limit 12`.
+In an installed skill directory, invoke that directory's actual `scripts/fetch_literature.py` path; never write temporary search files into the skill directory.
+`--query` accepts repeated or multiple quoted strings; defaults are `--years 2`, `--limit 10`, and `--source auto` (merging OpenAlex and arXiv), with single-source options `--source openalex`, `--source arxiv`, and `--source pubmed`.
+Plain phrases work directly; boolean AND/OR expressions are interpreted by the upstream service, and database-specific syntax should be used only with the matching source.
+The year window uses the local clock: `--years 2` spans January 1 of the previous year through today, excluding future dates; the JSON `window` field reports exact bounds.
+Keyless access suits small-scale queries allowed by upstream services; on rate limits, never demand user API keys—switch to available host search tools or degrade cleanly.
+The script enforces per-request timeouts, at most one short retry, inter-source throttling, and response-size caps; PubMed queries IDs first and fetches abstracts next.
+OpenAlex inverted-index abstracts are reconstructed in token order; missing abstracts stay empty with `metadata_only` and are never guessed.
+Fields `title`, `authors`, `year`, `source`, `abstract`, `url`, and `data_source` report verified bibliographic details; `doi`, dates, `matched_queries`, and `data_sources` support deduplication.
+Status `ok` means results returned; `empty` means requests succeeded with zero hits; `partial` means some sources failed while usable records remain; `offline` means all sources failed with `papers: []`.
+Continue cleanly on `partial` while noting missing sources; never mislabel `empty` as network failure or silently widen the year window.
+Failure reasons include rate limits, rejections, timeouts, or parse errors—do not equate `offline` literally with physical disconnection.
 
-### 选择6–12篇有代表性的近期工作
+### Selecting 6–12 Representative Recent Works
 
-目标窗口近1–2年；按相关性、日期和路线多样性筛选，不按引用数代替代表性。
-脚本按题名/DOI合并重复并保留来源，但相近题名的不同工作、同一工作的改名版本需人工核对。
-返回结果是候选集合，不是自动形成的系统综述；摘要缺失或主题偏离时用宿主工具补充。
-同一预印本与正式版不重复算成两项独立证据，至少给主要竞争路线留位置。
-若使用多轮结果，继续跨轮去重，并记录实际检索式、日期范围、来源成功与失败情况。
-没有足够相关工作时可给少于6篇，说明覆盖缺口；不能为凑数量混入无关论文。
-详细阅读优先针对关键路线的定义、方法和局限；不把作者摘要中的宣传解释为已被社区确认的事实。
+Target the past 1–2 years; select by relevance, recency, and methodological diversity rather than citation count alone.
+The script deduplicates by title and DOI, yet near-identical titles or renamed versions still require inspection.
+Returned entries are a candidate pool, not an exhaustive systematic review; supplement missing abstracts or off-topic hits with host search tools when available.
+Never count a preprint and its published version as two independent items; reserve slots for distinct competing approaches.
+Across multiple query passes, deduplicate globally and record actual queries, date window, and source successes/failures.
+When genuinely relevant works number fewer than 6, report the real count and coverage gap rather than padding with off-topic papers.
+Focus close reading on definitions, mechanisms, and limitations; never treat promotional abstract claims as community-verified facts.
 
-### 阅读深度与证据账本
+### Reading Depth & Evidence Ledger
 
-每篇给 R 编号，记录可核验题名、作者、年份、来源、链接，及实际读到的标题/摘要/原文段落。
-标题只支持主题定位，摘要支持作者明确概括的主张；正文前提或实验细节必须读到相应段落才可报告。
-摘要没写限制不等于作者没处理；来源未提供字段不补造。新旧版本混合时明确采用哪个版本的证据。
-软件返回摘要不代表Agent已经理解或阅读了完整论文，聚合后仍逐项判断可支撑内容。
+Assign each selected paper an `R` ID recording verified title, authors, year, venue, URL, and actual reading depth (title / abstract / text excerpt).
+Titles support only topical placement; abstracts support explicit author summaries; body premises and experimental details require reading the relevant passage.
+An abstract omitting a limitation does not mean the authors ignored it; never fabricate missing fields, and state which version is cited when preprints and journal editions differ.
+Receiving an abstract from a script never equates to full-paper comprehension—evaluate what each record actually supports.
 
-### 反碎屑修补：三类跨论文结构局限
+### Anti-Trivial-Limitation Filter: Three Cross-Paper Structural Gap Classes
 
-1. **共性隐含前提**：比较至少两项独立工作的操作定义与方法条件，判断它们共享了什么；区分原文明示与本轮推断，附反例及适用范围，直接送入 L2/L3。
-2. **集体卡死的主干能力天花板**：在可比任务、信息与预算下找多条路线共同不能支持的能力或扩展瓶颈，送入 Main-Path Ceiling、FA1–FA2 与 O1–O4；若无共同评测，只能称待检验的共同上限。
-3. **文献间的张力、矛盾或反常**：先排除任务、尺度、指标、数据或前提不同，再提出竞争解释与可区分现象，送入 L5；不能把不同实验设置下的结果差异强叫矛盾。
+1. **Shared Unquestioned Premises**: Compare operational definitions and method assumptions across at least two independent works; separate explicit statements from inferences, supply a counterexample and scope, and route directly into L2/L3.
+2. **Collective Main-Path Capability Ceilings**: Under comparable tasks, observability, and budgets, identify capabilities or scaling bottlenecks that multiple recent routes collectively fail to support; route into Main-Path Ceiling, FA1–FA2, and O1–O4 (label as working hypotheses if no shared benchmark exists).
+3. **Inter-Study Tensions, Contradictions, or Anomalies**: Rule out differences in tasks, scales, metrics, datasets, or premises first, then articulate competing explanations and a discriminating observable; route into L5 without mislabeling incomparable setups as contradictions.
 
-“数据集小”“速度慢”“未来可增加模态”等礼貌性局限不直接成为研究题；追问它背后的定义、可辨识性或主干能力是否受限。
-同一论文的三句限制不等于跨论文共性。每类至少记录支持/不足状态，缺证类别标未证实，不编集体共识。
-综合得到2–4条 U，格式为“类别 → 高阶问题 → 支持R及证据深度 → 竞争解释/缺口 → L/O/FA去向”。
-把近期代表路线记入 Stage 1 栏 A 的先例基准，但不要将前沿工作本身贬为平庸；禁用的是把该路线直接改名申报为新增贡献。
-后续每个 I 说明回应哪条 U、超出哪个 R 的什么条件；最终为 U 补上 Idea 编号，形成文献→问题→原理→新命题的闭环。
-Stage 4 只对最终机制补精准查重与一次反击，不重新泛搜一遍主题；已有读取内容可直接复用。
+Polite boilerplate limitations ("small dataset", "slow runtime", "future multimodal extension") never become research questions directly; ask what shared definition, identifiability limit, or main-path ceiling lies beneath.
+Three sentences in one paper do not make a cross-paper pattern; record support/insufficiency per gap class and mark unsupported classes as unconfirmed instead of inventing consensus.
+Synthesize 2–4 cross-paper questions `U` using: `gap class -> structural question -> supporting R & reading depth -> competing explanation / gap -> L/O/FA destination`.
+Enter representative recent routes into Column A as precedent baselines without disparaging recent work—what is blocked is rebranding those routes as new contributions.
+Every subsequent prototype `I` notes which `U` it addresses and which condition of `R` it transcends; map final Idea IDs back to `U` to close the `literature -> gap -> principle -> blueprint` loop.
+Stage 4 reuses already-read materials for targeted mechanism-level checks and one Collision-to-Pivot round without repeating broad topic sweeps.
 
-### 无网络时继续交付
+### Continuing Offline Without Friction
 
-用户禁止联网则不发请求。脚本失败先尝试可用宿主检索；两者均不可用时用 `[未联网前置摸底]` 加检索词继续现有五阶段。
-保留用户已给材料，区分“材料分析”与“最新文献摸底”；未知共性与上限不得伪装成文献结论。
-最终顶部列实际取得的5–8篇代表文献和2–4条 U 及其 Idea 去向；不足列实际数量，离线用状态和检索词替代空表。
+If the user forbids network access, issue no requests. If the script fails, try available host search tools; if both are unavailable, mark `[Offline — No Front-Loaded Scouting]`, provide 2–3 recommended queries, and run Stages 1–4 uninterrupted.
+Preserve user-supplied materials while distinguishing material analysis from fresh field scouting; never present inferred gaps as retrieved literature findings.
+In the opening overview, list 5–8 retrieved representative works and 2–4 `U` items mapped to Ideas (or actual counts if fewer); offline runs replace the table cleanly with status, queries, and boundaries.

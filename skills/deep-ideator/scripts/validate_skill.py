@@ -227,7 +227,7 @@ def validate(root):
         reports.append(("WARN", "LENGTH_TARGET", "SKILL exceeds the 400-line target"))
 
     problems = []
-    if re.findall(r"^### Stage ([0-4])｜", main, re.M) != list("01234"):
+    if re.findall(r"^### Stage ([0-4]) \|", main, re.M) != list("01234"):
         problems.append("Stage 0-4 headings missing or out of order")
     for title in SECTIONS:
         if f"## {title}" not in main.splitlines():
@@ -295,52 +295,54 @@ def validate(root):
 
     problems = []
     def stage_body(number):
-        fragment = main.partition(f"### Stage {number}｜")[2]
+        fragment = main.partition(f"### Stage {number} |")[2]
         return fragment.split("\n### Stage ", 1)[0].split("\n## ", 1)[0]
-    route = stage_body(1).partition("**1D｜自主跨学科判断与路由**")[2]
-    scouting = stage_body(0).partition("**Step 0B｜")[2]
-    for phrase in ("Frontier Literature Scouting", "scripts/fetch_literature.py", "共性隐含前提",
-                   "主干能力天花板", "文献间的张力", "反碎屑", "[未联网前置摸底]"):
+    route = stage_body(1).partition("**1D | Autonomous Cross-Domain Judgment & Routing**")[2]
+    scouting = stage_body(0).partition("**Step 0B |")[2]
+    for phrase in ("Frontier Literature Scouting", "scripts/fetch_literature.py", "shared unquestioned premises",
+                   "collective main-path capability ceilings", "inter-study tensions", "Anti-trivial-limitation",
+                   "[Offline — No Front-Loaded Scouting]"):
         if phrase not in scouting:
             problems.append(f"missing Stage 0B requirement: {phrase}")
-    for label in ("高价值跨界", "局部可跨界", "更适合单学科深潜"):
+    for label in ("High-Value Cross-Domain", "Local Cross-Domain Opportunity", "Disciplinary Deepening"):
         if label not in route:
             problems.append(f"missing Stage 1D routing decision: {label}")
     if "(references/cross-domain-atlas.md)" not in route:
         problems.append("Stage 1D must directly route suitable cases to the atlas")
-    if not re.search(r"7[–-]10\s*个", stage_body(2)):
+    if not re.search(r"7[–-]10\s+distinct", stage_body(2)):
         problems.append("Stage 2 must specify 7-10 prototypes")
     third = stage_body(3)
-    for expression in (r"精选\s*5\s*个", r"至少覆盖\s*3\s*种", r"纯理论.*?至少\s*2\s*种"):
-        if not re.search(expression, third):
+    for expression in (r"select\s+\*\*5\s+directions\*\*", r"at least 3 primary styles", r"strictly theoretical.*?at least 2 styles"):
+        if not re.search(expression, third, re.I):
             problems.append("Stage 3 needs five directions and explicit general/theory style coverage")
     fourth = stage_body(4)
-    if "补位" not in fourth or "不足五项" not in fourth:
+    if "Checked Replacements" not in fourth or "fewer than five" not in fourth:
         problems.append("Stage 4 must support checked replacements and honest shortfalls")
     contract = main.partition("## Output Contract")[2].partition("\n## ")[0]
-    if "[Assumed]" not in main or "不进行中途问答" not in contract:
+    if "[Assumed]" not in main or "mid-run questioning" not in contract:
         problems.append("universal input contract must state assumptions and no intermediate questions")
     template = text_files.get((SKILL_DIR / "resources/idea-blueprint-template.md").as_posix(), "")
-    for phrase in ("Idea 1", "Idea 5", "全景解剖摘要", "编号/标题", "主风格与通路",
-                   "是否跨域及源学科", "核心突破赌注", "首周验证成本", "建议优先顺序",
-                   "进攻/防御定位", "North-Star Ambition", "7-Day Heartbeat Probe",
-                   "最新前沿文献摸底与核心未解局限", "跨论文问题U", "[未联网前置摸底]"):
+    for phrase in ("Idea 1", "Idea 5", "Shared Overview", "ID / Title", "Primary Style & Pathway",
+                   "Cross-Domain & Source", "Core Research Bet", "First-Week Cost", "Suggested Priority",
+                   "Stance", "North-Star Ambition", "7-Day Heartbeat Probe",
+                   "Frontier Literature Scouting & Structural Gaps", "Cross-Paper Structural Questions",
+                   "[Offline — No Front-Loaded Scouting]"):
         if phrase not in template:
             problems.append(f"missing compact output field: {phrase}")
     philosophy = main.partition("## Core Philosophy")[2].partition("\n## ")[0]
-    if "发散极度进攻，证伪极度诚实" not in philosophy or "主干能力天花板" not in philosophy:
+    if "Aggressive ambition in exploration, strict honesty in falsification" not in philosophy or "main-path capability ceilings" not in philosophy:
         problems.append("core philosophy must pair capability ambition with honest falsification")
-    if "纯防御性补丁" not in guardrails or "状态位" not in guardrails:
+    if "purely defensive hygiene patches" not in guardrails or "status flags" not in guardrails:
         problems.append("guardrails must reject purely defensive patches as core contributions")
-    for phrase in ("Edge-Case Hygiene", "Main-Path Ceiling", "最核心的操作原语或表示"):
+    for phrase in ("Edge-Case Hygiene", "Main-Path Ceiling", "core operational primitive or representation"):
         if phrase not in stage_body(1):
             problems.append(f"missing main-path ceiling question: {phrase}")
     if re.findall(r"^- \*\*O([1-4])\s", stage_body(2), re.M) != list("1234"):
         problems.append("Stage 2 must define O1-O4 offensive engines")
-    for pattern in (r"至少\s*3\s*项.*?进攻型", r"防御型至多\s*1\s*项", r"根因机制", r"二选一"):
-        if not re.search(pattern, third):
+    for pattern in (r"at least 3 must be offensive", r"at most 1 may be defensive", r"root mechanism", r"strict binary stance"):
+        if not re.search(pattern, third, re.I):
             problems.append("Stage 3 must enforce offensive/defensive counts and mechanism-only defense")
-    for phrase in ("North-Star Ambition", "7-Day Heartbeat Probe", "禁止为七天", "进攻配比"):
+    for phrase in ("North-Star Ambition", "7-Day Heartbeat Probe", "never shrink the research problem", "offensive ratio"):
         if phrase not in fourth:
             problems.append(f"missing ambition/probe separation: {phrase}")
     add("UNIVERSAL_DELIVERY", problems, "five blueprints, offensive portfolio, O1-O4 and ambition/heartbeat contract present")
@@ -383,17 +385,18 @@ def validate(root):
         return text_files.get((SKILL_DIR / "references" / name).as_posix(), "")
     adapters = get("input-adapters.md")
     for name in ("Domain", "Keywords", "Paper"):
-        if not re.search(rf"^## {name}｜", adapters, re.M):
+        if not re.search(rf"^## {name} \|", adapters, re.M):
             problems.append(f"missing adapter: {name}")
-    for phrase in ("Step 0B", "共性隐含前提", "集体卡死的主干能力天花板", "文献间的张力、矛盾或反常", "反碎屑修补"):
+    for phrase in ("Step 0B", "Shared Unquestioned Premises", "Collective Main-Path Capability Ceilings",
+                   "Inter-Study Tensions, Contradictions, or Anomalies", "Anti-Trivial-Limitation Filter"):
         if phrase not in adapters:
             problems.append(f"missing cross-paper extraction rule: {phrase}")
     for name, pattern, expected in (
-        ("first-principles-depth.md", r"^## L([1-5])｜", list("12345")),
-        ("cognitive-pathways.md", r"^## P([1-5])｜", list("12345")),
-        ("cognitive-pathways.md", r"^### O([1-4])｜", list("1234")),
-        ("stress-test-and-grounding.md", r"^## S([1-6])｜", list("123456")),
-        ("stress-test-and-grounding.md", r"^### Axis ([1-4])｜", list("1234")),
+        ("first-principles-depth.md", r"^## L([1-5]) \|", list("12345")),
+        ("cognitive-pathways.md", r"^## P([1-5]) \|", list("12345")),
+        ("cognitive-pathways.md", r"^### O([1-4]) \|", list("1234")),
+        ("stress-test-and-grounding.md", r"^## S([1-6]) \|", list("123456")),
+        ("stress-test-and-grounding.md", r"^### Axis ([1-4]) \|", list("1234")),
     ):
         if re.findall(pattern, get(name), re.M) != expected:
             problems.append(f"incomplete ordered definitions: {name}")
@@ -401,9 +404,9 @@ def validate(root):
 
     problems = []
     atlas = get("cross-domain-atlas.md")
-    if re.findall(r"^## (\d{2})｜", atlas, re.M) != [f"{i:02d}" for i in range(1, 13)]:
+    if re.findall(r"^## (\d{2}) \|", atlas, re.M) != [f"{i:02d}" for i in range(1, 13)]:
         problems.append("expected categories 01-12")
-    chunks = re.split(r"^## \d{2}｜[^\n]*\n", atlas, flags=re.M)[1:]
+    chunks = re.split(r"^## \d{2} \|[^\n]*\n", atlas, flags=re.M)[1:]
     for number, chunk in enumerate(chunks, 1):
         section = re.split(r"^## ", chunk, maxsplit=1, flags=re.M)[0]
         if not 6 <= len(re.findall(r"^- \*\*", section, re.M)) <= 8:

@@ -1,115 +1,106 @@
-# 任意输入直接完成的工作样例
+# Calibration Showcases for Universal Single-Turn Execution
 
-所有案例均为教学构造，未做新颖性检索或真实研究。示意摘要不是发表论文，不存在可引用作者。
-下面展示什么样的区别值得检验，不承诺所选机制原创或有效。
-用户仅给主题、词组或摘要即可；解析、聚焦与跨界判断由助手完成，缺失条件轻标 `[Assumed]`。
-各例候选仅校准入口、证据与机制表达，不代表已通过进攻性配比的最终五项；真实交付须重新过 O1–O4 与 Stage 3 门控，不能整组照抄或给防御候选强贴进攻标签。
+All showcases below are pedagogical constructions without live prior-art searches or real experiments; synthetic abstracts are illustrative only and have no citable authors.
+They calibrate input handling, evidence discipline, and mechanistic specificity—never certifying originality or validity.
+Users supply only a topic, phrase, or abstract; parsing, scoping, and cross-domain routing happen silently with minimal `[Assumed]` bounds.
+Candidate tables below calibrate entry lenses and mechanistic phrasing rather than serving as pre-approved offensive portfolios; live runs must still pass O1–O4 and Stage 3 offensive ratio checks without copying cases or mislabeling defense as offense.
 
-## 示例一｜Domain：算法治理与公共信任
+## Showcase 1 | Domain: Algorithmic Governance & Public Trust
 
-**输入**：算法治理与公共信任。
-**浅层回应**：加解释、提高精度、增加满意度调查。这些可能有用，但并未说明信任由什么关系产生。
-**入口处理**：公开暂定切口为“申诉可改变决定时，解释如何影响信任”；不是直接改成模型预测任务。
-**自主路由：局部可跨界。** 借法学的可争议性与决策研究的表达成本解释两个子问题；价值判断不能被行为效用完全替代，其余方向深入制度本身。
-栏 A 放解释文本更长、平均分更高、增加交互页面；栏 B 放已知的信息不对称和程序正义解释。
-FA 候选是实际申诉通道的可操作性及决定随时间更新，需由制度材料验证，不能假定存在。
+**Input**: Algorithmic governance and public trust.
+**Shallow Response**: Add explanations, raise model accuracy, run user satisfaction surveys. Useful operationally, yet silent on what relational mechanism generates trust.
+**Silent Scoping**: Explicitly commit to the provisional cut *"when appeals can alter decisions, how do explanations shape trust?"* rather than quietly collapsing governance into a prediction benchmark.
+**Autonomous Routing: Local Cross-Domain Opportunity.** Draw on legal contestability and decision-theoretic expression costs for two subproblems; normative value judgments cannot be reduced to behavioral utility, while remaining directions stay native to institutional analysis.
+Column A: longer explanation texts, slightly better average scores, extra UI dialogs. Column B: standard information asymmetry and procedural justice theories.
+Candidate FA: real operational accessibility of appeal channels and time-evolving decision policies, requiring institutional verification before being treated as established fact.
 
-删除 FA 后只剩“解释可能影响评价”的一般命题，故新增主张应研究解释与可纠错权的关系。
-L3 将信任区分为对正确率的预期与在出错后仍可有效申诉的预期。
-思想实验让两套程序给出相同决定和解释，但只有一套允许证据改变决定。
-P2 可产生实证型方向：可纠错能力是否改变错误后的信任恢复。
-P4 可产生重构型方向：把解释从单向文本改为可争议证据的组织方式。
-补充机制与边界方向以形成五项，不将同一信任测量换个标题重复交付。
-Sig：若信任取决于可纠错性，则解释增加在无法申诉时不一定提高信任；竞争模型只预测信息增加的作用。
-一周先核验规则文本与受理过程，再用合法已有材料或明确的情景研究设计区分两种解释。
-若材料不能区分申诉权与资源差异，判 Inconclusive；不能直接认定某种制度有效。
+Deleting FA leaves only the generic claim that "explanations may affect evaluations," so the new claim focuses on the coupling between explanations and effective error-correction rights.
+L3 separates trust as expected accuracy from trust as expected post-error recourse.
+Mental simulation: two procedures issue identical decisions and explanations, yet only one permits counterevidence to overturn the outcome.
+P2 yields an Empirical direction: whether recourse capability alters post-error trust recovery.
+P4 yields a Reconstructive direction: redesigning explanations from one-way prose into structured contestable evidence.
+Add mechanistic and boundary directions to reach five distinct bets without duplicating the same trust metric under new names.
+`Sig`: If trust depends on contestability, richer explanations without actionable appeals need not raise trust, whereas a pure information-disclosure competitor predicts monotonic gains.
+Week one audits formal rules and filing procedures, then uses legitimate public records or a tightly specified vignette design to separate the two explanations; if recourse rights cannot be separated from resource inequality, record `Inconclusive`.
 
-| 候选 | 主风格 | 独立赌注与区分操作 |
+| Candidate | Primary Style | Distinct Bet & Discriminating Manipulation |
 | --- | --- | --- |
-| 可纠错信任 | 重构型 | 固定解释内容改变可纠错性，检验新的信任判断程序 |
-| 举证负担转移 | 实证型 | 比较同类事项的负担变化，区分低申诉与低可申诉性 |
-| 纠错反馈延迟 | 机制型 | 固定纠错数量改变时序，检验期待更新的动态响应 |
-| 行为数据的识别边界 | 理论型 | 找成本未知时相同申诉数据对应相反信任解释的条件 |
-| 理由可争议性 | 重构型 | 比较单向说明与可提交反证的规则，检查证据地位而非文本长度 |
+| Recourse-Indexed Trust | Reconstructive | Hold explanation fixed while varying appeal efficacy to test the revised trust definition |
+| Burden-of-Proof Shift | Empirical | Compare equivalent cases under reversed evidentiary burdens to separate low filing from low contestability |
+| Recourse Feedback Latency | Mechanistic | Hold total corrections fixed while varying delay to test dynamic expectation updating |
+| Behavioral Identifiability Bound | Theoretical | Characterize when unknown filing costs map identical appeal logs onto opposing trust interpretations |
+| Contestable Reason Structuring | Reconstructive | Compare unilateral prose against counterevidence-addressable rules, measuring evidentiary standing rather than length |
 
-这些仅为待查新概念，主张、机制与预测不同才允许同时保留。
+## Showcase 2 | Keywords: Active Immune Tolerance & Continual Learning
 
-## 示例二｜Keywords：主动耐受与持续学习
+**Input**: Active immune tolerance and continual learning in foundation models.
+**Shallow Response**: Name an "immune memory module" that deletes old samples or reweights gradient updates.
+**Silent Scoping**: Analyze both relational structures independently before proposing any bridge.
 
-**输入**：免疫系统的主动耐受与大模型持续学习。
-**浅层回应**：命名一个免疫记忆模块，把旧样本删掉或给参数更新加权。
-**入口处理**：分别定义两边的关系后再决定如何连接。
+Source side: reduced reactivity to familiar stimuli can reflect active context-regulated suppression; distinguish capability loss from suppressed expression.
+Target side: behavioral change across sequential updates may reflect overwritten capability or altered conditional output; a single accuracy number cannot separate the two.
+Shared relation: *retained capability and expressed response can decouple*. Key fracture: biological regulatory entities, clonal selection, and neural parameter updates operate on different substrates and timescales.
+This is a structural analogy, never proof that biological mechanisms port directly.
+**Autonomous Routing: High-Value Cross-Domain.** Anchor on contextual suppression in life sciences and selective observation in decision theory, mapping to reversible expression and feedback acquisition; cellular selection is not gradient descent, and queries are not biological danger signals.
 
-源侧：对熟悉刺激降低反应可以是一种受情境调节的抑制过程；需要区分能力是否消失与表达是否被抑制。
-目标侧：连续更新中的行为变化可能来自能力被覆盖，也可能来自条件化输出改变；两者不能仅凭一次正确率区分。
-共同关系是“保留能力与表达响应可以分离”；主要断裂是生物调节对象、选择过程和学习模型的参数机制并不相同。
-这只是结构类比，不是证明生物机制能够直接迁移。
-**自主路由：高价值跨界。** 锚定生命科学的情境抑制与决策科学的选择性观测，分别映射到可逆响应与反馈获取；细胞选择不等同参数更新，查询也不等同生物危险信号。
+Column A: replay reweighting, dropping old data, renaming gates with biological terms.
+Column B: conditional computation, stability-plasticity frameworks, existing representation-retention schemes (baselines, not new discoveries).
+Candidate FA: models carry wide pretraining priors while novel contexts provide ambiguous feedback—verify both on the chosen task.
+If deleting FA reduces the mechanism to generic gating, withdraw novelty packaging.
 
-栏 A：给重放加权、删除历史样本、把门控改成生物名字。
-栏 B：条件计算、稳定性与可塑性、已有的表示保留机制；这些可用作基准，不直接算新增发现。
-FA 候选：基座具有广泛先验，同时新情境的反馈含歧义；两者要在所选任务中核验。
-删除 FA 后若只剩一般门控，就不能保留原创包装。
+Four-step P5 mapping:
 
-启用 P5 时的四步映射：
-
-| 源关系 | 目标操作 | 候选新增预言 | 断裂检验 |
+| Source Relation | Target Operation | Candidate Emergent Prediction | Fracture Test |
 | --- | --- | --- | --- |
-| 情境决定响应是否被抑制 | 分开评估能力可提取性与当前响应倾向 | 无重新训练的情境恢复能否恢复旧能力，且区别于信息泄露 | 人为情境提示可能直接给出答案，必须匹配提示信息 |
+| Context regulates whether response is suppressed | Separate retrievable capability from default output propensity | Context restoration without retraining recovers old capability beyond information leakage | Artificial context cues can leak answers; match cue information strictly |
 
-一个值得检验的方向是“表达抑制与能力丢失的可辨识协议”，而不先承诺新架构。
-Sig：在无额外目标信息的条件下，若只改变已定义的情境线索便恢复能力，则单纯不可逆覆盖解释不足。
-但标准条件化模型也可能预测恢复，因此必须列强门控对照；不能把恢复现象本身称为首创。
-S1 留待原文核查，S3 检查关系映射，S4/S5 检查提示泄露与替代解释。
-七天可先冻结操作定义，构造匹配输入，再比较抑制、恢复和去情境三组条件；只完成协议不等于验证生物类比。
-Go 需要稳定可区分的响应与排除信息泄露；No-Go 是所称分离仅由额外提示造成；材料不足则 Inconclusive。
+A concrete testable direction is an *identifiability protocol separating expression suppression from capability erasure* prior to promising a new architecture.
+`Sig`: Without leaking target information, if altering only a defined contextual cue restores capability, pure irreversible overwriting is insufficient; standard conditional models may also predict recovery, so include a strong gating baseline and never call recovery itself novel.
+S1 awaits primary prior-art checks; S3 verifies relational mapping; S4/S5 audit cue leakage and rival explanations.
+Week one freezes operational definitions, constructs matched inputs, and compares suppression, restoration, and de-contextualized conditions—completing the protocol never proves biological equivalence.
+`Go` requires stable, leak-free response separation; `No-Go` occurs if extra cues explain the gap; insufficient material yields `Inconclusive`.
 
-| 候选 | 主风格 | 独立赌注与 Sig 入口 |
+| Candidate | Primary Style | Distinct Bet & `Sig` Entry |
 | --- | --- | --- |
-| 能力与表达分离 | 重构型 | 固定参数恢复情境，区分抑制与能力损坏 |
-| 抑制诱发的纠错盲区 | 机制型 | 固定总查询量改变查询位置，检验反馈选择造成的闭环 |
-| 来源同质性错觉 | 实证型 | 固定重复次数改变来源独立性，检验错误信念是否被重复强化 |
-| 可纠正性的识别界 | 理论型 | 刻画同观测但需相反更新的历史何时必须被区分 |
-| 持久抑制的时间尺度 | 机制型 | 匹配总训练量改变抑制/反馈顺序，检验响应滞后是否可逆 |
+| Capability-Expression Decoupling | Reconstructive | Hold weights fixed and restore context to separate suppression from erasure |
+| Suppression-Induced Feedback Blindness | Mechanistic | Hold query budget fixed while shifting query placement to test feedback-loop closure |
+| Source-Homogeneity Illusion | Empirical | Hold repetition count fixed while varying source independence to test belief lock-in |
+| Correctability Identifiability Bound | Theoretical | Characterize when identical observations requiring opposite updates must stay distinct |
+| Persistent Suppression Timescales | Mechanistic | Match total training while reversing suppression/feedback order to test hysteresis |
 
-实际执行须对各项查新，不能用五个免疫名字代替五条主张；若有一项失败，备选先走完整检查再补位。
+**Single-Keyword Micro-Example: Negative Space.** Define it operationally as unoccupied structure organizing occupied elements; hold total unoccupied area constant while shifting position. If task outcomes change, area alone is insufficient—probe viewpoint and grouping next rather than porting aesthetics blindly into another field. Staying within design research via P1/P4 requires no atlas M-codes.
 
-**单关键词微示例：负空间。** 先将其定义为组织已占据元素关系的空缺，保持空缺总量不变只改变位置。
-如果任务表现改变，面积不是充分描述；下一步检验视点与分组关系，而不是立即把美学概念套到另一个学科。
-可以停留在设计研究，使用 P1/P4，无需图谱编号。
+## Showcase 3 | Paper: Synthetic Materials-Science Abstract
 
-## 示例三｜Paper：合成的材料科学摘要
+**Illustrative Synthetic Material (Not a Real Paper)**: *"A degradable film exhibits more rapid mass loss at elevated humidity. The authors compare two formulations, report mean mass change, and propose moisture-accelerated degradation. The abstract does not report thickness distributions, moisture correction, or measurement time series."*
+Pass the abstract directly with no mode commands.
 
-**示意材料，非真实论文**：“一种可降解薄膜在较高湿度下显示较快质量损失。作者比较两种配方，报告平均质量变化，提出水分促进降解的解释。摘要没有说明厚度分布、含水校正或测量时间序列。”
-把摘要直接交给助手即可，无需另附流程指令或选择解析方式。
+**Shallow Response**: Declare the study invalid for omitting thickness controls, or fabricate instruments and sample sizes.
+**Silent Scoping**: Record abstract-only reading depth; omitted items are unknown, not proven absent.
+Explicit facts: humidity condition, two formulations, mass change, and the authors' explanation.
+Inferred premise 1: mass change reflects structural degradation rather than water uptake or soluble-component leaching.
+Inferred premise 2: thickness and exposed surface area do not explain the formulation gap.
+Both are inferences about synthetic text, never attributed as author admissions, and no real full text exists to fetch.
+**Autonomous Routing: Disciplinary Deepening.** Mass transport, reaction kinetics, and measurement coupling already define the core impasse precisely; distant analogies add no independent prediction.
 
-**浅层回应**：断言作者没有控制厚度，所以结果不可信；或虚构某项仪器与样本量。
-**入口处理**：声明只读摘要，不将未报告等同没有做。
-显式信息只有湿度条件、两配方、质量变化与作者的解释。
-待核验前提一：质量变化主要反映材料降解，而非吸水或可溶成分流失。
-待核验前提二：厚度与暴露面积不会解释组间差别。
-这两项是本轮对合成材料的推断，不能写成作者承认的疏漏；该教学文本没有待索取的真实全文或补充材料。
-**自主路由：更适合单学科深潜。** 传质、反应与测量关系已足以界定当前僵局；远缘类比尚未增加独立预测，不为了配额跨界。
+L3 interrogates whether "mass loss" and "structural degradation" share an operational definition.
+Candidate FA: real ambient humidity cycling and simultaneous degradation plus transport, both requiring empirical verification.
+P2 builds competing generative process models; P4 rewrites identifiable measurement targets.
+`Sig`: If soluble leaching dominates, mass-loss timing and structural-integrity timing diverge from uniform bulk degradation (unverified hypothesis; never fabricate curves or assume lab instruments).
 
-L3 审讯“质量减少”与“发生降解”是否同一操作定义。
-FA 候选为真实环境中的湿度循环及降解与迁移同时发生，均需具体材料证明。
-P2 的方向是构建竞争过程的解释，P4 的方向是重写可识别的测量目标。
-Sig：若主要是可溶成分流失，质量变化与结构变化的时序可能不同于均匀降解；此为待检验预测。
-不凭该句预测给出具体曲线，也不推定可用仪器和实验权限。
+S1: No real prior papers yet—keep offline status and never invent colliding citations.
+S4: Check whether independent structural readouts and temporal resolution can separate the mechanisms.
+S5: Account for humidity history, area, and moisture correction without adding unmeasurable hidden conditions.
+S6: Week one locates real adjacent papers or public records to verify at least one ambient condition; otherwise run synthetic mechanistic checks while keeping real-world provenance open.
+Execute one Collision-to-Pivot only once real retrieved texts establish overlap—never invent full-text premises for a synthetic abstract.
+Keep the entire analysis strictly in native materials-science measurement and transport terminology with zero computing jargon.
 
-S1：目前无真实对照论文，保留未联网状态，不虚构撞车文献。
-S4：查找独立结构证据与时间分辨率是否足以区分机制。
-S5：控制湿度历史、面积和质量校正，避免新机制依赖更多不可测条件。
-S6：第一周先另行查找真实邻近研究或合法公开记录，核实至少一个环境条件；未找到时仅做合成机制验证并保留现实证据未决。
-只有另行取得的真实材料支持高重合判断时，才做一次基于其前提的 Collision-to-Pivot，不能为这个合成摘要补造全文。
-整个分析使用该材料问题自己的测量与机制语言，不借计算实现名词抬高解释。
-
-| 候选 | 主风格 | 独立赌注与决定性证据 |
+| Candidate | Primary Style | Distinct Bet & Decisive Evidence |
 | --- | --- | --- |
-| 降解的可操作判据 | 重构型 | 质量变化与结构断裂是否必须分开判断 |
-| 循环湿度下的过程顺序 | 机制型 | 同累积湿度不同顺序是否产生滞后，需排除含水差异 |
-| 配方差异的选择解释 | 实证型 | 可比厚度与面积下组差是否保留，不补造摘要未给数据 |
-| 质量曲线的不可识别域 | 理论型 | 哪些条件让降解与溶出产生相同可见曲线 |
-| 界面与体相的作用分离 | 机制型 | 几何与边界受控时两个机制是否给不同尺度响应 |
+| Operational Criterion of Degradation | Reconstructive | Whether mass loss and structural bond cleavage require separate operational tests |
+| Process Ordering Under Cyclic Humidity | Mechanistic | Whether equal cumulative humidity in different sequences creates hysteresis after moisture correction |
+| Selection Explanations of Formulation Gaps | Empirical | Whether group differences survive matched thickness and area without inventing abstract data |
+| Unidentifiable Mass-Curve Regime | Theoretical | Conditions under which degradation and leaching produce indistinguishable macroscopic curves |
+| Interfacial vs. Bulk Separation | Mechanistic | Whether controlled geometry produces distinct scaling responses for surface vs. bulk kinetics |
 
-使用 `[Assumed]` 的条件性最小验证继续完成，不等用户补全文；未核实的条件与新颖性必须保持未决。
+Proceed with `[Assumed]` conditional minimal tests without pausing for full text; keep unverified conditions and novelty explicitly open.
