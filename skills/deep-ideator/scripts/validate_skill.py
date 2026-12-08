@@ -314,10 +314,27 @@ def validate(root):
         problems.append("universal input contract must state assumptions and no intermediate questions")
     template = text_files.get((SKILL_DIR / "resources/idea-blueprint-template.md").as_posix(), "")
     for phrase in ("Idea 1", "Idea 5", "全景解剖摘要", "编号/标题", "主风格与通路",
-                   "是否跨域及源学科", "核心突破赌注", "首周验证成本", "建议优先顺序"):
+                   "是否跨域及源学科", "核心突破赌注", "首周验证成本", "建议优先顺序",
+                   "进攻/防御定位", "North-Star Ambition", "7-Day Heartbeat Probe"):
         if phrase not in template:
             problems.append(f"missing compact output field: {phrase}")
-    add("UNIVERSAL_DELIVERY", problems, "autonomous routing, 7-10 prototypes, five blueprints and comparison contract present")
+    philosophy = main.partition("## Core Philosophy")[2].partition("\n## ")[0]
+    if "发散极度进攻，证伪极度诚实" not in philosophy or "主干能力天花板" not in philosophy:
+        problems.append("core philosophy must pair capability ambition with honest falsification")
+    if "纯防御性补丁" not in guardrails or "状态位" not in guardrails:
+        problems.append("guardrails must reject purely defensive patches as core contributions")
+    for phrase in ("Edge-Case Hygiene", "Main-Path Ceiling", "最核心的操作原语或表示"):
+        if phrase not in stage_body(1):
+            problems.append(f"missing main-path ceiling question: {phrase}")
+    if re.findall(r"^- \*\*O([1-4])\s", stage_body(2), re.M) != list("1234"):
+        problems.append("Stage 2 must define O1-O4 offensive engines")
+    for pattern in (r"至少\s*3\s*项.*?进攻型", r"防御型至多\s*1\s*项", r"根因机制", r"二选一"):
+        if not re.search(pattern, third):
+            problems.append("Stage 3 must enforce offensive/defensive counts and mechanism-only defense")
+    for phrase in ("North-Star Ambition", "7-Day Heartbeat Probe", "禁止为七天", "进攻配比"):
+        if phrase not in fourth:
+            problems.append(f"missing ambition/probe separation: {phrase}")
+    add("UNIVERSAL_DELIVERY", problems, "five blueprints, offensive portfolio, O1-O4 and ambition/heartbeat contract present")
 
     problems = []
     def get(name):
@@ -329,12 +346,13 @@ def validate(root):
     for name, pattern, expected in (
         ("first-principles-depth.md", r"^## L([1-5])｜", list("12345")),
         ("cognitive-pathways.md", r"^## P([1-5])｜", list("12345")),
+        ("cognitive-pathways.md", r"^### O([1-4])｜", list("1234")),
         ("stress-test-and-grounding.md", r"^## S([1-6])｜", list("123456")),
         ("stress-test-and-grounding.md", r"^### Axis ([1-4])｜", list("1234")),
     ):
         if re.findall(pattern, get(name), re.M) != expected:
             problems.append(f"incomplete ordered definitions: {name}")
-    add("FRAMEWORK", problems, "three adapters, L1-L5, P1-P5, S1-S6 and four axes found")
+    add("FRAMEWORK", problems, "three adapters, L1-L5, P1-P5, O1-O4, S1-S6 and four axes found")
 
     problems = []
     atlas = get("cross-domain-atlas.md")
