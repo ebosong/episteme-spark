@@ -1,82 +1,86 @@
 # Episteme-Spark
 
-[中文](README.md) · [Methodology](docs/methodology.md) · [Skill Entry](skills/deep-ideator/SKILL.md)
+[中文](README.md) · [Methodology](docs/methodology.md) · [Skill Specification](skills/deep-ideator/SKILL.md)
 
 ---
 
-## What It Is
+## Overview
 
-**Episteme-Spark** is an open-source research and technical ideation skill (`deep-ideator`) built around deep First Principles Thinking and autonomous cross-disciplinary reasoning.
+**Episteme-Spark** is an open-source research ideation skill (`deep-ideator`) grounded in layered First Principles analysis, front-loaded literature gap synthesis, and autonomous cross-disciplinary structural mapping.
 
-It works across all disciplines with zero mode selection and zero mid-run pauses. Pass in a research field, keywords, an existing rough idea, or paper abstracts, and it runs an uninterrupted pipeline to deliver **5 distinct, falsifiable Idea Blueprints** plus a one-page comparison table.
-
----
-
-## Why This Design
-
-Ideating with general-purpose AI routinely falls into three traps:
-
-1. **Incremental Engineering Patches**: AI defaults to high-probability tropes—adding weights, swapping backbones, or combining buzzwords—without advancing the underlying concept.
-2. **Re-inventing Textbook Wheels**: When pushed for "first principles," AI often strips away modern real-world conditions and re-derives decades-old idealized textbook results as if they were new.
-3. **Defensive Hygiene Bias**: Once rigor and short-term testability are emphasized, AI gravitates toward narrow exception handling (anti-jitter, rollback, contamination fixes, cache protection) instead of raising the field's core capability ceiling.
-
-`deep-ideator` is built on **"aggressive ambition in exploration, strict honesty in falsification"**: constraints and reviewer anxiety are vaulted during exploration to target main-path capability ceilings and elegant core primitives, then rigorously stress-tested and grounded in the final stage.
+Designed to be discipline-agnostic and interaction-free, it requires no mode switches or preliminary questionnaires. Given a research domain, concept keywords, a preliminary proposal, or paper abstracts, the workflow executes recent-literature scouting, cross-paper structural gap extraction, conceptual anatomy, autonomous cross-domain routing, and epistemic stress testing in a single pass—delivering **5 distinct, falsifiable Idea Blueprints** alongside a comparative synthesis table.
 
 ---
 
-## Principles & Standards
+## Motivation
 
-### Five-Stage Cognitive Workflow
+When general-purpose large language models are prompted to generate scientific or technical research proposals, outputs systematically exhibit three recurring failure modes:
+
+1. **Incremental Patch Bias**: Models default to high-probability conventions within existing literature—appending auxiliary modules, reweighting objectives, or concatenating trending terminology—without advancing the underlying conceptual structure.
+2. **Rediscovery of Classical Idealizations**: When instructed to reason from "first principles," models frequently strip away irreducible contemporary conditions, collapsing live research problems into idealized formulations solved decades ago.
+3. **Defensive Exception-Handling Bias**: When rigor and short-term feasibility are emphasized, ideation disproportionately gravitates toward local error containment (anti-jitter, rollback, contamination guards, cache protection) rather than reformulating core primitives to raise the field's capability ceiling.
+
+To counter these biases, `deep-ideator` adopts the principle of **"ambitious capability construction during exploration, strict evidence-gated falsification during convergence"**: recent literature anchors the problem boundary upfront, resource and reviewer constraints are vaulted while targeting main-path primitives, and surviving hypotheses undergo rigorous prior-art checks and bounded falsification design.
+
+---
+
+## Methodology & Evaluation Standards
+
+### Five-Stage Cognitive & Falsification Workflow
 
 ```mermaid
 flowchart LR
-    S0["Stage 0: Silently parse input & vault constraints"] --> S1["Stage 1: Two columns · L1-L5 · Main-path ceiling · Frontier anchors"]
-    S1 --> R{"Stage 1D: Autonomous cross-domain judgment"}
-    R -->|High or local value| X["Read 12-domain atlas · pick 1-3 distant anchors"]
-    R -->|Disciplinary deepening| D["Deepen native concepts & mechanisms"]
+    S0["Stage 0: Silent input parsing & constraint vault"] --> L["Step 0B: Recent literature scouting · Cross-paper structural gaps"]
+    L --> S1["Stage 1: Two-column suppression · L1-L5 anatomy · Ceiling · Frontier anchors"]
+    S1 --> R{"Stage 1D: Autonomous cross-domain routing"}
+    R -->|High or local value| X["Consult 12-domain atlas · Select 1-3 distant relational anchors"]
+    R -->|Disciplinary deepening| D["Deepen native concepts & internal mechanisms"]
     X --> S2["Stage 2: O1-O4 offensive engines x P1-P5 pathways · 7-10 prototypes"]
     D --> S2
-    S2 --> S3["Stage 3: Select 5 · offensive ratio · style diversity · review"]
-    S3 --> S4["Stage 4: Prior-art pivot · S1-S6 · 4 value axes · 7-day probe"]
+    S2 --> S3["Stage 3: Select 5 · Offensive ratio · Epistemic diversity · Review"]
+    S3 --> S4["Stage 4: Mechanism-level overlap · S1-S6 · 4 value axes · 7-day probe"]
 ```
 
 ### Core Principles
 
-- **Five-Level First Principles (`L1–L5`) + Contemporary Frontier Anchors (`FA`)**
-  - Moves past surface components (`L1`) to hard core vs. protective belt (`L2`), operational re-definition (`L3`), class-wide principle boundaries (`L4`), and anomaly-driven abduction (`L5`).
-  - Retains 1–2 irreducible contemporary frontier conditions (`FA`) verified by a **deletion test**: if removing `FA` collapses the claim into known classical results, that core serves only as calibration.
-- **Four Offensive Breakthrough Engines (`O1–O4`)**
-  - Paired orthogonally with five equal pathways (`P1` conceptual re-definition, `P2` anomaly abduction, `P3` principle limits, `P4` problem/carrier redesign, `P5` cross-domain structural integration) to attack main-path ceilings:
-    - `O1` **Unifying Core Primitive**: replace fragmented manual modules with one clean mathematical, physical, or computational primitive;
-    - `O2` **Capability Ceiling Jump**: unlock task regimes impossible under current paradigms;
-    - `O3` **Liability-to-Superpower Inversion**: turn forgetting, noise, slip, or tight capacity into engines of abstraction or discovery instead of patching them;
-    - `O4` **New Scaling Axis**: identify dimensions along which performance compounds with interaction, experience, or test-time compute.
-- **Autonomous Cross-Domain Judgment × 12-Domain Atlas**
-  - Stage 1D explicitly chooses **high-value cross-domain work**, **local cross-domain opportunity**, or **disciplinary deepening**—never forcing cross-disciplinary gimmicks.
-  - When bridging adds real predictive power, it consults the [12-category × 12-motif atlas](skills/deep-ideator/references/cross-domain-atlas.md) spanning formal, physical, life, ecological, neural/cognitive, medical, economic/game, social/legal, engineering/design, linguistic, historical/philosophical, and artistic/aesthetic structures, stating source relation, target operation, emergent prediction, and failure boundary.
-- **Decoupling Ambition from First-Week Verification**
-  - Explicitly separates **North-Star Ambition** (the ultimate capability unlocked) from the **7-Day Heartbeat Probe** (testing the single most crucial feasibility jump in week one), preventing short-term testability from shrinking the research question into a minor patch.
+- **Front-Loaded Structural Gap Synthesis (Stage 0B)**
+  - Formulates targeted multilingual queries and retrieves 6–12 representative works from the past 1–2 years via a zero-dependency scholarly helper (combining OpenAlex and arXiv, with optional PubMed support) and host search tools.
+  - Rather than converting routine author-stated limitations (e.g., dataset scale or runtime overhead) into incremental patches, the workflow extracts three structural cross-paper gaps: **shared unquestioned premises** (feeding `L2/L3`), **collective main-path capability ceilings** (feeding frontier anchors and `O1–O4`), and **inter-study tensions or anomalies** (feeding `L5`). In offline environments, it transparently records `[未联网前置摸底]` and proceeds without fabricating citations.
+- **Five-Level First Principles (`L1–L5`) & Contemporary Frontier Anchors (`FA`)**
+  - Progresses from observed variables (`L1`, entry only) to separating a research program's hard core from its protective belt (`L2`, Lakatos), interrogating operational definitions (`L3`), elevating constructive heuristics to class-wide principle boundaries (`L4`, Einstein), and formulating abductive hypotheses with novel predictions from anomalies (`L5`, Peirce).
+  - Retains 1–2 irreducible contemporary conditions (`FA`) validated by a **deletion test**: if removing `FA` reduces a claim to known classical results, that core is treated strictly as calibration rather than frontier novelty.
+- **Four Offensive Engines (`O1–O4`) & Five Equal Pathways (`P1–P5`)**
+  - Operates orthogonally across five equal pathways (`P1` conceptual re-definition, `P2` anomaly abduction, `P3` principle boundaries, `P4` problem/carrier redesign, `P5` cross-domain structural integration) using four capability-oriented engines:
+    - `O1` **Unifying Core Primitive**: replace fragmented heuristics with a single coherent mathematical, physical, or computational primitive;
+    - `O2` **Capability Ceiling Expansion**: unlock task regimes unattainable under current paradigms;
+    - `O3` **Liability-to-Mechanism Inversion**: repurpose forgetting, noise, slip, or capacity limits into mechanisms for abstraction or active identification;
+    - `O4` **New Scaling Axis**: identify variables along which capability compounds with interaction, coverage, or test-time compute.
+- **Autonomous Cross-Domain Routing & 12-Domain Knowledge Atlas**
+  - Stage 1D explicitly decides among **high-value cross-domain synthesis**, **local cross-domain opportunity**, and **disciplinary deepening**, avoiding forced interdisciplinary gimmicks.
+  - When cross-domain transfer yields genuine predictive leverage, the workflow consults the [12-category × 12-motif atlas](skills/deep-ideator/references/cross-domain-atlas.md) (spanning formal, physical, life, ecological, neural/cognitive, medical, economic/game, social/legal, engineering/design, linguistic, historical/philosophical, and aesthetic domains), explicitly specifying source relation, target operational correspondence, emergent prediction, and mapping failure boundary.
+- **Decoupling Research Ambition from Initial Verification**
+  - Explicitly separates **North-Star Ambition** (the long-term capability or theoretical advance) from the **7-Day Heartbeat Probe** (the minimal crucial test of the core leap in week one), preventing short-term feasibility from shrinking the research problem into a minor patch.
 
-### Hard Quality Standards
+### Evaluation & Falsification Standards
 
-1. **Two-Column Anti-Pseudo-Novelty**: Explicitly names conventional patches and purely defensive hygiene fixes (Column A) alongside known classical bedrock (Column B) as fair baselines; rebranding or re-deriving them is prohibited.
-2. **Offensive Portfolio & Epistemic Diversity**: Out of 5 final blueprints, **at least 3 must be offensive** (at most 1 defensive direction, which must uncover a root mechanism rather than add status flags). The 5 directions normally span **at least 3 of 4 primary epistemic styles** (formal theory, physical/system mechanism, empirical/causal, conceptual/carrier reconstruction; at least 2 under strictly theoretical scopes).
-3. **Four Value Axes & `S1–S6` Epistemic Stress Tests**: Grounds value across Conceptual Shift, Explanatory & Predictive Power, Structural Generality, and Frontier Leverage & Testability; audits precedent/pivot (`S1`), pseudo-depth/relapse (`S2`), cross-domain emergence (`S3`), discrimination (`S4`), hidden premises & boundaries (`S5`), and edge-preserving downscaling (`S6`).
-4. **Prior-Art Pivot & Honest Falsification**: Substantial overlap triggers one grounded round of **Collision-to-Pivot** based on real paper premises; offline runs stay explicitly unverified and never fabricate citations. Every blueprint specifies a discriminating signature prediction (`Sig`) and pre-committed `Go / No-Go / Inconclusive` criteria.
+1. **Two-Column Baseline Suppression**: Explicitly records conventional incremental solutions and purely defensive fixes (Column A) alongside known classical foundations (Column B) as fair baselines; rebranding or re-deriving them as novel contributions is prohibited.
+2. **Offensive Portfolio & Epistemic Diversity**: Among the 5 final blueprints, **at least 3 must be offensive** (at most 1 defensive direction, which must address a root mechanism rather than ad-hoc state flags). Judged by primary claim and decisive evidence, the portfolio normally spans **at least 3 of 4 primary epistemic styles** (formal theory, physical/system mechanism, empirical/causal, conceptual/carrier reconstruction; at least 2 under strictly theoretical scopes).
+3. **Four Value Axes & `S1–S6` Epistemic Stress Tests**: Grounds scholarly value across Conceptual Shift, Explanatory & Predictive Power, Structural Generality, and Frontier Leverage & Testability (without fabricated acceptance scores); systematically audits precedent and pivot (`S1`), pseudo-depth and relapse (`S2`), genuine cross-domain emergence (`S3`), predictive discrimination (`S4`), hidden premises and hard boundaries (`S5`), and edge preservation under downscaling (`S6`).
+4. **Collision-to-Pivot & Pre-Committed Falsification**: Stage 4 reuses the initial literature pool to perform mechanism-specific overlap checks; substantial overlap triggers one text-grounded **Collision-to-Pivot** refinement, while insufficient evidence is disclosed transparently. Every blueprint specifies a discriminating signature prediction (`Sig`) and pre-committed `Go / No-Go / Inconclusive` criteria.
 
 ---
 
-## How to Use
+## Installation & Usage
 
 ### 1. Install the Skill
 
-Clone the repository and copy the entire `skills/deep-ideator/` directory into your agent client's skills folder (do not copy `SKILL.md` alone):
+Clone this repository and copy the entire `skills/deep-ideator/` directory into your agent host's skills folder (preserve all references and scripts; do not copy `SKILL.md` alone):
 
 ```bash
 git clone https://github.com/ebosong/episteme-spark.git
 cd episteme-spark
 
-# Choose one target directory:
+# Select the target directory for your client:
 # Codex:       "$HOME/.codex/skills"         (or project-level .agents/skills)
 # Claude Code: "$HOME/.claude/skills"
 # Cursor:      "$HOME/.cursor/skills"
@@ -89,23 +93,32 @@ cp -R skills/deep-ideator "$spark_parent/deep-ideator"
 Windows (PowerShell):
 
 ```powershell
-# Choose one target path: '.codex/skills' | '.claude/skills' | '.cursor/skills' | '.gemini/config/skills' | './.agents/skills'
+# Target options: '.codex/skills' | '.claude/skills' | '.cursor/skills' | '.gemini/config/skills' | './.agents/skills'
 $sparkParent = Join-Path $env:USERPROFILE '.codex/skills'
 New-Item -ItemType Directory -Path $sparkParent -Force | Out-Null
 Copy-Item -LiteralPath './skills/deep-ideator' -Destination (Join-Path $sparkParent 'deep-ideator') -Recurse
 ```
 
-### 2. Invoke Directly
+### 2. Invocation
 
-Call `$deep-ideator` in Codex, `/deep-ideator` in Claude Code, or name `deep-ideator` in any compatible host with any input to receive 5 blueprints and a comparison table in one turn:
+Invoke `$deep-ideator` in Codex, `/deep-ideator` in Claude Code, or reference `deep-ideator` in any compatible host with any research input to generate the complete overview, 5 blueprints, and comparison table in a single turn:
 
 ```text
-# A domain or open problem
+# Research domain or open problem
 Use deep-ideator: memory operators in embodied manipulation
 
-# Single or multiple keywords
+# Single or multiple concept keywords
 Use deep-ideator: active immune tolerance and continual learning in foundation models
 
-# A paper abstract or rough idea
+# Paper abstract or existing proposal
 Use deep-ideator on this abstract: "..."
 ```
+
+The bundled literature helper can also be invoked standalone (Python 3.9+ standard library only, no API key required; `--source auto` queries OpenAlex and arXiv, with `openalex`, `arxiv`, and `pubmed` selectable individually; degrades cleanly to `offline` status without network access):
+
+```bash
+python skills/deep-ideator/scripts/fetch_literature.py --query "embodied manipulation memory" --limit 6
+python skills/deep-ideator/scripts/fetch_literature.py --query "immune tolerance" --query "regulatory immune memory" --years 2 --limit 10 --source pubmed
+```
+
+Released under the [MIT License](LICENSE).

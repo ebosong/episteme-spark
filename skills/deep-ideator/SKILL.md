@@ -5,7 +5,8 @@ description: >-
   in one response without mode selection or intermediate questions. Silently
   interprets themes, keywords, papers, and mixed material; autonomously applies
   deep First Principles Thinking and decides whether and how to cross disciplines.
-  Pursues capability ceilings and elegant core primitives with frontier anchors,
+  Scouts recent literature before ideation, synthesizes cross-paper gaps, and
+  pursues capability ceilings and elegant core primitives with frontier anchors,
   honest evidence checks, and seven-day heartbeat probes of pivotal assumptions.
   Use for research ideation, concept synthesis, or paper-based reframing;
   中文触发：开箱直出5个新颖Idea、任意输入、零中途停顿、自主第一性原理、
@@ -115,7 +116,21 @@ Domain 给本轮切口；Keywords 给每词关系；Paper 给可见证据与阅�
 Stage 1–3 暂不以 V 作为创造力筛选器，但不越过逻辑与真实权限。
 真正的预算、材料和工时匹配在 Stage 4 统一进行。
 
-**完成标志**：研究对象、入口、证据范围和 V 可供后续引用。
+**Step 0B｜前置最新文献摸底与局限提炼（Frontier Literature Scouting）**
+
+- [ ] 自主形成 2–3 组精准中英文检索词；论文输入围绕主题、同赛道更新工作和竞争机制检索，不能只重复种子题名。
+- [ ] 优先运行 [fetch_literature.py](scripts/fetch_literature.py) 和/或宿主搜索；在仓库根目录用 `python skills/deep-ideator/scripts/fetch_literature.py --query "topic mechanism" --years 2 --limit 10`，安装后使用本 skill 目录下脚本的实际路径。
+- [ ] 以近1–2年6–12篇不同工作作为摸底目标，按相关性、日期和代表路线选择，去重预印本与正式版本；结果不足就报告实际范围。
+- [ ] 逐篇记录题名、作者、年份、来源、链接和实际阅读深度；标题、摘要、原文段落分别能支持什么，严格据已读材料陈述。
+- [ ] 把跨论文证据提炼为三类：共性隐含前提 → L2/L3；集体卡死的主干能力天花板 → Main-Path Ceiling、FA与O1–O4；文献间的张力、矛盾或反常 → L5。
+- [ ] 反碎屑检查：作者写“数据集小/速度慢”不直接成为研究题，必须追问限制背后的共享假设与上限；无证据的类别标未证实，不强造集体共识或矛盾。
+- [ ] 给文献 R 编号与2–4条跨论文问题 U，记录支撑与反例；代表路线进入栏 A 的先例基准，新命题要说明超出何处而不是贬低近期工作。
+接口返回的是元数据/摘要，不能据它声称读过正文；相关检索命中也不等于已证明论文支持某条假设。
+部分来源失败只报告覆盖缺口；全部失败且宿主也不可用时标 `[未联网前置摸底]`、给检索词并立即回退现有流程，不暂停也不编造文献。
+用户要求离线时不启动网络；有用户原文可分析但不宣称完成最新摸底。接口无命中与网络失败分别说明。
+Stage 0B 的证据与未解问题直接送入 Stage 1，目的在生成前确定前沿结构，不提前以审稿口吻压低进攻性。
+
+**完成标志**：研究对象、V、真实文献范围/离线状态，以及三类问题到 L/O/FA 的映射可供后续引用。
 
 ### Stage 1｜抑制、深解剖与僵局
 
@@ -127,6 +142,7 @@ Stage 1–3 暂不以 V 作为创造力筛选器，但不越过逻辑与真实�
 - [ ] 把不解锁新能力、无上限增量且无原语简化的纯防御性擦屁股补丁纳入栏 A，避免五项都围绕旧系统异常打补丁。
 - [ ] 栏 B 写相关已知基础及条件，允许使用但禁止重推后包装首创。
 - [ ] 指出本题为什么不能只靠这些现成关系回答，而不是贬低成熟方法。
+- [ ] 承接 Step 0B 的 R/U 清单：把代表路线置于先例基准，记录共性前提、上限和张力分别驱动的 L2/L3、FA/O 与 L5，不能完成摸底后抛开文献另起炉灶。
 
 Domain 从该切口的惯常解释出发；Keywords 检查是否只在拼工具与场景。
 Paper 区分论文已经完成的贡献与用户希望继续回答的部分。
@@ -265,7 +281,7 @@ Sig 包括固定条件、操纵变量、新预测、强竞争预测与失效范�
 **先例核查与一次反击**
 
 - [ ] 解封 V，明确当前真实材料及可执行边界。
-- [ ] 工具可用且允许时实际检索定义、机制、理论和最接近工作。
+- [ ] 复用 Stage 0B 文献池；对最终五个具体机制用新增关系、核心原语与同义术语做精准撞车查重，必要时补经典前作，避免重复泛搜同一主题。
 - [ ] 核实题名、作者、年份、原始链接与阅读深度，不凭摘要补数字。
 - [ ] 高重合时按 S1 执行一次 Collision-to-Pivot，不只留下消极免责声明。
 
@@ -329,7 +345,9 @@ S1/S2/S5 淘汰一项时，从 Stage 2 尚未使用的不同原型中补位；�
 
 ## Output Contract
 
-单轮完整交付：一次全景解剖摘要 → Idea 1 至 Idea 5 的六模块蓝图 → 横向对比表 → 简洁去留日志。
+单轮完整交付：最新前沿文献摸底与核心未解局限 → 一次全景解剖摘要 → Idea 1 至 Idea 5 的六模块蓝图 → 横向对比表 → 简洁去留日志。
+最前小节列5–8篇实际检索的代表性新文献（题名/年份/来源/链接/阅读深度）及2–4条 U，注明三类归属、支撑 R 和分别指向的 Idea；不足按实际列。
+未联网时该小节写 `[未联网前置摸底]`、推荐检索词及证据边界，不留空表；部分检索、无命中与全文未读不能混同。
 摘要含本轮聚焦、V 的关键假设、双栏清单、L2–L5 洞见、FA 与自主跨学科结论；不重复五份过程报告。
 原型与组会只呈现关键修订和取舍；每张卡保留来源状态、新旧主张差异及区分试验。
 摘要入口逐条标显式/推断/未知，多关键词入口保留双边关系及断裂点。
@@ -343,6 +361,7 @@ S1/S2/S5 淘汰一项时，从 Stage 2 尚未使用的不同原型中补位；�
 ## Reference Map
 
 - [input-adapters.md](references/input-adapters.md)：Stage 0，三种内部解析透镜与混合材料静默融合。
+- [fetch_literature.py](scripts/fetch_literature.py)：Stage 0B，免Key的OpenAlex/arXiv联合检索，PubMed可选；标准库，输出可追溯元数据与摘要。
 - [first-principles-depth.md](references/first-principles-depth.md)：Stage 1，双栏、L1–L5、FA 与思想实验。
 - [cognitive-pathways.md](references/cognitive-pathways.md)：Stage 2–3，P1–P5、组会与风格。
 - [cross-domain-atlas.md](references/cross-domain-atlas.md)：P5 或必要的远缘连接，12 门类与母题。

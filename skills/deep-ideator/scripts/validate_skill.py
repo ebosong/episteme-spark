@@ -9,6 +9,7 @@ The metadata reader supports the flat string-only YAML used by this package.
 import ast
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -26,7 +27,7 @@ SUPPORT = (
 )
 REQUIRED = ("LICENSE", "README.md", "README_EN.md", "docs/methodology.md") + tuple(
     (SKILL_DIR / item).as_posix()
-    for item in ("SKILL.md", *SUPPORT, "scripts/validate_skill.py")
+    for item in ("SKILL.md", *SUPPORT, "scripts/validate_skill.py", "scripts/fetch_literature.py")
 )
 SECTIONS = (
     "Core Philosophy", "Hard Guardrails", "Universal Input Handling",
@@ -189,7 +190,7 @@ def validate(root):
             text_files[name] = body
         except (OSError, UnicodeError, ValueError) as error:
             problems.append(f"{name}: {error}")
-    add("FILES", problems, "13 required UTF-8 files present; 9 belong to the skill")
+    add("FILES", problems, "14 required UTF-8 files present; 10 belong to the skill")
 
     main_name = (SKILL_DIR / "SKILL.md").as_posix()
     main = text_files.get(main_name, "")
@@ -246,7 +247,7 @@ def validate(root):
                 if local is None:
                     continue
                 if name == main_name:
-                    expected = {(SKILL_DIR / item).as_posix() for item in SUPPORT}
+                    expected = {(SKILL_DIR / item).as_posix() for item in (*SUPPORT, "scripts/fetch_literature.py")}
                     if local not in expected or len(Path(unquote(urlsplit(target).path)).parts) != 2:
                         problems.append(f"main reference is not a direct helper: {target}")
                     direct.add(local)
@@ -254,10 +255,10 @@ def validate(root):
                     problems.append(f"helper introduces a second required local hop: {name}")
         except ValueError as error:
             problems.append(f"{name}: {error}")
-    for item in SUPPORT:
+    for item in (*SUPPORT, "scripts/fetch_literature.py"):
         if (SKILL_DIR / item).as_posix() not in direct:
             problems.append(f"helper not linked by main: {item}")
-    add("LINKS", problems, "seven direct helper links; project Markdown links resolve")
+    add("LINKS", problems, "seven direct references plus literature script; all project links resolve")
 
     clean, unfinished, paths, retired = [], [], [], []
     scanned = 0
@@ -281,7 +282,9 @@ def validate(root):
                     unfinished.append(f"unfinished marker at {location}")
                 if file.suffix == ".md" and re.search(RULES["windows"], row):
                     paths.append(f"Windows path at {location}")
-                if file.suffix == ".md" and re.search(RULES["retired_interaction"], row, re.I):
+                # A data-source CLI value is unrelated to the removed user-facing interaction switch.
+                interaction_row = re.sub(r"--source[ \t]+auto\b", "--source default", row)
+                if file.suffix == ".md" and re.search(RULES["retired_interaction"], interaction_row, re.I):
                     retired.append(f"obsolete user-facing interaction at {location}")
         except (OSError, UnicodeError, ValueError, SyntaxError) as error:
             clean.append(f"scan failed for {relative}: {error}")
@@ -295,6 +298,11 @@ def validate(root):
         fragment = main.partition(f"### Stage {number}｜")[2]
         return fragment.split("\n### Stage ", 1)[0].split("\n## ", 1)[0]
     route = stage_body(1).partition("**1D｜自主跨学科判断与路由**")[2]
+    scouting = stage_body(0).partition("**Step 0B｜")[2]
+    for phrase in ("Frontier Literature Scouting", "scripts/fetch_literature.py", "共性隐含前提",
+                   "主干能力天花板", "文献间的张力", "反碎屑", "[未联网前置摸底]"):
+        if phrase not in scouting:
+            problems.append(f"missing Stage 0B requirement: {phrase}")
     for label in ("高价值跨界", "局部可跨界", "更适合单学科深潜"):
         if label not in route:
             problems.append(f"missing Stage 1D routing decision: {label}")
@@ -315,7 +323,8 @@ def validate(root):
     template = text_files.get((SKILL_DIR / "resources/idea-blueprint-template.md").as_posix(), "")
     for phrase in ("Idea 1", "Idea 5", "全景解剖摘要", "编号/标题", "主风格与通路",
                    "是否跨域及源学科", "核心突破赌注", "首周验证成本", "建议优先顺序",
-                   "进攻/防御定位", "North-Star Ambition", "7-Day Heartbeat Probe"):
+                   "进攻/防御定位", "North-Star Ambition", "7-Day Heartbeat Probe",
+                   "最新前沿文献摸底与核心未解局限", "跨论文问题U", "[未联网前置摸底]"):
         if phrase not in template:
             problems.append(f"missing compact output field: {phrase}")
     philosophy = main.partition("## Core Philosophy")[2].partition("\n## ")[0]
@@ -337,12 +346,48 @@ def validate(root):
     add("UNIVERSAL_DELIVERY", problems, "five blueprints, offensive portfolio, O1-O4 and ambition/heartbeat contract present")
 
     problems = []
+    helper_path = root / SKILL_DIR / "scripts/fetch_literature.py"
+    helper = text_files.get((SKILL_DIR / "scripts/fetch_literature.py").as_posix(), "")
+    allowed = {"argparse", "datetime", "email", "html", "json", "re", "sys", "time", "unicodedata", "urllib", "xml"}
+    try:
+        parsed = ast.parse(helper)
+        imports = set()
+        for node in ast.walk(parsed):
+            if isinstance(node, ast.Import):
+                imports.update(alias.name.split(".")[0] for alias in node.names)
+            elif isinstance(node, ast.ImportFrom):
+                imports.add((node.module or "").split(".")[0])
+        if imports - allowed:
+            problems.append("literature helper imports modules outside its declared standard-library set")
+        options = {argument.value for node in ast.walk(parsed)
+                   if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                   and node.func.attr == "add_argument"
+                   for argument in node.args if isinstance(argument, ast.Constant)
+                   and isinstance(argument.value, str)}
+        for option in ("--query", "--years", "--limit", "--source"):
+            if option not in options:
+                problems.append(f"literature parser does not declare {option}")
+        result = subprocess.run([sys.executable, "-I", "-B", str(helper_path), "--help"],
+                                cwd=root, capture_output=True, encoding="utf-8", errors="replace", timeout=10)
+        if result.returncode != 0:
+            problems.append("literature CLI --help did not exit successfully")
+        for option in ("--query", "--years", "--limit", "--source", "openalex", "arxiv", "pubmed"):
+            if option not in result.stdout:
+                problems.append(f"missing literature CLI option: {option}")
+    except (SyntaxError, OSError, subprocess.TimeoutExpired) as error:
+        problems.append(f"literature helper syntax/help failed: {type(error).__name__}")
+    add("LITERATURE_HELPER", problems, "standard-library syntax and offline CLI --help pass")
+
+    problems = []
     def get(name):
         return text_files.get((SKILL_DIR / "references" / name).as_posix(), "")
     adapters = get("input-adapters.md")
     for name in ("Domain", "Keywords", "Paper"):
         if not re.search(rf"^## {name}｜", adapters, re.M):
             problems.append(f"missing adapter: {name}")
+    for phrase in ("Step 0B", "共性隐含前提", "集体卡死的主干能力天花板", "文献间的张力、矛盾或反常", "反碎屑修补"):
+        if phrase not in adapters:
+            problems.append(f"missing cross-paper extraction rule: {phrase}")
     for name, pattern, expected in (
         ("first-principles-depth.md", r"^## L([1-5])｜", list("12345")),
         ("cognitive-pathways.md", r"^## P([1-5])｜", list("12345")),
