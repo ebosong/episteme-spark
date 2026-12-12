@@ -24,6 +24,14 @@ Bound "unattainable" to named baselines, information, and resources; label unpro
 Offensive targets include unifying explanations and new constructibility—never force every discipline into algorithmic speed/accuracy benchmarks.
 Lock in **North-Star Ambition** first, then identify its pivotal jump; week-one test size never dictates research question size.
 
+### Scalability / Bitter-Lesson Check
+
+For learning, engineering and data-intensive research, identify what is already plentiful and what must be acquired anew for each task, site or device.
+Trace one abundant input through an actual update to a capability on a held-out task. For example, video without force labels can teach visible motion, while teleoperation logs can link commands to motion. Neither alone guarantees identification of contact forces.
+Compare additional data, compute and foundation-model priors against the proposed structure under the same information budget. Count bespoke sensors, hand labels and rules that grow with coverage.
+Reject a main path that forecloses this growth unless a specific physical constraint makes the missing measurement indispensable. Exhibit two states indistinguishable to scalable substitutes that require different decisions and test whether limited calibration suffices.
+This concerns how the design scales even in a well-equipped lab. Keep the user's immediate resource constraints sealed until Stage 4.
+
 ## L1 | Observable Components
 
 Separate target entity, observations, controllable interventions, outcomes, and costs in one concise paragraph.
@@ -88,6 +96,7 @@ For each FA, specify provenance status, concrete variables or operations, what c
 Candidate conditions (heterogeneous feedback, continuous measurement noise, action-dependent distribution shift, foundation-model priors, institutional coupling) count only once operationalized in the current problem.
 Execute the **deletion test**: if deleting FA leaves only Column B known results, classify that core as calibration; new research must arise from the FA-bearing proposition.
 Minimal week-one tests must likewise preserve FA's active effect rather than testing a simpler classical proxy.
+For the scaling check, hold scarce calibration fixed and vary abundant coverage or compute. Record the predicted FA-dependent change, saturation point and observation that would instead reveal dependence on bespoke inputs.
 Mark unverified FA candidates clearly with the lowest-cost empirical or textual check.
 When P5 is inactive, express relations in plain language without atlas M-codes; load the atlas from `SKILL.md` only when cross-domain transfer adds genuine value.
 

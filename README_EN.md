@@ -6,7 +6,7 @@
 
 ## Overview
 
-**Episteme-Spark** is an open-source research ideation skill (`deep-ideator`) grounded in layered First Principles analysis, front-loaded literature gap synthesis, and autonomous cross-disciplinary structural mapping.
+**Episteme-Spark** is an open-source research ideation skill (`deep-ideator`) grounded in layered First Principles analysis, front-loaded literature gap synthesis, autonomous cross-disciplinary structural mapping, and top-venue reviewer reality safeguards.
 
 Designed to be discipline-agnostic and interaction-free, it requires no mode switches or preliminary questionnaires. Given a research domain, concept keywords, a preliminary proposal, or paper abstracts, the workflow executes recent-literature scouting, cross-paper structural gap extraction, conceptual anatomy, autonomous cross-domain routing, and epistemic stress testing in a single pass—delivering **5 distinct, falsifiable Idea Blueprints** alongside a comparative synthesis table.
 
@@ -14,13 +14,14 @@ Designed to be discipline-agnostic and interaction-free, it requires no mode swi
 
 ## Motivation
 
-When general-purpose large language models are prompted to generate scientific or technical research proposals, outputs systematically exhibit three recurring failure modes:
+When general-purpose large language models are prompted to generate scientific or technical research proposals, outputs systematically exhibit four recurring failure modes:
 
 1. **Incremental Patch Bias**: Models default to high-probability conventions within existing literature—appending auxiliary modules, reweighting objectives, or concatenating trending terminology—without advancing the underlying conceptual structure.
 2. **Rediscovery of Classical Idealizations**: When instructed to reason from "first principles," models frequently strip away irreducible contemporary conditions, collapsing live research problems into idealized formulations solved decades ago.
 3. **Defensive Exception-Handling Bias**: When rigor and short-term feasibility are emphasized, ideation disproportionately gravitates toward local error containment (anti-jitter, rollback, contamination guards, cache protection) rather than reformulating core primitives to raise the field's capability ceiling.
+4. **Academic Toy & Buzzword Bias**: Without reality-grounding safeguards, proposals frequently disguise thin ideas under cross-domain jargon, rely on unscalable bespoke structures that contravene contemporary data and compute scaling, overlook confounding noise in proxy signals, depend on contrived scenarios or strawman baselines, or reduce continuous complex systems into coarse discrete toy theorems proving truisms.
 
-To counter these biases, `deep-ideator` adopts the principle of **"ambitious capability construction during exploration, strict evidence-gated falsification during convergence"**: recent literature anchors the problem boundary upfront, resource and reviewer constraints are vaulted while targeting main-path primitives, and surviving hypotheses undergo rigorous prior-art checks and bounded falsification design.
+To counter these biases, `deep-ideator` adopts the principle of **"ambitious capability construction during exploration, strict evidence- and reality-gated falsification during convergence"**: recent literature anchors the problem boundary upfront, resource and reviewer anxiety are vaulted while targeting main-path primitives, and surviving hypotheses pass five reviewer-grade safeguards, bounded prior-art pivoting, and minimal falsification design.
 
 ---
 
@@ -37,8 +38,8 @@ flowchart LR
     R -->|Disciplinary deepening| D["Deepen native concepts & internal mechanisms"]
     X --> S2["Stage 2: O1-O4 offensive engines x P1-P5 pathways · 7-10 prototypes"]
     D --> S2
-    S2 --> S3["Stage 3: Select 5 · Offensive ratio · Epistemic diversity · Review"]
-    S3 --> S4["Stage 4: Mechanism-level overlap · S1-S6 · 4 value axes · 7-day probe"]
+    S2 --> S3["Stage 3: Select 5 · Offensive ratio · Diversity · Naked-idea & reviewer vetoes"]
+    S3 --> S4["Stage 4: Mechanism-level pivot · S1-S6 · 4 value axes · 7-day heartbeat probe"]
 ```
 
 ### Core Principles
@@ -51,7 +52,7 @@ flowchart LR
   - Retains 1–2 irreducible contemporary conditions (`FA`) validated by a **deletion test**: if removing `FA` reduces a claim to known classical results, that core is treated strictly as calibration rather than frontier novelty.
 - **Four Offensive Engines (`O1–O4`) & Five Equal Pathways (`P1–P5`)**
   - Operates orthogonally across five equal pathways (`P1` conceptual re-definition, `P2` anomaly abduction, `P3` principle boundaries, `P4` problem/carrier redesign, `P5` cross-domain structural integration) using four capability-oriented engines:
-    - `O1` **Unifying Core Primitive**: replace fragmented heuristics with a single coherent mathematical, physical, or computational primitive;
+    - `O1` **Unifying Core Primitive**: replace fragmented heuristics with a single scalable mathematical, physical, or computational primitive;
     - `O2` **Capability Ceiling Expansion**: unlock task regimes unattainable under current paradigms;
     - `O3` **Liability-to-Mechanism Inversion**: repurpose forgetting, noise, slip, or capacity limits into mechanisms for abstraction or active identification;
     - `O4` **New Scaling Axis**: identify variables along which capability compounds with interaction, coverage, or test-time compute.
@@ -63,9 +64,11 @@ flowchart LR
 
 ### Evaluation & Falsification Standards
 
-1. **Two-Column Baseline Suppression**: Explicitly records conventional incremental solutions and purely defensive fixes (Column A) alongside known classical foundations (Column B) as fair baselines; rebranding or re-deriving them as novel contributions is prohibited.
-2. **Offensive Portfolio & Epistemic Diversity**: Among the 5 final blueprints, **at least 3 must be offensive** (at most 1 defensive direction, which must address a root mechanism rather than ad-hoc state flags). Judged by primary claim and decisive evidence, the portfolio normally spans **at least 3 of 4 primary epistemic styles** (formal theory, physical/system mechanism, empirical/causal, conceptual/carrier reconstruction; at least 2 under strictly theoretical scopes).
-3. **Four Value Axes & `S1–S6` Epistemic Stress Tests**: Grounds scholarly value across Conceptual Shift, Explanatory & Predictive Power, Structural Generality, and Frontier Leverage & Testability (without fabricated acceptance scores); systematically audits precedent and pivot (`S1`), pseudo-depth and relapse (`S2`), genuine cross-domain emergence (`S3`), predictive discrimination (`S4`), hidden premises and hard boundaries (`S5`), and edge preservation under downscaling (`S6`).
+1. **Two-Column Baseline Suppression & Naked-Idea Test**: Explicitly records conventional incremental solutions and purely defensive fixes (Column A) alongside known classical foundations (Column B) as fair baselines. Before selection and at `S2`, every proposal is restated in one plain jargon-free sentence to reject buzzword-dressed truisms, relabeled heuristics, and contrived constructions.
+2. **Offensive Portfolio, Flexible Epistemic Diversity & Anti-Toy-Theorem Gate**: Among the 5 final blueprints, **at least 3 must be offensive** (at most 1 defensive direction, which must address a root mechanism). Judged by primary claim and decisive evidence, the portfolio normally spans **at least 3 primary styles** (at least 2 for strictly theoretical scopes). Continuous complex systems may be covered cleanly by Mechanistic, Empirical, and Reconstructive directions without forcing a token theoretical card; formal theory enters only when it informs algorithm design, training dynamics, or consequential model boundaries—rejecting coarse discretizations that merely recover truisms.
+3. **Four Value Axes & `S1–S6` Reality-Grounded Stress Tests**: Grounds scholarly value across Conceptual Shift, Explanatory & Predictive Power, Structural Generality, and Frontier Leverage & Testability (without fabricated acceptance scores), auditing precedent, depth, cross-domain emergence, discrimination, hidden premises, and downscaled validity:
+   - **Anti-Contrived-Toy & Hard-Part Confrontation (`S4`)**: Confronts the most competitive practical alternative on ordinary tasks, rejects strawman baselines, and forbids hiding the field's core bottleneck inside an undefined module;
+   - **Scalability & Signal-to-Confounder Audit (`S5`)**: Verifies compatibility with abundant contemporary data, compute, and representation scaling (requiring indispensable physical justification for scarce instrumentation) and demands observable separation controls for the **two leading task-irrelevant confounders** in every intermediate proxy signal.
 4. **Collision-to-Pivot & Pre-Committed Falsification**: Stage 4 reuses the initial literature pool to perform mechanism-specific overlap checks; substantial overlap triggers one text-grounded **Collision-to-Pivot** refinement, while insufficient evidence is disclosed transparently. Every blueprint specifies a discriminating signature prediction (`Sig`) and pre-committed `Go / No-Go / Inconclusive` criteria.
 
 ---
@@ -105,7 +108,7 @@ Invoke `$deep-ideator` in Codex, `/deep-ideator` in Claude Code, or reference `d
 
 ```text
 # Research domain or open problem
-Use deep-ideator: memory operators in embodied manipulation
+Use deep-ideator: physical interaction and generalization in VLA / Robot-Use
 
 # Single or multiple concept keywords
 Use deep-ideator: active immune tolerance and continual learning in foundation models

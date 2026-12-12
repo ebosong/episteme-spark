@@ -150,6 +150,8 @@ Separate **Edge-Case Hygiene** (reducing errors on an existing task) from **Main
 Explicitly answer: *"Rather than patching errors in the current system, if we rewrite the core operational primitive or representation, what capability, scaling law, or unification unattainable under current paradigms becomes possible?"*
 Specify named baselines with conditions, the target task family or relation to unlock, and a candidate minimal primitive; label unproven limits as working hypotheses rather than absolute impossibilities.
 Test the candidate primitive on a normal, longer, or compositional task rather than only failure recovery; if it merely avoids one error, keep pushing toward the main path.
+- [ ] **Scalability / Bitter-Lesson Check** for learning systems, engineering architectures and large empirical studies. Name the abundant data, compute or learned representations the primitive can use and the scarce input that could cap growth.
+Reject a main path tied to hand-built rules or special sensors unless an indispensable physical constraint rules out scalable substitutes. Evaluate structural dependence here, leaving local budgets in V.
 
 **Five-Level Analysis**
 
@@ -167,6 +169,7 @@ Revising conceptual commitments never authorizes violating verified laws; separa
 - [ ] Summarize core relations, structural tensions, and intervention points in domain-neutral prose.
 - [ ] Retain 1–2 irreducible Contemporary Frontier Anchors (`FA1–FA2`).
 - [ ] For each FA, record provenance status, operational variables, what classical idealizations omit, and which prediction changes.
+- [ ] For applicable anchors, vary the abundant resource while holding scarce supervision fixed. State which capability should change and where it saturates.
 - [ ] Run the **deletion test**: if removing FA reduces the claim to Column B known foundations, demote that portion to calibration.
 
 Generic labels like "noisy" or "non-stationary" are only candidates until grounded in concrete mechanisms and measurement procedures.
@@ -207,6 +210,7 @@ Reuse distant structures loaded in Stage 1D; consult the atlas additionally only
 
 `O` is orthogonal to `P`: `P` governs how insight arises; `O` governs what main-path advance it unlocks, without mandating cross-disciplinarity.
 - **O1 Unifying Core Primitive**: Define one minimal primitive with explicit inputs, state updates, or composition laws that replaces multiple manual modules, naming deleted rules rather than hiding complexity inside a black box.
+  Repeat the Scalability / Bitter-Lesson Check for O1. Trace how each additional batch changes the primitive and count any manual work per new domain.
 - **O2 Capability Ceiling Jump (Impossible-to-Possible)**: Identify a task regime or long-horizon/cross-context transfer that named baselines fail under stated conditions, supplying a concrete capability witness beyond lower error rates.
 - **O3 Liability-to-Superpower Inversion**: Turn forgetting, noise, slip, pauses, or tight capacity into active engines of abstraction, identification, or search; distinguish active exploitation from passive tolerance.
 - **O4 New Scaling Axis & Emergence Leverage**: Define a new accumulable variable and unit (interaction coverage, compositional experience, structured test-time compute), predict capability growth, and state saturation, total cost, and failure bounds.
@@ -231,11 +235,14 @@ Without P5, omit M-codes and avoid enumerating unrelated atlas categories.
 
 ### Stage 3 | Selection, Style Diversity & Constructive Review
 
+Apply the **Naked-Idea Test** to every prototype before ranking, including reserves. Strip disciplinary jargon, atlas motifs and theory names. Write one plain sentence stating the actual operation.
+Reject and replace common sense, recycled controllers, familiar heuristics and fragile toys. Record each stripped sentence with its disposition.
 Continue with cognitive pathways to select **5 directions** with the greatest explanatory tension and predictive divergence, keeping remaining prototypes in reserve for checked replacements.
 Constraint vault `V` remains sealed; selection follows conceptual and mechanistic leverage rather than publication comfort.
 
 - [ ] Assign one primary epistemic style per direction, justified by primary claim and decisive evidence.
 - [ ] **Epistemic Diversity**: The 5 directions normally span **at least 3 primary styles** (Theoretical, Mechanistic, Empirical, Reconstructive); strictly theoretical scopes require **at least 2 styles**.
+- [ ] No theory quota. Mechanistic / Empirical / Reconstructive suffice on empirical or continuous frontiers. Admit theory there only for a nontrivial algorithm, a training dynamics law or a counterintuitive boundary guiding real models.
 - [ ] Differing titles, pathway codes, or auxiliary simulations do not create distinct styles.
 - [ ] If style coverage falls short, revise or reselect rather than forcing an external discipline.
 
@@ -250,11 +257,16 @@ Compare every pair on core research bet, mechanism, and `Sig`; merge equivalent 
 - [ ] If the gate fails, deepen or replace from unused prototypes and recheck after Stage 4 pivots or downscaling; never fabricate capability leaps or relabel defense as offense.
 Offensive stance and epistemic style are independent gates; theory, empirical work, and native reconstruction can all raise ceilings, and cross-disciplinarity grants no automatic offensive credit.
 
-Apply two questions from each of three complementary lenses and log what concretely changed:
+Apply two questions from each of three complementary lenses and log what concretely changed.
 
 **Principle Lens**: Does this merely prevent one error in an old system, or elevate the capability ceiling or paradigm elegance, and which premise controls that claim? Is the core mechanism one clean primitive with explicit inputs, outputs, and composition laws, or a bundle of exception rules and status flags?
 **Fracture Lens**: What minimal counterexample or unmapped source premise most threatens the explanation? Does repairing it introduce a testable relation rather than free parameters?
+Run the **Signal-to-Confounder Audit** for each proxy, including multimodal variance, model uncertainty, tracking error, biomarkers and observational proxies. Name the two most damaging task-irrelevant sources and separate each with observations available at decision time. Rebuild or reject if inseparable.
 **Simulation Lens**: At what exact step in a concrete scenario do new and competing explanations first diverge? How does that divergence shift under changes of order, scale, or observer?
+
+**One-Line Reviewer Kill Test & Hard-Part Confrontation** gives each objection veto power here and at S4.
+- **Anti-Contrived-Toy Check**. Answer "Why not use the obvious real alternative?" on ordinary tasks outside the handpicked case.
+- **Anti-Strawman & Hard-Part Check**. Match the best credible baseline fairly and expose how the mechanism tackles the hardest step. Reject tailored wins, doomed rivals and hidden solvers.
 
 These lenses form structured self-critique, not independent peer review or multi-agent delegation.
 Formulate one **Signature Prediction (`Sig`)** per direction (distinct from `S1–S6`), specifying fixed conditions, manipulated variable, new prediction, named competing prediction, and vanishing/reversal boundaries.
@@ -287,19 +299,20 @@ Actual searches carry `[Preliminary Online Search]` without claiming exhaustive 
 **S1–S6 Epistemic Stress Tests**
 
 - [ ] S1: Precedent overlap and whether a single pivot substantively shifts the problem.
-- [ ] S2: Depth and relapse—after stripping new terminology, verify the mechanism does not collapse to `T`, L1, or classical restatement.
+- [ ] S2: Repeat the Naked-Idea Test against `T`, L1 and classical results. Reject the Toy-Theorem Fallacy when a discrete reduction proves a truism and loses the real dynamics.
 - [ ] S3: Cross-domain emergence—verify real structural coupling; mark N/A for single-discipline cards.
-- [ ] S4: Discriminative falsifiability of `Sig` against named strong baselines.
-- [ ] S5: Hard logical/physical/ethical boundaries, new premises, hidden information, and full carrier accounting.
+- [ ] S4: Repeat both vetoes of the One-Line Reviewer Kill Test & Hard-Part Confrontation on the final `Sig`, alternative, baseline and bottleneck.
+- [ ] S5: Audit logic, physics, ethics, hidden inputs and total cost. Repeat the Scalability / Bitter-Lesson Check and Signal-to-Confounder Audit with actual data access and two controls per proxy.
 - [ ] S6: Edge-preserving downscaling—minimal tests must preserve `Sig` and at least one FA without regressing into conventional patches.
 
 Report actual findings, gaps, and actions instead of blanket pass stamps.
-When resources are scarce, shrink to a toy model, public dataset, or sub-proposition; if no faithful carrier exists, defer honestly.
+Every pivot, replacement and reduced probe must face the same vetoes. Keep the plain operation, scaling path, proxy controls, practical rival and hardest step visible on each card.
+When resources are scarce, use a faithful reduction, public dataset, or sub-proposition; if no faithful carrier exists, defer honestly.
 Never erase a solid refutation by deleting a critical condition, and account for external traces, cues, clocks, logs, and collaborators fairly.
 
 **Checked Replacements & Stopping Rules**
 
-When S1, S2, or S5 eliminates a candidate, draw a distinct unused prototype from Stage 2; candidates failing other tests also cannot pass unfixed.
+When S1, S2, S4, or S5 eliminates a candidate, draw a distinct unused prototype from Stage 2; candidates failing other tests also cannot pass unfixed.
 Every replacement must complete Stage 3 deepening, an independent `Sig`, applicable prior-art checks, and full S1–S6.
 Recheck the offensive ratio after replacements; never insert a second defensive direction just to hit five.
 Check each reserve at most once, keeping S1 pivots capped at one round per item; never loop endlessly.

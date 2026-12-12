@@ -46,6 +46,9 @@ RULES = {
     "unfinished": r"\b(?:TODO|FIXME|TBD)\b|待填写|在此填写|<placeholder>|<[A-Z][A-Z_ ]{1,40}>",
     "windows": r"[A-Za-z]:\\|\\\\[A-Za-z0-9_.-]+\\|(?:references|resources|scripts|examples|docs)\\|(?:[\w.-]+\\)+[\w.-]+\.(?:md|py|txt|json)\b",
     "owner_fields": "Copyright (c) <YEAR> <COPYRIGHT HOLDER>",
+    "source_option": r"(?<![\w-])--source[ \t]+auto\b",
+    "han": (r"[\u2e80-\u2fdf\u3005\u3007\u3021-\u3029\u3038-\u303b\u31c0-\u31ef"
+            r"\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0002ffff\U00030000-\U00033fff]"),
     "retired_interaction": r"\b(?:Auto|Upgrade)\b|\bCheckpoint\s*1\b|Three First-Class Inputs & Modes|普通模式",
 }
 
@@ -170,6 +173,61 @@ def omit_own_rule_constant(source):
     return "".join(rows)
 
 
+def review_requirements(stages, depth, pathways, stress, template):
+    """Keep each rule and its decision criteria in the section where they apply."""
+    problems = []
+
+    def require(document, start, end, *phrases):
+        section = document.partition(start)[2].partition(end)[0]
+        missing = [phrase for phrase in phrases if phrase.casefold() not in section.casefold()]
+        if missing:
+            problems.append(f"{start}: missing {', '.join(missing)}")
+
+    naked = "Naked-Idea Test"
+    scale = "Scalability / Bitter-Lesson Check"
+    signal = "Signal-to-Confounder Audit"
+    review = "One-Line Reviewer Kill Test & Hard-Part Confrontation"
+    vetoes = (review, "Anti-Contrived-Toy Check", "Anti-Strawman & Hard-Part Check")
+    theory = "Toy-Theorem Fallacy"
+    styles = ("No theory quota", "Mechanistic / Empirical / Reconstructive",
+              "nontrivial algorithm", "training dynamics", "counterintuitive boundary")
+
+    one, two, three, four = stages
+    require(one, "**Main-Path Ceiling Inquiry**", "**Five-Level", scale, "abundant data",
+            "indispensable physical constraint", "reject a main path")
+    require(one, "**Relational Signature", "**Dynamic Mental", "abundant resource", "scarce supervision")
+    require(two, "**O1 Unifying", "**O2 ", scale, "manual work")
+    require(three, "Selection, Style Diversity", "Continue with cognitive", naked, "before ranking",
+            "one plain sentence", "reject and replace", "controllers", "heuristics")
+    require(three, "**Epistemic Diversity**", "**Offensive Portfolio", *styles)
+    require(three, "**Fracture Lens**", "**Simulation Lens**", signal, "each proxy",
+            "two most damaging", "decision time", "rebuild or reject")
+    require(three, "**Simulation Lens**", "These lenses", *vetoes, "hardest step", "reject")
+    require(four, "- [ ] S2:", "\n", naked, theory, "reject")
+    require(four, "- [ ] S4:", "\n", review, "both vetoes")
+    require(four, "- [ ] S5:", "\n", scale, signal, "two controls per proxy")
+
+    require(depth, "## Main-Path Ceiling", "## L1", scale, "compute", "physical constraint")
+    require(depth, "## Relational Signature", "## Dynamic", "scarce calibration", "saturation")
+    require(pathways, "### O1 |", "### O2 |", scale, "same compute", "physical constraint")
+    require(pathways, "## Naked-Idea Test", "\n## ", "one plain sentence", "reject and replace",
+            "common sense", "controllers", "heuristics", "toy")
+    require(pathways, "## Epistemic Style", "\n## ", theory, *styles)
+    require(pathways, "**Fracture Lens**", "**Simulation Lens**", signal, "two most damaging",
+            "observable separation", "rebuild or reject")
+    require(pathways, "## Three-Lens", "\n## ", *vetoes, "ordinary task", "bottleneck", "reject")
+    require(stress, "## S2 |", "\n## ", naked, "one plain sentence", "reject and replace", theory,
+            "continuous", "training dynamics", "nontrivial algorithm", "counterintuitive boundary")
+    require(stress, "## S4 |", "\n## ", *vetoes, "strongest practical alternative",
+            "credible baseline", "hardest step", "reject")
+    require(stress, "## S5 |", "\n## ", scale, "physical constraint", signal, "two most damaging",
+            "observable control", "decision time", "rebuild or reject")
+    require(template, "### 2. ", "### 3. ", naked, "one plain sentence")
+    require(template, "### 4. ", "### 5. ", "one sentence", "strongest practical alternative",
+            "hardest step", "two most damaging", "control for each")
+    return problems
+
+
 def validate(root):
     root = root.resolve()
     reports, text_files = [], {}
@@ -235,6 +293,11 @@ def validate(root):
     guardrails = main.partition("## Hard Guardrails")[2].partition("\n## ")[0]
     if re.findall(r"^([1-8])\. ", guardrails, re.M) != list("12345678"):
         problems.append("expected eight guardrails")
+    if "Respond in the user's language by default" not in main:
+        problems.append("missing default response language rule")
+    for name in ("README.md", "README_EN.md"):
+        if len(re.findall(r"^## ", text_files.get(name, ""), re.M)) != 4:
+            problems.append(f"{name} needs four sections")
     add("WORKFLOW", problems, "five stages, eight guardrails and output contract present")
 
     problems, direct = [], set()
@@ -261,10 +324,10 @@ def validate(root):
     add("LINKS", problems, "seven direct references plus literature script; all project links resolve")
 
     clean, unfinished, paths, retired = [], [], [], []
-    scanned = 0
+    scanned = skill_docs = 0
     validator_name = (SKILL_DIR / "scripts/validate_skill.py").as_posix()
     for file in sorted(root.rglob("*")):
-        if ".git" in file.parts or "__pycache__" in file.parts or file.suffix not in (".md", ".py"):
+        if ".git" in file.parts or "__pycache__" in file.parts or file.suffix.lower() not in (".md", ".py"):
             continue
         relative = file.relative_to(root).as_posix()
         try:
@@ -274,24 +337,32 @@ def validate(root):
             if relative == validator_name:
                 content = omit_own_rule_constant(content)
             scanned += 1
+            markdown = file.suffix.lower() == ".md"
+            skill_doc = markdown and file.is_relative_to(root / SKILL_DIR)
+            if skill_doc:
+                skill_docs += 1
             for number, row in enumerate(content.splitlines(), 1):
                 location = f"{relative}:{number}"
                 if any(re.search(pattern, row, re.I) for pattern in RULES["residues"]):
                     clean.append(f"prohibited residue at {location}")
                 if re.search(RULES["unfinished"], row, re.I):
                     unfinished.append(f"unfinished marker at {location}")
-                if file.suffix == ".md" and re.search(RULES["windows"], row):
+                if skill_doc and re.search(RULES["han"], row):
+                    clean.append(f"Han character at {location}")
+                if markdown and re.search(RULES["windows"], row):
                     paths.append(f"Windows path at {location}")
                 # A data-source CLI value is unrelated to the removed user-facing interaction switch.
-                interaction_row = re.sub(r"--source[ \t]+auto\b", "--source default", row)
-                if file.suffix == ".md" and re.search(RULES["retired_interaction"], interaction_row, re.I):
+                interaction_row = re.sub(RULES["source_option"], "--source default", row)
+                if re.search(RULES["retired_interaction"], interaction_row, re.I):
                     retired.append(f"obsolete user-facing interaction at {location}")
         except (OSError, UnicodeError, ValueError, SyntaxError) as error:
             clean.append(f"scan failed for {relative}: {error}")
-    add("CLEAN_ROOM", clean, f"{scanned} Markdown/Python files scanned; only own rule constant excluded")
+    if skill_docs != 1 + len(SUPPORT):
+        clean.append(f"expected eight skill Markdown files, found {skill_docs}")
+    add("CLEAN_ROOM", clean, f"{scanned} Markdown/Python files scanned; {skill_docs} skill Markdown files free of Han characters; only own rule constant excluded")
     add("COMPLETENESS", unfinished, "no unfinished authoring markers")
     add("PATH_STYLE", paths, "Markdown paths use forward slashes")
-    add("NO_MODE_SWITCHES", retired, "Markdown has no retired mode switches or intermediate selection gate")
+    add("NO_MODE_SWITCHES", retired, "Markdown and Python have no retired mode switches or intermediate selection gate")
 
     problems = []
     def stage_body(number):
@@ -400,7 +471,10 @@ def validate(root):
     ):
         if re.findall(pattern, get(name), re.M) != expected:
             problems.append(f"incomplete ordered definitions: {name}")
-    add("FRAMEWORK", problems, "three adapters, L1-L5, P1-P5, O1-O4, S1-S6 and four axes found")
+    problems.extend(review_requirements(
+        (stage_body(1), stage_body(2), third, fourth), get("first-principles-depth.md"),
+        get("cognitive-pathways.md"), get("stress-test-and-grounding.md"), template))
+    add("FRAMEWORK", problems, "adapters, L1-L5, P1-P5, O1-O4, S1-S6, four axes and five reviewer safeguards found")
 
     problems = []
     atlas = get("cross-domain-atlas.md")

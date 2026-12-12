@@ -36,6 +36,7 @@ For Paper inputs, maintain the Explicit / Inferred / Unknown premise split.
 
 ### 2. Core Principle & Mechanism Sketch
 
+Open with the **Naked-Idea Test** in one plain sentence describing the operation without jargon. Identify the abundant input, its update and the scarce dependency for scalable systems.
 Specify entities, variables, causal/operational chain, unresolved bridge, and what makes this research bet distinct from the other four cards.
 For unifying primitives, specify inputs, state transitions or composition laws, and deleted modules; wrapping many rules inside one black box is not elegance.
 Include the four-step mapping table below **only when P5 is actually used** (one dense row usually suffices); omit the entire table on single-discipline cards.
@@ -53,6 +54,8 @@ The five cards' `Sig` statements must not merely swap model or scenario names; s
 
 ### 4. Four Value Axes & S1–S6 Audit
 
+In one sentence answer why the strongest practical alternative might fall short on an ordinary task. Name the competitive baseline, matched resources, hardest step and test that could overturn the claim.
+For each proxy show the two most damaging unrelated sources and a feasible control for each. State how the scaling comparison could fail and what any theoretical reduction changes in the real system.
 Expand the 2–4 most relevant value axes tightly tied to incremental evidence; never compute aggregate scores.
 Give compact substantive findings across S1–S6, highlighting the two most decision-shaping tests rather than rubber-stamping "pass."
 On S1 overlap, record the one-round **Collision-to-Pivot**: closest real work, two text-supported premises, revised claim, difference boundary, and recheck result; report evidence gaps when text is insufficient.
@@ -89,7 +92,7 @@ If fewer than five genuinely survive, list only real surviving cards and explain
 
 ## Concise Decision Log
 
-Log: `Prototype I -> Kept / Revised / Replaced / Unchosen / Withdrawn -> Rationale & Evidence -> FA & Sig Status`.
-When S1, S2, or S5 removes a candidate, backfill from unused Stage 2 reserves and run full deepening plus checks; inspect each reserve at most once.
+Include the stripped sentence for each reserve or rejection. Log: `Prototype I -> Kept / Revised / Replaced / Unchosen / Withdrawn -> Rationale & Evidence -> FA & Sig Status`.
+When S1, S2, S4, or S5 removes a candidate, backfill from unused Stage 2 reserves and run full deepening plus checks; inspect each reserve at most once.
 Recheck style coverage, pairwise distinctiveness, and offensive ratio after replacements—never keep a second defensive card or dress a local patch in grand words.
 Do not invent failures where none occurred; unchosen reserves are not refuted. End with the single sharpest next step most likely to change priority ranking, without asking mid-run questions.

@@ -26,9 +26,12 @@ Real searches carry `[Preliminary Online Search]`, which never claims exhaustive
 
 ## S2 | Depth & Relapse Audit
 
-Strip away new titles, prestigious theory names, and adjectives: does the remaining mechanism reduce to reweighting, expanding capacity, or swapping implementations inside Column A `T`?
+Repeat the **Naked-Idea Test** on the final claim in one plain sentence without disciplinary jargon, atlas motifs or theory names.
+Reject and replace common sense, old controllers, renamed heuristics and fragile toys. Check for reweighting, capacity changes or equivalent implementations inside Column A `T`.
+**Toy-Theorem Fallacy**. Reject a coarse discrete surrogate of a continuous, high-dimensional system when Fano's inequality or the pigeonhole principle merely restates an obvious information limit and loses the representation or training dynamics.
+Test the transfer by refining the partition or restoring omitted dynamics. On such frontiers require a nontrivial algorithm, a training dynamics law or a counterintuitive boundary that changes a real model decision. Identify which choice would change and how to check it. Classical tools remain valid when the consequence survives.
 Verify that the proposal moved beyond L1 and did not relabel Column B classical bedrock as a fresh theorem.
-Fix S2 failures by changing operational definitions, explanatory mechanisms, or frontier-bound propositions—never by appending disclaimers.
+A rejected operation cannot return with a disclaimer. Draw a distinct reserve and repeat all checks.
 Proposals that only add anti-jitter, contamination rollback, or cache-protection rules without unlocking capability, scaling leverage, or primitive simplification belong to Column A defensive patches and cannot pass by wearing an Offensive tag.
 Without an independent new claim, retain practical application value if useful, but remove claims of original theory.
 
@@ -41,6 +44,10 @@ Mark S3 as N/A for single-discipline cards without forcing an empty mapping tabl
 
 ## S4 | Discriminative Power of `Sig`
 
+Repeat the **One-Line Reviewer Kill Test & Hard-Part Confrontation** on the claim and on its minimal probe. Either failure vetoes delivery.
+- **Anti-Contrived-Toy Check**. In one sentence answer why the strongest practical alternative might fail on an independently chosen ordinary task. Vary the condition that favors the proposal and include cases favoring the alternative. Reject if success requires a handpicked setup.
+- **Anti-Strawman & Hard-Part Check**. Match information, compute, tuning and operational costs against a credible baseline. Trace the hardest step from available inputs to an observable output and ablate that operation. Reject an inevitable win or an oracle hidden in preprocessing, labels or a solver.
+
 Specify the most formidable competing model, both predictions, shared input conditions, and the manipulated variable.
 If every empirical outcome can be rationalized, or both explanations agree across all reachable observations, the test lacks falsifying power.
 Sharpen comparisons, counterexamples, or materials rather than merely enlarging sample size.
@@ -48,6 +55,13 @@ Formal work requires proof or counterexample; normative and interpretive inquiry
 Non-significance, non-observation, and equivalence are distinct; bound every claim by measurement precision and identifiability.
 
 ## S5 | Hidden Premises & Hard Boundaries
+
+**Scalability / Bitter-Lesson Check**. Recompute the marginal cost of extending coverage, including calibration, labels, sensors and manual rules. At fixed scarce inputs, compare the proposed use of abundant data, compute or pretrained features with allocating them to the best existing approach.
+Reject a main path that blocks scaling unless an indispensable physical constraint survives a direct substitution test. Distinguish a small probe from a design that inherently requires scarce inputs at every step.
+
+**Signal-to-Confounder Audit**. For each proxy record the target, time of use and the two most damaging unrelated sources. For each source give an observable control and a result that would invalidate the proxy.
+For tracking error, compare matched poses under opposite approach directions to expose backlash and repeat unloaded trajectories across orientations to estimate gravity compensation error. For observational proxies, consider drift and selection bias.
+Forbid hidden state and future labels at decision time. Test whether changing each nuisance alone reproduces the effect and whether the target contrast survives adjustment. Rebuild or reject if either remains inseparable. Missing evidence leaves the test open, never validated.
 
 Audit logic, verified physical laws, and real execution permissions while separating research hypotheses from proven laws.
 Account for every information- or cost-bearing carrier: logs, observer priors, environmental traces, public signals, and collaborators.
@@ -103,7 +117,7 @@ For unknown resources, use conservative `[Assumed]` week-one carriers or conditi
 
 ## Five-Blueprint Replacements & Final Portfolio
 
-Candidates eliminated under S1, S2, or S5 are replaced from unused Stage 2 prototypes (`7–10` pool), never by resurrecting a rejected mechanism under a new title.
+Candidates eliminated under S1, S2, S4, or S5 are replaced from unused Stage 2 prototypes (`7–10` pool), never by resurrecting a rejected mechanism under a new title.
 Candidates failing other stress tests also cannot pass unfixed; every replacement completes Stage 3 deepening, independent `Sig`, prior-art checks, and full S1–S6.
 Check each reserve at most once, keeping S1 pivots capped at one round; if reserves run out, report the genuine shortfall honestly.
 Final five blueprints normally cover at least 3 primary styles (at least 2 under strict pure-theory scopes); recheck after pivots and downscaling.

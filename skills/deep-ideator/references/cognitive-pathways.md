@@ -72,6 +72,10 @@ Specify inputs, outputs, state, composition or invariance laws, and exactly whic
 Its core `Sig` must demonstrate compositionality, transfer, or representational simplification under matched information—not merely fewer parameters.
 If complexity migrates into hidden priors, data cleaning, or extra external calls, account for the full bill and withdraw false simplicity claims.
 
+Apply the **Scalability / Bitter-Lesson Check** to O1. Show how raw video, general teleoperation records, reusable priors or the field's abundant observations enter the update as coverage grows.
+Fix the scarce input and compare with spending the same compute on the existing scalable method. Include marginal annotation, sensor and engineering costs for each new setting.
+If each deployment requires new rules or instrumentation, remove it from the main path absent an indispensable physical constraint. Specify a substitute and a test of necessity.
+
 ### O2 | Capability Ceiling Jump (Impossible-to-Possible)
 
 Define a task family that named baselines fail to support under stated conditions, then show how the new mechanism expands reachable capability.
@@ -92,6 +96,13 @@ Propose a newly accumulable variable and explicit unit—such as informationally
 Explain how it alters reachable capability beyond raw call volume; match total budget, training data, and retrieval storage to exclude hidden resource advantages.
 Give finite-regime growth predictions, transferable tasks, saturation, and failure bounds; a few plotted points do not establish a universal scaling law.
 Week one tests whether one increment induces the predicted new behavior; sustained long-term scaling remains a North-Star obligation.
+
+## Naked-Idea Test
+
+Before ranking, rewrite each prototype, including reserves, in one plain sentence. Name what is observed, what changes and what decision follows. Remove cross-domain terms, atlas names and theoretical vocabulary.
+For example, "Repeat the move when the reading is noisy" remains a retry heuristic even when described as measurement coupling, niche construction or option value.
+Compare the stripped operation with Columns A and B. Reject and replace common sense, repackaged controllers, stock heuristics and fragile toy mechanisms. A new title cannot restore eligibility.
+Record the sentence and disposition by prototype ID. Repeat after any change in mechanism.
 
 ## Offensive Portfolio Gate
 
@@ -127,7 +138,9 @@ The 5 final directions normally cover **at least 3 primary styles** based on pri
 - **Reconstructive**: Operational definition, functional carrier, or integrative framework shift; decisive evidence demonstrates revised operations and their distinct consequences.
 
 Assign one primary style per direction with a one-sentence justification; an accompanying simulation never turns a proof-driven direction into Mechanistic.
-Five similar discrete lower bounds remain one style even if named after different subsystems.
+Guard against the **Toy-Theorem Fallacy**. Reject discrete bounds that merely restate a textbook fact after discarding the dynamics under study.
+No theory quota applies. Mechanistic / Empirical / Reconstructive cover three styles when formalization loses the frontier dynamics.
+On empirical or continuous systems, admit theory only if it yields a nontrivial algorithm, a law of training dynamics or a counterintuitive boundary that changes a real model decision. Require the link to survive refinement of any discretization.
 If coverage is insufficient, reselect or regenerate rather than tagging one direction with multiple styles.
 Respect explicit user count limits; pure theory can separate formal bounds from substantive conceptual/object reconstruction without inventing empirical studies.
 Compare every pair on core bet, mechanism, and `Sig`; merge duplicates and backfill from reserves.
@@ -146,9 +159,19 @@ Apply two questions per lens to each of the 5 directions (and any replacements),
 1. What minimal counterexample or mismatched source premise is most likely to break this explanation?
 2. Does repairing the fracture add a testable relation or merely free parameters?
 
+**Signal-to-Confounder Audit**. For each proxy, identify the two most damaging task-irrelevant sources, how each mimics the target, and one observable separation test for each.
+For example, action variance can reflect demonstrator style or camera motion. Compare within demonstrator at fixed goal and replay synchronized views after camera alignment. If those records are unavailable, find a feasible control or drop the proxy.
+Use only inputs available at the point of use. Reserve future outcomes for evaluation. Rebuild or reject if the target cannot be separated from either source.
+
 **Simulation Lens**
 1. In a concrete real or constructed scenario, at which exact step do new and competing explanations first predict differently?
 2. How does that divergence expand, vanish, or invert when action order, observer, or scale changes?
+
+### One-Line Reviewer Kill Test & Hard-Part Confrontation
+
+Apply two independent vetoes to every candidate and replacement. Document the objection, the revised comparison and the result that would end the claim.
+- **Anti-Contrived-Toy Check**. Ask "Why not use a second arm, a nonslip mat, more training data or the standard procedure?" Choose the best feasible alternative for the setting. Specify an ordinary task distribution independently of the proposed mechanism and a held-out variation. Reject if only a tailored exception remains.
+- **Anti-Strawman & Hard-Part Check**. Give a competitive baseline the same observations, tuning opportunity and total budget. Identify the bottleneck, the operation that confronts it, and an intervention measuring its contribution. Reject a foregone comparison or an undefined module that already solves the bottleneck.
 
 ## Signature Prediction (`Sig`)
 

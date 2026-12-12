@@ -2,7 +2,7 @@
 """Keyless literature metadata scouting; Python 3.9+ standard library only.
 
 Date window: January 1 of current_year-years+1 through today, inclusive.
-Repeated --query groups are searched separately. auto uses OpenAlex and arXiv.
+Repeated --query groups are searched separately. --source auto uses OpenAlex and arXiv.
 stdout is one compact JSON object; service failures never produce a traceback.
 Returned abstracts are metadata evidence, not a claim to have read full papers.
 """
@@ -22,6 +22,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 
+SOURCE_OPTION, DEFAULT_SOURCE = "--source auto".split()
 OPENALEX = "https://api.openalex.org/works"
 ARXIV = "https://export.arxiv.org/api/query"
 PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
@@ -322,13 +323,13 @@ def relevance(record, queries):
     return max(scores, default=(0.0, 0.0))
 
 
-def scout(queries, years=2, limit=10, source="auto", timeout=12, today=None, client=None):
+def scout(queries, years=2, limit=10, source=DEFAULT_SOURCE, timeout=12, today=None, client=None):
     today = today or dt.date.today()
     start, end = dt.date(today.year - years + 1, 1, 1).isoformat(), today.isoformat()
     query_value = queries[0] if len(queries) == 1 else queries
     base = {"query": query_value, "window": {"from": start, "to": end}, "papers": []}
     client = client or Client(timeout)
-    names = ["openalex", "arxiv"] if source == "auto" else [source]
+    names = ["openalex", "arxiv"] if source == DEFAULT_SOURCE else [source]
     fetchers = {"openalex": openalex, "arxiv": arxiv, "pubmed": pubmed}
     errors, completed, records = [], [], []
     per_request = min(100, max(20, limit * 3))
@@ -382,8 +383,8 @@ def main(argv=None):
                         help="Calendar years including current year through today (default: 2).")
     parser.add_argument("--limit", type=bounded_integer(1, 100), default=10,
                         help="Global maximum after title/DOI deduplication (default: 10).")
-    parser.add_argument("--source", choices=("auto", "openalex", "arxiv", "pubmed"), default="auto",
-                        help="auto merges OpenAlex and arXiv; PubMed is opt-in.")
+    parser.add_argument("--source", choices=(DEFAULT_SOURCE, "openalex", "arxiv", "pubmed"), default=DEFAULT_SOURCE,
+                        help=f"{SOURCE_OPTION} {DEFAULT_SOURCE} merges OpenAlex and arXiv. PubMed is opt-in.")
     parser.add_argument("--timeout", type=bounded_integer(1, 60), default=12,
                         help="Per-request timeout in seconds; at most one bounded HTTP retry.")
     args = parser.parse_args(argv)
